@@ -38,7 +38,7 @@ export class EventsImporter {
   static async importInitialData(db, options = {}) {
     const existingCount = await db.count('events');
     const seedVersionMeta = await db.get('meta', 'seed_version');
-    const currentSeedVersion = 7; // version 7 updates MAIN MISSION cutoff (2026-11-26) & ENGIE DIP MDM ASSET
+    const currentSeedVersion = 9; // version 9 adds folded ENGIE DIP MDM ASSET workshop notes with attendees & isFolded
     const deletedIdsSet = await EventsImporter._loadDeletedIdsSet(db);
 
     let rawList = options.rawEvents;

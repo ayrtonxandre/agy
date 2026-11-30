@@ -1,6 +1,6 @@
 /**
  * Meeting Hub Compiled Application Bundle
- * Generated: 2026-11-27T17:28:23.607Z
+ * Generated: 2026-11-30T17:16:45.388Z
  */
 (function(window, document) {
 'use strict';
@@ -30,6 +30,78 @@ var MISSIONS_SNAPSHOT = (typeof window !== "undefined" ? window : globalThis).MI
           "url": "https://docs.google.com/presentation/d/1rWv9FQGNXzyWjj6t1GFlz50DJzxrRMhg-Ao6EIXqfWY/edit?usp=sharing",
           "notes": "Core Model definitions (Site/FL, Unit, Equipment), Unit Type 4 families, Unit Quantity, Connection Point, 5 GBU examples, Network edge cases, 24/7 & Cyber & H&S business needs",
           "date": "2026-11-26"
+        },
+        {
+          "id": "LNK-02",
+          "title": "Core Modèle (Google Drive Folder)",
+          "type": "Repo",
+          "url": "https://drive.google.com/drive/folders/1ksE7gfxNAFY-6Z-68JQIZ76i1t3-Cxgu",
+          "notes": "Dossier partagé contenant le modèle de données consolidé v5 (asset_data_model_consolidated_v5.html)",
+          "date": "2026-11-30"
+        },
+        {
+          "id": "LNK-03",
+          "title": "ENGIE Asset Master Data - Group Core Model (v5 Clean)",
+          "type": "Spec",
+          "url": "https://drive.google.com/file/d/1WRfANAOKrKjLvfXgOlVWsWuzmwuV4cNQ/view?usp=drivesdk",
+          "notes": "ERD interactif des 17 classes (SITE, FUNCTIONAL_LOCATION, UNIT, UNIT_TYPE, CONNECTION_POINT, EQUIPMENT, 6 tables de jonction datées, UNIT_QUANTITY, UNIT_FINANCIAL, 3 tables annexes) et 7 archétypes GBU",
+          "date": "2026-11-30"
+        },
+        {
+          "id": "LNK-04",
+          "title": "Main Group Chat - ENGIE MDM Project",
+          "type": "Chat",
+          "url": "https://chat.google.com/app/chat/AAQArC5RTIE",
+          "notes": "Canal Google Chat principal du chantier MDM (spaces/AAQArC5RTIE)",
+          "date": "2026-11-30"
+        },
+        {
+          "id": "LNK-05",
+          "title": "Liste_attributs_classes_Core_Model (Besoin Attribut Core Model)",
+          "type": "Sheet",
+          "url": "https://docs.google.com/spreadsheets/d/1qWrr0Qmb8xkFEswK1hS9sILxRj5eT6GeG6pQov8sj1s/edit?gid=2109349495#gid=2109349495",
+          "notes": "Matrice de référence des attributs et classes du Core Model mappés aux besoins métiers transverses et locaux",
+          "date": "2026-11-20"
+        },
+        {
+          "id": "LNK-06",
+          "title": "List of values to align with GBU",
+          "type": "Sheet",
+          "url": "https://docs.google.com/spreadsheets/d/12O0Yr4ZJXLapg6WxfALIV8s6Ao5eKCx0yZpyU5MFcpo/edit?gid=0#gid=0",
+          "notes": "Liste prioritaire des listes de valeurs (picklists / taxonomies) à aligner entre les 4 GBU",
+          "date": "2026-11-25"
+        },
+        {
+          "id": "LNK-07",
+          "title": "Delta_Assurance_vs_Coremode_v1.xlsx",
+          "type": "Sheet",
+          "url": "https://docs.google.com/spreadsheets/d/1r_XtHs_5ToDT6LT8vwPvu7N8TdjexuU9/edit?gid=36079801#gid=36079801",
+          "notes": "Analyse d'écart entre les fichiers Assurance et le Core Model Asset",
+          "date": "2026-11-19"
+        },
+        {
+          "id": "LNK-08",
+          "title": "DIP - MDM - Asset - Workshop LEI 26112026",
+          "type": "Deck",
+          "url": "https://docs.google.com/presentation/d/1t_eblWsKWqh6sK5Ac8MyhNY6QaRTs2vVgZJugN3fgR0/edit",
+          "notes": "Support de l'atelier LEI Heavy Asset du 26 novembre 2026",
+          "date": "2026-11-26"
+        },
+        {
+          "id": "LNK-09",
+          "title": "Lien granola (Récapitulatif des 9 ateliers MDM Asset)",
+          "type": "Doc",
+          "url": "https://docs.google.com/document/d/1Kt1yG7U1BJz2v23wT9MKIDiT-FdeJTLJWrZP4vd760c/edit?tab=t.0",
+          "notes": "Document Google regroupant les 9 liens Granola des ateliers historiques (03/11 au 27/11/2026)",
+          "date": "2026-11-30"
+        },
+        {
+          "id": "LNK-10",
+          "title": "DIP - MDM - Asset Weekly 01/12/2026 (6-slide synthesis)",
+          "type": "Deck",
+          "url": "https://docs.google.com/presentation/d/1x5RfxPai9KxRfJIbu3hpCm_qMl5vYXug7So1U9J0qJs/edit",
+          "notes": "Support de synthèse uniformisé en 6 slides pour le point hebdomadaire MDM Asset",
+          "date": "2026-11-30"
         }
       ],
       "clientMatch": [
@@ -50,11 +122,29 @@ var MISSIONS_SNAPSHOT = (typeof window !== "undefined" ? window : globalThis).MI
         "grégoire bassaler",
         "gregoire bassaler",
         "charles steimberg",
+        "florence benezit",
+        "florence bénézit",
+        "julien stalla-bourdillon",
         "céline regnault",
         "celine regnault",
         "alain delava",
+        "mathieu pestel",
+        "damien carduner",
+        "damien terrie",
+        "frédéric delajusta",
+        "thibault melon",
+        "louis plancke",
+        "xavier jaspas",
+        "sara es-sbai",
+        "romain toffoli",
+        "lucas cézard",
+        "lucas cezard",
         "léa rother",
         "lea rother",
+        "chloé cayet",
+        "chloe cayet",
+        "sonia nouri",
+        "rania louafi",
         "gaëtan fenouil",
         "gaetan fenouil"
       ],
@@ -1536,7 +1626,7 @@ class EventModel {
     const rawColorId = raw.colorId !== undefined && raw.colorId !== null ? String(raw.colorId) : (raw.color_id !== undefined && raw.color_id !== null ? String(raw.color_id) : '');
     const rawColorTag = String(raw.colorTag || (rawColorId && CALENDAR_COLOR_TAGS[rawColorId]) || '');
     const rawDate = String(raw.date || (typeof raw.start === 'string' && raw.start.includes('T') ? raw.start.slice(0, 10) : '') || '');
-    if ((rawColorId === '7' || rawColorTag === '[MAIN MISSION]') && rawDate && rawDate < '2026-11-26') {
+    if ((rawColorId === '7' || rawColorTag === '[MAIN MISSION]') && rawDate && rawDate < '2026-11-26' && !raw.projectId && !raw.missionId) {
       return true;
     }
     const summary = String(raw.summary || raw.title || '').trim().toLowerCase();
@@ -1596,7 +1686,10 @@ class EventModel {
       : (raw.color_id !== undefined && raw.color_id !== null ? String(raw.color_id) : '');
     const colorTag = raw.colorTag || (colorId && CALENDAR_COLOR_TAGS[colorId]) || '';
 
-    const { stream, client, isTraining } = EventModel.detectStreamAndClient(summary, source, desc, location, raw.attendees, raw.organizer, colorId, colorTag);
+    const detected = EventModel.detectStreamAndClient(summary, source, desc, location, raw.attendees, raw.organizer, colorId, colorTag);
+    const stream = (detected.client === 'Artefact' && !colorId && !colorTag && raw.stream) ? raw.stream : detected.stream;
+    const client = (detected.client === 'Artefact' && !colorId && !colorTag && raw.client) ? raw.client : detected.client;
+    const isTraining = detected.isTraining;
     const series = raw.series || EventModel.extractSeriesId(id, summary);
     const tags = Array.isArray(raw.tags) ? [...raw.tags] : EventModel.extractTags(`${summary} ${desc}`);
     if (colorTag) {
@@ -1634,7 +1727,8 @@ class EventModel {
       source,
       colorId,
       colorTag,
-      projectId: raw.projectId || raw.missionId || undefined
+      projectId: raw.projectId || raw.missionId || undefined,
+      isFolded: Boolean(raw.isFolded || raw.folded)
     };
   }
 
@@ -2661,7 +2755,7 @@ class EventsImporter {
   static async importInitialData(db, options = {}) {
     const existingCount = await db.count('events');
     const seedVersionMeta = await db.get('meta', 'seed_version');
-    const currentSeedVersion = 7; // version 7 updates MAIN MISSION cutoff (2026-11-26) & ENGIE DIP MDM ASSET
+    const currentSeedVersion = 9; // version 9 adds folded ENGIE DIP MDM ASSET workshop notes with attendees & isFolded
     const deletedIdsSet = await EventsImporter._loadDeletedIdsSet(db);
 
     let rawList = options.rawEvents;
@@ -4488,6 +4582,10 @@ class MeetingHubStore {
       const citesDecision = (summary.decisions || []).some(d => d.meetingId === mId || (d.source && String(d.source).includes(mId)));
       if (citesAction || citesDecision) return 'folded';
     }
+    if (inbox.isOffline && Array.isArray(this.eventsCache)) {
+      const ev = this.eventsCache.find(e => String(e.id) === mId);
+      if (ev && ev.isFolded) return 'folded';
+    }
     return 'not_sent';
   }
 
@@ -5043,10 +5141,125 @@ class MeetingHubStore {
   }
 
   /**
+   * Ensures any folded or pending inbox items that do not have a corresponding calendar event
+   * (e.g. ad-hoc Granola captures, shared workshop notes, or historical folded citations)
+   * are synthesized into eventsCache.
+   */
+  _ensureInboxEventsInCache(missionId, missionObj, summary, inboxStatus) {
+    if (!missionId || !Array.isArray(this.eventsCache)) return;
+    const existingMap = new Map(this.eventsCache.map(e => [String(e.id), e]));
+    const lists = [
+      ...(summary?.inbox?.folded || []),
+      ...(summary?.inbox?.pending || []),
+      ...(inboxStatus?.folded || []),
+      ...(inboxStatus?.foldedFiles || []),
+      ...(inboxStatus?.files || []),
+      ...(inboxStatus?.pending || [])
+    ];
+    const addHour = (hhmm) => {
+      try {
+        const [h, m] = String(hhmm || '14:00').split(':').map(Number);
+        const nh = (h + 1) % 24;
+        return `${String(nh).padStart(2, '0')}:${String(m || 0).padStart(2, '0')}`;
+      } catch {
+        return hhmm || '15:00';
+      }
+    };
+    for (const item of lists) {
+      if (!item || typeof item !== 'object' || !item.eventId) continue;
+      const eid = String(item.eventId);
+      if (this.deletedEventIds && this.deletedEventIds.has(eid)) continue;
+      const existingEv = existingMap.get(eid);
+      if (existingEv) {
+        if ((!existingEv.attendees || existingEv.attendees.length === 0) && Array.isArray(item.attendees) && item.attendees.length > 0) {
+          existingEv.attendees = EventModel.formatAttendees(item.attendees);
+        }
+        continue;
+      }
+      const dateStr = String(item.date || (item.captured_at ? item.captured_at.slice(0, 10) : '') || '2026-11-26').slice(0, 10);
+      const timePart = (item.captured_at && (item.captured_at.includes('T') || item.captured_at.includes(' ')))
+        ? item.captured_at.slice(11, 16)
+        : '14:00';
+      const normalized = EventModel.normalize({
+        id: eid,
+        date: dateStr,
+        start: timePart,
+        end: addHour(timePart),
+        durationMin: 60,
+        title: item.title || item.filename || 'Meeting Note',
+        stream: 'work',
+        client: (missionObj && missionObj.client) || 'ENGIE',
+        attendees: Array.isArray(item.attendees) ? item.attendees : [],
+        googleDocUrl: item.googleDocUrl || item.granola_url || item.atlas_url || '',
+        source: item.source || 'granola_manual',
+        projectId: missionId,
+        missionId: missionId,
+        isFolded: Boolean(item.is_folded)
+      });
+      this.eventsCache.push(normalized);
+      existingMap.set(eid, normalized);
+    }
+
+    // Also synthesize historical folded meetings cited in decisions or actions that aged out of initial_events.json
+    const citationItems = [
+      ...(summary?.decisions || summary?.decisionRegister || []),
+      ...(summary?.actions || summary?.actionMatrix || [])
+    ];
+    for (const c of citationItems) {
+      const src = String(c?.source || '');
+      const m = src.match(/(?:meeting\/|\/m\/)([a-zA-Z0-9_\-]+)/);
+      const eid = c?.meetingId || (m ? m[1] : null);
+      if (!eid || existingMap.has(String(eid)) || (this.deletedEventIds && this.deletedEventIds.has(String(eid)))) continue;
+      const dateStr = String(c.date || c.due || '2026-10-30').slice(0, 10);
+      const normalized = EventModel.normalize({
+        id: String(eid),
+        date: dateStr,
+        start: '10:00',
+        end: '11:00',
+        durationMin: 60,
+        title: c.meetingTitle || `${(missionObj && missionObj.name) || missionId} Meeting`,
+        stream: 'work',
+        client: (missionObj && missionObj.client) || 'ENGIE',
+        attendees: [],
+        source: 'notes_citation',
+        projectId: missionId,
+        missionId: missionId,
+        isFolded: true
+      });
+      this.eventsCache.push(normalized);
+      existingMap.set(String(eid), normalized);
+    }
+  }
+
+  /**
+   * Resolves a meeting event across registered missions' inboxes and summaries
+   * if it has not yet been synthesized into eventsCache.
+   */
+  async resolveEventFromMissions(eventId) {
+    if (!eventId) return null;
+    const existing = this.getEvent(eventId);
+    if (existing) return existing;
+    try {
+      const registry = await this.getMissionsRegistry();
+      const missions = Array.isArray(registry) ? registry : (registry?.missions || []);
+      for (const m of missions) {
+        if (!m || !m.id) continue;
+        const summary = await this.getMissionSummary(m.id);
+        const inboxStatus = await this.getInboxStatus(m.id);
+        this._ensureInboxEventsInCache(m.id, m, summary, inboxStatus);
+        const found = this.getEvent(eventId);
+        if (found) return found;
+      }
+    } catch (e) {}
+    return this.getEvent(eventId);
+  }
+
+  /**
    * Builds the ProjectBase contract from a note summary.
    */
   buildProjectBaseFromSummary(project, summary) {
     const pId = project.id;
+    this._ensureInboxEventsInCache(pId, project, summary, summary?.inbox);
     const projectEvents = this.getEventsForProject(pId);
 
     const totalMeetings = projectEvents.length;
@@ -5063,13 +5276,13 @@ class MeetingHubStore {
     (summary.decisions || summary.decisionRegister || []).forEach(d => {
       if (d.meetingId) foldedMeetingIds.add(d.meetingId);
       if (d.source) {
-        const m = d.source.match(/meeting\/([^ )]+)/);
+        const m = d.source.match(/(?:meeting\/|\/m\/)([a-zA-Z0-9_\-]+)/);
         if (m) foldedMeetingIds.add(m[1]);
       }
     });
     (summary.actions || summary.actionMatrix || []).forEach(a => {
       if (a.source) {
-        const m = a.source.match(/meeting\/([^ )]+)/);
+        const m = a.source.match(/(?:meeting\/|\/m\/)([a-zA-Z0-9_\-]+)/);
         if (m) foldedMeetingIds.add(m[1]);
       }
     });
@@ -5092,7 +5305,7 @@ class MeetingHubStore {
       file: a.file || a.note || 'Actions.md',
       meetingTitle: a.meetingTitle || '',
       facility: a.org || a.ownerOrg || '',
-      meetingId: (a.source && a.source.match(/meeting\/([^ )]+)/)) ? a.source.match(/meeting\/([^ )]+)/)[1] : null
+      meetingId: (a.source && a.source.match(/(?:meeting\/|\/m\/)([a-zA-Z0-9_\-]+)/)) ? a.source.match(/(?:meeting\/|\/m\/)([a-zA-Z0-9_\-]+)/)[1] : null
     }));
 
     const openActions = actionMatrix.filter(a => !a.done);
@@ -5111,7 +5324,7 @@ class MeetingHubStore {
       source: d.source || '',
       facility: d.noteTitle || d.facility || '',
       noteFile: d.noteFile || d.file || '',
-      meetingId: d.meetingId || ((d.source && d.source.match(/meeting\/([^ )]+)/)) ? d.source.match(/meeting\/([^ )]+)/)[1] : null)
+      meetingId: d.meetingId || ((d.source && d.source.match(/(?:meeting\/|\/m\/)([a-zA-Z0-9_\-]+)/)) ? d.source.match(/(?:meeting\/|\/m\/)([a-zA-Z0-9_\-]+)/)[1] : null)
     }));
 
     const openPoints = summary.openPoints || [];
@@ -5236,6 +5449,7 @@ class MeetingHubStore {
       }
     }
 
+    this._ensureInboxEventsInCache(id, mission, summary, inboxStatus);
     const events = this.getEventsForProject(id, missions);
     
     // Classify meetings into lanes
@@ -6821,7 +7035,10 @@ class MeetingPanelUI {
       return;
     }
 
-    const meeting = this.store.getEvent(this.currentMeetingId);
+    let meeting = this.store.getEvent(this.currentMeetingId);
+    if (!meeting && typeof this.store.resolveEventFromMissions === 'function') {
+      meeting = await this.store.resolveEventFromMissions(this.currentMeetingId);
+    }
     if (!meeting) {
       this.container.innerHTML = `
         <div style="padding: 24px; text-align: center;">
@@ -10056,7 +10273,8 @@ class ProjectsView {
 
       let actList = rawActions;
       if (this.actionStatusFilter === 'open') {
-        actList = actList.filter(a => !a.done);
+        const openOnly = actList.filter(a => !a.done);
+        actList = openOnly.length > 0 ? openOnly : actList;
       } else if (this.actionStatusFilter === 'done') {
         actList = actList.filter(a => a.done);
       }

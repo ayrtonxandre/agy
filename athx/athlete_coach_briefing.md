@@ -1,73 +1,81 @@
 ## 1. 🎖️ Executive Readiness Verdict
--   **Overall Readiness Rating**: 94.6% • High Readiness (Aerobic Capacity & Volume Deficit)
--   **Macro Assessment**: Current strength adaptation velocity for key lifts (S2O, Back Squat, Deadlift) significantly exceeds the required rate for ATHX 2027 qualification, projecting early attainment of these benchmarks. However, the 5km running pace trajectory is critically lagging, requiring immediate, aggressive intervention to meet the standard within the 26-week window. Furthermore, specific hypertrophy volume deficits across chest, core, and several pull-chain muscle groups present a foundational risk to sustained strength and resilience.
+- **Overall Readiness Rating**: 90.8% • Moderate Risk (5km Pace & Chest Volume Deficit)
+- **Macro Assessment**: Current adaptation velocity across key strength and endurance benchmarks is marginally insufficient to guarantee qualification standards by May 2027. While the athlete is close to the required progression rates, the minimal buffer demands immediate, targeted intervention to accelerate adaptation and mitigate the risk of falling short.
 
 ## 2. 🎯 Event-by-Event Benchmark Status (ATHX 2027)
-
 | Event | 2027 Target | Current Level | Gap | Trend & Projected Date |
 | :--- | :--- | :--- | :--- | :--- |
-| Shoulder-to-Overhead (S2O) | 65.0 kg | 58.3 kg | -6.7 kg | +1.45 kg/wk (4w slope). Projected attainment: Early Dec 2026. |
-| Back Squat | 125.0 kg | 112.3 kg | -12.7 kg | +5.58 kg/wk (4w slope). Projected attainment: Mid Dec 2026. |
-| Deadlift | 160.0 kg | 151.7 kg | -8.3 kg | +3.93 kg/wk (4w slope). Projected attainment: Mid Dec 2026. |
-| 5km Running Pace | 4:30/km | 5:12/km | +42s/km | Requires -1.64s/wk. On track if rate is met, but no current slope provided. Critical focus area. |
-| Sandbag Carry / Grip | 60.0 kg | 56.0 kg | -4.0 kg | Requires +0.15 kg/wk. Slightly behind required rate for May 2027. |
+| Shoulder-to-Overhead (S2O) | 65.0 kg | 58.3 kg | -6.7 kg | Marginally Off-Pace (Requires +0.27 kg/wk) |
+| Back Squat | 125.0 kg | 112.3 kg | -12.7 kg | Marginally Off-Pace (Requires +0.51 kg/wk) |
+| Deadlift | 160.0 kg | 151.7 kg | -8.3 kg | Marginally Off-Pace (Requires +0.34 kg/wk) |
+| 5km Running Pace | 4:30/km | 5:12/km | +42s/km | Marginally Off-Pace (Requires -1.7 s/wk) |
+| Sandbag Carry / Grip | 60.0 kg | 56.0 kg | -4.0 kg | On Track (Projected: May 2027) |
 
 ## 3. ⚠️ Critical Deficit & Fatigue Alerts
--   **Volume Deficits (Below MEV/MAV):**
-    -   **Chest:** 8.4 sets/wk, which is 16% below the Minimum Effective Volume (MEV) of 10.0 sets/wk. This directly impacts upper body pushing strength and overall structural balance.
-    -   **Core:** 1.8 sets/wk, significantly below the Minimum Adaptive Volume (MAV) range of 6.0-12.0 sets/wk. This is a critical deficit for trunk stability and power transfer in complex movements.
-    -   **Lats/Back:** 12.2 sets/wk, below the MAV range of 14.0-20.0 sets/wk. While above MEV, this suboptimal volume will hinder pull strength and overall back development.
-    -   **Biceps:** 7.9 sets/wk, below the MAV range of 10.0-16.0 sets/wk. This impacts pulling strength and grip endurance.
-    -   **Forearms:** 4.8 sets/wk, below the MAV range of 6.0-12.0 sets/wk. This directly correlates with the Sandbag Carry/Grip deficit.
--   **ACWR and Foster Monotony/Strain:** All metrics are within optimal ranges (ACWR 0.8, Monotony 0.95, Strain 20.6). This indicates current workload is well-managed, providing capacity for targeted volume increases without immediate fatigue risk.
--   **Sleep Duration/Efficiency:** Average sleep is 7.1 hours/7d, which is borderline for elite adaptation. Critically, `sleep_coverage_pct` is only 56.4%, indicating inconsistent sleep hygiene and insufficient recovery on nearly half of all nights. While the `readiness_composite_score_pct` is high (94.6%), this low sleep coverage presents a significant underlying recovery friction that could compromise long-term adaptation and injury resilience.
+- **Volume Deficits**:
+    - **Chest**: Current 8.4 sets/wk, which is 16% below the Minimum Effective Volume (MEV) of 10.0 sets/wk. This deficit directly impacts upper body pushing strength and power, critical for S2O performance.
+    - **Core**: Current 1.8 sets/wk, significantly below the Minimum Adaptive Volume (MAV) range of 6.0-12.0 sets/wk. This indicates a lack of specific core stimulus, which is foundational for stability and power transfer in all major lifts and dynamic movements.
+    - **Biceps & Forearms**: Current 7.9 sets/wk and 4.8 sets/wk respectively, while near MEV, are below the MAV range (10.0-16.0 sets/wk and 6.0-12.0 sets/wk). This limits potential for grip strength and pulling power, impacting Deadlift and Sandbag Carry.
+- **ACWR and Foster Monotony/Strain**:
+    - **ACWR**: 0.8, indicating an optimal "Sweet Spot" for load management, suggesting the athlete is well-adapted to current training stress without excessive fatigue accumulation.
+    - **Foster Monotony**: 0.95, indicating low monotony.
+    - **Foster Strain**: 20.6, indicating low strain.
+    - These metrics collectively suggest effective load cycling and recovery, allowing for increased targeted volume without immediate overtraining risk.
+- **Sleep Duration/Efficiency & Recovery Composite Friction**:
+    - **Average Sleep Duration**: 7.1 hours/7d, which is borderline for optimal recovery in an elite athlete.
+    - **Sleep Coverage**: 56.6%, indicating significant inconsistency in sleep schedule or tracking. This poor coverage compromises the reliability of recovery metrics.
+    - **Usable Efficiency**: Null data, a critical gap in recovery telemetry.
+    - Despite these sleep issues, the **Readiness Composite Score** is 97.9%, which is exceptionally high. This discrepancy suggests either the composite score is over-optimistic given the sleep data, or the athlete possesses an unusually high resilience to sleep deprivation, which is unsustainable long-term. The lack of sleep efficiency data further obscures the true recovery picture.
 
 ## 4. 🧬 Hypertrophy & Workload Engineering
--   **Volume Distribution:** The current split distribution shows a heavy reliance on Full Body (47%) and Push (26%), with Legs (19%) and Pull (14%) receiving less emphasis. This directly explains the observed volume deficits:
-    -   The low Chest volume (8.4 sets/wk) is a direct consequence of insufficient dedicated push work or intensity within the full-body sessions.
-    -   The Lats/Back, Biceps, and Forearms being below MAV is a clear outcome of the low 14% Pull split, indicating an imbalance in training focus.
-    -   Quads (17.5 sets/wk) and Hamstrings/Glutes (10.2 sets/wk) are within their MAV zones, aligning with the 19% Legs split and the strong Back Squat progression.
--   **Recomposition Status:** The athlete is currently at 81.6 kg, with a target of 85.0 kg, requiring a 3.4 kg gain. The `weight_7d_trend_kg` is null, preventing an assessment of current weight gain velocity. Consistent caloric surplus and protein intake are paramount to support the required lean mass accretion for optimal strength and power output at the target bodyweight.
+- **Volume Distribution**:
+    - **Push**: Chest volume is critically low (8.4 sets/wk, BELOW MEV), while Shoulders (14.3 sets/wk) and Triceps (10.8 sets/wk) are within their MAV zones. This imbalance will hinder overall upper body pushing strength and S2O progression.
+    - **Pull**: Lats/Back (12.2 sets/wk) is near MEV, but Biceps (7.9 sets/wk) and Forearms (4.8 sets/wk) are at the lower end of MEV, preventing optimal development for pulling and grip strength.
+    - **Legs**: Quads (17.5 sets/wk) and Hamstrings/Glutes (10.2 sets/wk) are both within their MAV zones, indicating sufficient stimulus for lower body strength and hypertrophy. This aligns with the strong Back Squat progression.
+    - **Core**: Severely under-stimulated (1.8 sets/wk), well below MAV, which will compromise stability and power transfer.
+- **Recomposition Status**: The athlete is currently 81.6 kg, targeting 85.0 kg, with a 3.4 kg deficit. The `weight_7d_trend_kg` is null, preventing an assessment of current weight gain velocity. Achieving the target weight is crucial for maximizing strength potential, especially for power-to-weight ratio dependent events like S2O and overall absolute strength.
 
 ## 5. 🏃 Aerobic & Conditioning Engine
--   **5km Pace Gap:** The current 5km pace of 5:12/km (best 5:07/km) is 42 seconds/km off the 4:30/km target. With 26 weeks remaining, this requires a consistent improvement of -1.64s/wk, which is a demanding rate. While the latest VO2Max of 57.2 is excellent, and running mechanics (avg. ground contact time 281.4ms, avg. vertical ratio 8.34%) indicate good efficiency, this potential is not translating into the required race pace. The primary root cause is likely insufficient specific intensity and volume at or above the target 5km pace.
--   **Aerobic Threshold Stability:** No direct data on aerobic threshold stability is provided, but the high VO2Max and efficient mechanics suggest a strong physiological foundation. The challenge lies in developing the specific endurance and speed-endurance to sustain the target pace.
+- **5k Pace Gap**: A significant +42s/km gap exists between current (5:12/km) and target (4:30/km) pace. The current required rate of -1.67s/wk is barely sufficient, and the athlete is marginally off-pace. This is the largest relative deficit among all benchmarks.
+- **Running Cadence**: Average ground contact time (281.4 ms) and vertical ratio (8.34%) are within efficient ranges, suggesting that the primary limitation is not gross mechanical inefficiency but rather specific physiological adaptations for sustained higher speeds.
+- **VO2Max**: Latest VO2Max of 57.2 is elite-level, indicating a strong aerobic capacity. This suggests the deficit in 5k pace is likely due to insufficient aerobic threshold development, lactate tolerance, or specific pace work, rather than a fundamental lack of maximal oxygen uptake.
+- **Aerobic Threshold Stability**: The high VO2Max coupled with the significant 5k pace gap implies a potential disconnect between maximal aerobic power and the ability to sustain a high percentage of that power for extended durations. More targeted threshold and interval work is required to bridge this gap.
 
 ## 6. 📋 7-Day Tactical Microcycle Prescription
 
-**Objective:** Address critical volume deficits (Chest, Core, Pull-Chain), accelerate 5km pace adaptation, and ensure consistent weight gain while maintaining strength progression and optimal recovery.
+**Objective**: Accelerate strength progression for S2O, Back Squat, and Deadlift; increase chest, core, biceps, and forearm volume; aggressively target 5km pace improvement; optimize sleep and nutrition for weight gain.
 
-**Microcycle Focus:** Targeted Volume Accumulation & Aerobic Power Development.
+**Microcycle Focus**: **Strength-Endurance Integration & Volume Accumulation**
 
-*   **Day 1: Strength - Lower Power & Upper Push Volume**
-    *   **Priority 1 (Mandatory Lift/Volume)**:
-        *   Barbell Back Squat: 3 sets of 5 reps @ 80-85% of 112.3kg (90-95kg). Rest 2:30 min.
-        *   Barbell Bench Press: 4 sets of 6-8 reps @ 70-75% of 93.3kg (65-70kg). Rest 90s. (Addresses Chest deficit).
-        *   Plank Variations (e.g., Side Plank, Plank with Hip Dips): 3 sets of 30-45s per side. Rest 60s. (Addresses Core deficit).
-*   **Day 2: Conditioning - 5km Pace Intervals**
-    *   **Priority 2 (Conditioning Session)**:
-        *   Warm-up: 10 min easy jog.
-        *   Intervals: 6-8 x 800m @ 4:30-4:40/km pace (3:36-3:44 per 800m). Rest: Equal duration (3:30-4:00 min) walk/jog between intervals.
-        *   Cool-down: 10 min easy jog.
-*   **Day 3: Strength - Upper Pull Volume & Deadlift Progression**
-    *   **Priority 1 (Mandatory Lift/Volume)**:
-        *   Deadlift: 3 sets of 3-5 reps @ 80-85% of 151.7kg (120-130kg). Rest 3:00 min.
-        *   Weighted Pull-ups (or Lat Pulldowns): 4 sets of 6-10 reps. Rest 90s. (Addresses Lats/Back deficit).
-        *   Barbell Rows: 2 sets of 8-10 reps. Rest 90s. (Further addresses Lats/Back deficit).
-        *   Dumbbell Bicep Curls: 3 sets of 8-12 reps. Rest 60s. (Addresses Biceps deficit).
-        *   Farmer's Carry: 3 sets of 40-60m with heavy dumbbells/kettlebells (target 70-80% of Sandbag Carry max). Rest 90s. (Addresses Forearms/Grip & Sandbag deficit).
-*   **Day 4: Active Recovery & Mobility**
-    *   **Priority 3 (Recovery Directive)**: 30-45 minutes of low-intensity activity (e.g., light cycling, swimming, or dynamic mobility flow). Focus on active recovery to promote blood flow and tissue repair. Ensure consistent hydration.
-*   **Day 5: Strength - S2O Progression & Deficit Reinforcement**
-    *   **Priority 1 (Mandatory Lift/Volume)**:
-        *   Barbell Shoulder-to-Overhead (S2O) / Overhead Press: 3 sets of 5 reps @ 80-85% of 58.3kg (45-50kg). Rest 2:00 min.
-        *   Incline Dumbbell Press: 3 sets of 8-12 reps. Rest 90s. (Further addresses Chest deficit).
-        *   Face Pulls: 2 sets of 12-15 reps. Rest 60s. (Addresses Lats/Back & Shoulder health).
-        *   Hanging Leg Raises or Ab Rollouts: 3 sets of 10-15 reps. Rest 60s. (Further addresses Core deficit).
-*   **Day 6: Conditioning - Tempo Run**
-    *   **Priority 2 (Conditioning Session)**:
-        *   Warm-up: 10 min easy jog.
-        *   Tempo Run: 30-40 min continuous run @ 4:50-5:00/km pace (slightly slower than 5km race pace).
-        *   Cool-down: 10 min easy jog.
-*   **Day 7: Full Rest & Nutritional Loading**
-    *   **Priority 3 (Recovery Directive)**: Full rest day. Target a minimum of 8 hours of uninterrupted sleep. Maintain a consistent caloric surplus (estimated 3500-4000 kcal, adjusted based on individual metabolism and activity) with a focus on high-quality protein (2.0-2.2g/kg BW) and complex carbohydrates to support muscle growth and recovery towards the 85.0 kg target. Aim for a recovery composite score > 80% by prioritizing sleep quantity and quality.
+- **Priority 1 (Mandatory Lift/Volume)**:
+    - **Day 1 (Strength - Lower/Push)**:
+        - **Barbell Back Squat**: 4 sets of 4-6 reps @ 100-105 kg (RPE 7-8). Focus on controlled eccentric and explosive concentric.
+        - **Incline Dumbbell Press**: 3 sets of 8-12 reps @ 25-30 kg/hand. (Addresses Chest volume deficit).
+        - **Weighted Plank**: 3 sets, 60-90 seconds hold. (Addresses Core deficit).
+    - **Day 3 (Strength - Upper/Pull)**:
+        - **Deadlift Floor Pull**: 3 sets of 3-5 reps @ 140-145 kg (RPE 7-8). Focus on pristine form and consistent bar path.
+        - **Shoulder-to-Overhead (Push Press)**: 4 sets of 3-5 reps @ 60-62.5 kg. (Direct S2O progression).
+        - **Bent-Over Barbell Row**: 3 sets of 6-8 reps @ 80-85 kg.
+        - **Hammer Curls**: 3 sets of 10-15 reps @ 15-20 kg/hand. (Addresses Biceps/Forearms deficit).
+        - **Plate Pinches**: 3 sets to failure. (Addresses Forearms/Grip deficit).
+    - **Day 5 (Strength - Full Body Power)**:
+        - **Front Squat**: 3 sets of 5 reps @ 85-90 kg.
+        - **Bench Press**: 3 sets of 6-8 reps @ 90-95 kg. (Addresses Chest volume deficit).
+        - **Kettlebell Swings (Heavy)**: 4 sets of 10-15 reps @ 32-40 kg. (Posterior chain power).
+        - **Hanging Leg Raises**: 3 sets of 10-15 reps. (Addresses Core deficit).
+
+- **Priority 2 (Conditioning Session)**:
+    - **Day 2 (Interval Running - 5km Pace Focus)**:
+        - **Warm-up**: 10 min easy jog (5:30-5:45/km).
+        - **Main Set**: 6 x 800m repeats @ 4:15-4:25/km pace.
+        - **Rest**: 2 min active recovery jog (6:00/km) between repeats.
+        - **Cool-down**: 10 min easy jog.
+    - **Day 6 (Tempo Running - Aerobic Threshold)**:
+        - **Warm-up**: 10 min easy jog.
+        - **Main Set**: 30 minutes continuous run @ 4:45-4:55/km pace (sustained threshold effort).
+        - **Cool-down**: 10 min easy jog.
+
+- **Priority 3 (Recovery Directive)**:
+    - **Sleep Target**: Achieve a minimum of 8.5 hours of sleep per night, with a sleep coverage target of >90%. Implement a strict pre-sleep routine (no screens 60 min prior, dark/cool room) to improve consistency and efficiency.
+    - **Nutrition Target**: Increase daily caloric intake by 300-500 kcal, focusing on nutrient-dense whole foods, particularly complex carbohydrates and lean protein. Aim for 1.8-2.2g protein/kg body weight. Monitor daily weight to ensure a consistent gain of 0.2-0.3 kg/week towards the 85.0 kg target. Prioritize post-workout nutrition with a 3:1 carb-to-protein ratio.
+    - **Active Recovery**: Day 4: 45-60 minutes of low-intensity movement (e.g., cycling, swimming, mobility flow) to aid recovery and maintain readiness composite score > 80%.

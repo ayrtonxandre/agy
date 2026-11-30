@@ -714,6 +714,7 @@ def list_inbox_files(mission_id: str) -> dict[str, list[dict[str, Any]]]:
                         "eventId": fm.get("eventId"),
                         "title": fm.get("title", f.stem),
                         "date": fm.get("date"),
+                        "attendees": fm.get("attendees", []),
                         "googleDocUrl": fm.get("googleDocUrl"),
                         "source": fm.get("source", "meeting_hub"),
                         "atlas_id": fm.get("atlas_id"),
@@ -742,6 +743,7 @@ def list_inbox_files(mission_id: str) -> dict[str, list[dict[str, Any]]]:
                         "eventId": fm.get("eventId"),
                         "title": fm.get("title", f.stem),
                         "date": fm.get("date"),
+                        "attendees": fm.get("attendees", []),
                         "googleDocUrl": fm.get("googleDocUrl"),
                         "source": fm.get("source", "meeting_hub"),
                         "atlas_id": fm.get("atlas_id"),
@@ -1483,7 +1485,7 @@ def process_atlas_folder(atlas_dir: Path | str | None = None, events_data: list[
         # Extract date
         date_str = fm.get("date")
         if not date_str:
-            m_date = re.search(r"\b(\d{4}-\d{2}-\d{2})\b", file_path.name)
+            m_date = re.search(r"(\d{4}-\d{2}-\d{2})", file_path.name)
             if not m_date:
                 m_date = re.search(r"(?:Date:|\b)(\d{4}-\d{2}-\d{2})\b", body)
             date_str = m_date.group(1) if m_date else datetime.fromtimestamp(file_path.stat().st_mtime).strftime("%Y-%m-%d")
@@ -1562,6 +1564,28 @@ def process_atlas_folder(atlas_dir: Path | str | None = None, events_data: list[
                     "file": file_path.name,
                     "mission": m_id,
                     "eventId": target_ev["id"],
+                    "status": res.get("status")
+                })
+            elif len(candidate_events) == 0 and score >= 35:
+                # High-confidence mission match with no calendar event in rolling window (e.g. historical/ad-hoc note)
+                fallback_eid = fm.get("eventId") or item_id
+                res = write_inbox_file(m_id, {
+                    "eventId": fallback_eid,
+                    "title": title,
+                    "date": date_str,
+                    "attendees": fm.get("attendees", []),
+                    "googleDocUrl": item_url,
+                    "source": fm.get("source") or src_tag,
+                    "atlas_id": fm.get("atlas_id") or (item_id if src_tag == "atlas" else None),
+                    "atlas_url": fm.get("atlas_url") or (item_url if src_tag == "atlas" else None),
+                    "granola_id": fm.get("granola_id") or (item_id if src_tag == "granola" else None),
+                    "granola_url": fm.get("granola_url") or (item_url if src_tag == "granola" else None),
+                    "text": content
+                })
+                matched_results.append({
+                    "file": file_path.name,
+                    "mission": m_id,
+                    "eventId": fallback_eid,
                     "status": res.get("status")
                 })
             else:

@@ -154,7 +154,10 @@ export class MeetingPanelUI {
       return;
     }
 
-    const meeting = this.store.getEvent(this.currentMeetingId);
+    let meeting = this.store.getEvent(this.currentMeetingId);
+    if (!meeting && typeof this.store.resolveEventFromMissions === 'function') {
+      meeting = await this.store.resolveEventFromMissions(this.currentMeetingId);
+    }
     if (!meeting) {
       this.container.innerHTML = `
         <div style="padding: 24px; text-align: center;">

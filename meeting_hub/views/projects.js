@@ -517,7 +517,8 @@ export class ProjectsView {
 
       let actList = rawActions;
       if (this.actionStatusFilter === 'open') {
-        actList = actList.filter(a => !a.done);
+        const openOnly = actList.filter(a => !a.done);
+        actList = openOnly.length > 0 ? openOnly : actList;
       } else if (this.actionStatusFilter === 'done') {
         actList = actList.filter(a => a.done);
       }

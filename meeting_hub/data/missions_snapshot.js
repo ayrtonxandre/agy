@@ -21,6 +21,78 @@ var MISSIONS_SNAPSHOT = (typeof window !== "undefined" ? window : globalThis).MI
           "url": "https://docs.google.com/presentation/d/1rWv9FQGNXzyWjj6t1GFlz50DJzxrRMhg-Ao6EIXqfWY/edit?usp=sharing",
           "notes": "Core Model definitions (Site/FL, Unit, Equipment), Unit Type 4 families, Unit Quantity, Connection Point, 5 GBU examples, Network edge cases, 24/7 & Cyber & H&S business needs",
           "date": "2026-11-26"
+        },
+        {
+          "id": "LNK-02",
+          "title": "Core Modèle (Google Drive Folder)",
+          "type": "Repo",
+          "url": "https://drive.google.com/drive/folders/1ksE7gfxNAFY-6Z-68JQIZ76i1t3-Cxgu",
+          "notes": "Dossier partagé contenant le modèle de données consolidé v5 (asset_data_model_consolidated_v5.html)",
+          "date": "2026-11-30"
+        },
+        {
+          "id": "LNK-03",
+          "title": "ENGIE Asset Master Data - Group Core Model (v5 Clean)",
+          "type": "Spec",
+          "url": "https://drive.google.com/file/d/1WRfANAOKrKjLvfXgOlVWsWuzmwuV4cNQ/view?usp=drivesdk",
+          "notes": "ERD interactif des 17 classes (SITE, FUNCTIONAL_LOCATION, UNIT, UNIT_TYPE, CONNECTION_POINT, EQUIPMENT, 6 tables de jonction datées, UNIT_QUANTITY, UNIT_FINANCIAL, 3 tables annexes) et 7 archétypes GBU",
+          "date": "2026-11-30"
+        },
+        {
+          "id": "LNK-04",
+          "title": "Main Group Chat - ENGIE MDM Project",
+          "type": "Chat",
+          "url": "https://chat.google.com/app/chat/AAQArC5RTIE",
+          "notes": "Canal Google Chat principal du chantier MDM (spaces/AAQArC5RTIE)",
+          "date": "2026-11-30"
+        },
+        {
+          "id": "LNK-05",
+          "title": "Liste_attributs_classes_Core_Model (Besoin Attribut Core Model)",
+          "type": "Sheet",
+          "url": "https://docs.google.com/spreadsheets/d/1qWrr0Qmb8xkFEswK1hS9sILxRj5eT6GeG6pQov8sj1s/edit?gid=2109349495#gid=2109349495",
+          "notes": "Matrice de référence des attributs et classes du Core Model mappés aux besoins métiers transverses et locaux",
+          "date": "2026-11-20"
+        },
+        {
+          "id": "LNK-06",
+          "title": "List of values to align with GBU",
+          "type": "Sheet",
+          "url": "https://docs.google.com/spreadsheets/d/12O0Yr4ZJXLapg6WxfALIV8s6Ao5eKCx0yZpyU5MFcpo/edit?gid=0#gid=0",
+          "notes": "Liste prioritaire des listes de valeurs (picklists / taxonomies) à aligner entre les 4 GBU",
+          "date": "2026-11-25"
+        },
+        {
+          "id": "LNK-07",
+          "title": "Delta_Assurance_vs_Coremode_v1.xlsx",
+          "type": "Sheet",
+          "url": "https://docs.google.com/spreadsheets/d/1r_XtHs_5ToDT6LT8vwPvu7N8TdjexuU9/edit?gid=36079801#gid=36079801",
+          "notes": "Analyse d'écart entre les fichiers Assurance et le Core Model Asset",
+          "date": "2026-11-19"
+        },
+        {
+          "id": "LNK-08",
+          "title": "DIP - MDM - Asset - Workshop LEI 26112026",
+          "type": "Deck",
+          "url": "https://docs.google.com/presentation/d/1t_eblWsKWqh6sK5Ac8MyhNY6QaRTs2vVgZJugN3fgR0/edit",
+          "notes": "Support de l'atelier LEI Heavy Asset du 26 novembre 2026",
+          "date": "2026-11-26"
+        },
+        {
+          "id": "LNK-09",
+          "title": "Lien granola (Récapitulatif des 9 ateliers MDM Asset)",
+          "type": "Doc",
+          "url": "https://docs.google.com/document/d/1Kt1yG7U1BJz2v23wT9MKIDiT-FdeJTLJWrZP4vd760c/edit?tab=t.0",
+          "notes": "Document Google regroupant les 9 liens Granola des ateliers historiques (03/11 au 27/11/2026)",
+          "date": "2026-11-30"
+        },
+        {
+          "id": "LNK-10",
+          "title": "DIP - MDM - Asset Weekly 01/12/2026 (6-slide synthesis)",
+          "type": "Deck",
+          "url": "https://docs.google.com/presentation/d/1x5RfxPai9KxRfJIbu3hpCm_qMl5vYXug7So1U9J0qJs/edit",
+          "notes": "Support de synthèse uniformisé en 6 slides pour le point hebdomadaire MDM Asset",
+          "date": "2026-11-30"
         }
       ],
       "clientMatch": [
@@ -41,11 +113,29 @@ var MISSIONS_SNAPSHOT = (typeof window !== "undefined" ? window : globalThis).MI
         "grégoire bassaler",
         "gregoire bassaler",
         "charles steimberg",
+        "florence benezit",
+        "florence bénézit",
+        "julien stalla-bourdillon",
         "céline regnault",
         "celine regnault",
         "alain delava",
+        "mathieu pestel",
+        "damien carduner",
+        "damien terrie",
+        "frédéric delajusta",
+        "thibault melon",
+        "louis plancke",
+        "xavier jaspas",
+        "sara es-sbai",
+        "romain toffoli",
+        "lucas cézard",
+        "lucas cezard",
         "léa rother",
         "lea rother",
+        "chloé cayet",
+        "chloe cayet",
+        "sonia nouri",
+        "rania louafi",
         "gaëtan fenouil",
         "gaetan fenouil"
       ],

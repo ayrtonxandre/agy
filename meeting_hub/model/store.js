@@ -893,6 +893,10 @@ export class MeetingHubStore {
       const citesDecision = (summary.decisions || []).some(d => d.meetingId === mId || (d.source && String(d.source).includes(mId)));
       if (citesAction || citesDecision) return 'folded';
     }
+    if (inbox.isOffline && Array.isArray(this.eventsCache)) {
+      const ev = this.eventsCache.find(e => String(e.id) === mId);
+      if (ev && ev.isFolded) return 'folded';
+    }
     return 'not_sent';
   }
 
@@ -1448,10 +1452,125 @@ export class MeetingHubStore {
   }
 
   /**
+   * Ensures any folded or pending inbox items that do not have a corresponding calendar event
+   * (e.g. ad-hoc Granola captures, shared workshop notes, or historical folded citations)
+   * are synthesized into eventsCache.
+   */
+  _ensureInboxEventsInCache(missionId, missionObj, summary, inboxStatus) {
+    if (!missionId || !Array.isArray(this.eventsCache)) return;
+    const existingMap = new Map(this.eventsCache.map(e => [String(e.id), e]));
+    const lists = [
+      ...(summary?.inbox?.folded || []),
+      ...(summary?.inbox?.pending || []),
+      ...(inboxStatus?.folded || []),
+      ...(inboxStatus?.foldedFiles || []),
+      ...(inboxStatus?.files || []),
+      ...(inboxStatus?.pending || [])
+    ];
+    const addHour = (hhmm) => {
+      try {
+        const [h, m] = String(hhmm || '14:00').split(':').map(Number);
+        const nh = (h + 1) % 24;
+        return `${String(nh).padStart(2, '0')}:${String(m || 0).padStart(2, '0')}`;
+      } catch {
+        return hhmm || '15:00';
+      }
+    };
+    for (const item of lists) {
+      if (!item || typeof item !== 'object' || !item.eventId) continue;
+      const eid = String(item.eventId);
+      if (this.deletedEventIds && this.deletedEventIds.has(eid)) continue;
+      const existingEv = existingMap.get(eid);
+      if (existingEv) {
+        if ((!existingEv.attendees || existingEv.attendees.length === 0) && Array.isArray(item.attendees) && item.attendees.length > 0) {
+          existingEv.attendees = EventModel.formatAttendees(item.attendees);
+        }
+        continue;
+      }
+      const dateStr = String(item.date || (item.captured_at ? item.captured_at.slice(0, 10) : '') || '2026-11-26').slice(0, 10);
+      const timePart = (item.captured_at && (item.captured_at.includes('T') || item.captured_at.includes(' ')))
+        ? item.captured_at.slice(11, 16)
+        : '14:00';
+      const normalized = EventModel.normalize({
+        id: eid,
+        date: dateStr,
+        start: timePart,
+        end: addHour(timePart),
+        durationMin: 60,
+        title: item.title || item.filename || 'Meeting Note',
+        stream: 'work',
+        client: (missionObj && missionObj.client) || 'ENGIE',
+        attendees: Array.isArray(item.attendees) ? item.attendees : [],
+        googleDocUrl: item.googleDocUrl || item.granola_url || item.atlas_url || '',
+        source: item.source || 'granola_manual',
+        projectId: missionId,
+        missionId: missionId,
+        isFolded: Boolean(item.is_folded)
+      });
+      this.eventsCache.push(normalized);
+      existingMap.set(eid, normalized);
+    }
+
+    // Also synthesize historical folded meetings cited in decisions or actions that aged out of initial_events.json
+    const citationItems = [
+      ...(summary?.decisions || summary?.decisionRegister || []),
+      ...(summary?.actions || summary?.actionMatrix || [])
+    ];
+    for (const c of citationItems) {
+      const src = String(c?.source || '');
+      const m = src.match(/(?:meeting\/|\/m\/)([a-zA-Z0-9_\-]+)/);
+      const eid = c?.meetingId || (m ? m[1] : null);
+      if (!eid || existingMap.has(String(eid)) || (this.deletedEventIds && this.deletedEventIds.has(String(eid)))) continue;
+      const dateStr = String(c.date || c.due || '2026-10-30').slice(0, 10);
+      const normalized = EventModel.normalize({
+        id: String(eid),
+        date: dateStr,
+        start: '10:00',
+        end: '11:00',
+        durationMin: 60,
+        title: c.meetingTitle || `${(missionObj && missionObj.name) || missionId} Meeting`,
+        stream: 'work',
+        client: (missionObj && missionObj.client) || 'ENGIE',
+        attendees: [],
+        source: 'notes_citation',
+        projectId: missionId,
+        missionId: missionId,
+        isFolded: true
+      });
+      this.eventsCache.push(normalized);
+      existingMap.set(String(eid), normalized);
+    }
+  }
+
+  /**
+   * Resolves a meeting event across registered missions' inboxes and summaries
+   * if it has not yet been synthesized into eventsCache.
+   */
+  async resolveEventFromMissions(eventId) {
+    if (!eventId) return null;
+    const existing = this.getEvent(eventId);
+    if (existing) return existing;
+    try {
+      const registry = await this.getMissionsRegistry();
+      const missions = Array.isArray(registry) ? registry : (registry?.missions || []);
+      for (const m of missions) {
+        if (!m || !m.id) continue;
+        const summary = await this.getMissionSummary(m.id);
+        const inboxStatus = await this.getInboxStatus(m.id);
+        this._ensureInboxEventsInCache(m.id, m, summary, inboxStatus);
+        const found = this.getEvent(eventId);
+        if (found) return found;
+      }
+    } catch (e) {}
+    return this.getEvent(eventId);
+  }
+
+  /**
    * Builds the ProjectBase contract from a note summary.
    */
   buildProjectBaseFromSummary(project, summary) {
     const pId = project.id;
+    this._ensureInboxEventsInCache(pId, project, summary, summary?.inbox);
     const projectEvents = this.getEventsForProject(pId);
 
     const totalMeetings = projectEvents.length;
@@ -1468,13 +1587,13 @@ export class MeetingHubStore {
     (summary.decisions || summary.decisionRegister || []).forEach(d => {
       if (d.meetingId) foldedMeetingIds.add(d.meetingId);
       if (d.source) {
-        const m = d.source.match(/meeting\/([^ )]+)/);
+        const m = d.source.match(/(?:meeting\/|\/m\/)([a-zA-Z0-9_\-]+)/);
         if (m) foldedMeetingIds.add(m[1]);
       }
     });
     (summary.actions || summary.actionMatrix || []).forEach(a => {
       if (a.source) {
-        const m = a.source.match(/meeting\/([^ )]+)/);
+        const m = a.source.match(/(?:meeting\/|\/m\/)([a-zA-Z0-9_\-]+)/);
         if (m) foldedMeetingIds.add(m[1]);
       }
     });
@@ -1497,7 +1616,7 @@ export class MeetingHubStore {
       file: a.file || a.note || 'Actions.md',
       meetingTitle: a.meetingTitle || '',
       facility: a.org || a.ownerOrg || '',
-      meetingId: (a.source && a.source.match(/meeting\/([^ )]+)/)) ? a.source.match(/meeting\/([^ )]+)/)[1] : null
+      meetingId: (a.source && a.source.match(/(?:meeting\/|\/m\/)([a-zA-Z0-9_\-]+)/)) ? a.source.match(/(?:meeting\/|\/m\/)([a-zA-Z0-9_\-]+)/)[1] : null
     }));
 
     const openActions = actionMatrix.filter(a => !a.done);
@@ -1516,7 +1635,7 @@ export class MeetingHubStore {
       source: d.source || '',
       facility: d.noteTitle || d.facility || '',
       noteFile: d.noteFile || d.file || '',
-      meetingId: d.meetingId || ((d.source && d.source.match(/meeting\/([^ )]+)/)) ? d.source.match(/meeting\/([^ )]+)/)[1] : null)
+      meetingId: d.meetingId || ((d.source && d.source.match(/(?:meeting\/|\/m\/)([a-zA-Z0-9_\-]+)/)) ? d.source.match(/(?:meeting\/|\/m\/)([a-zA-Z0-9_\-]+)/)[1] : null)
     }));
 
     const openPoints = summary.openPoints || [];
@@ -1641,6 +1760,7 @@ export class MeetingHubStore {
       }
     }
 
+    this._ensureInboxEventsInCache(id, mission, summary, inboxStatus);
     const events = this.getEventsForProject(id, missions);
     
     // Classify meetings into lanes

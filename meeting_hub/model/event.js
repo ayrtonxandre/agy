@@ -22,7 +22,7 @@ export class EventModel {
     const rawColorId = raw.colorId !== undefined && raw.colorId !== null ? String(raw.colorId) : (raw.color_id !== undefined && raw.color_id !== null ? String(raw.color_id) : '');
     const rawColorTag = String(raw.colorTag || (rawColorId && CALENDAR_COLOR_TAGS[rawColorId]) || '');
     const rawDate = String(raw.date || (typeof raw.start === 'string' && raw.start.includes('T') ? raw.start.slice(0, 10) : '') || '');
-    if ((rawColorId === '7' || rawColorTag === '[MAIN MISSION]') && rawDate && rawDate < '2026-11-26') {
+    if ((rawColorId === '7' || rawColorTag === '[MAIN MISSION]') && rawDate && rawDate < '2026-11-26' && !raw.projectId && !raw.missionId) {
       return true;
     }
     const summary = String(raw.summary || raw.title || '').trim().toLowerCase();
@@ -82,7 +82,10 @@ export class EventModel {
       : (raw.color_id !== undefined && raw.color_id !== null ? String(raw.color_id) : '');
     const colorTag = raw.colorTag || (colorId && CALENDAR_COLOR_TAGS[colorId]) || '';
 
-    const { stream, client, isTraining } = EventModel.detectStreamAndClient(summary, source, desc, location, raw.attendees, raw.organizer, colorId, colorTag);
+    const detected = EventModel.detectStreamAndClient(summary, source, desc, location, raw.attendees, raw.organizer, colorId, colorTag);
+    const stream = (detected.client === 'Artefact' && !colorId && !colorTag && raw.stream) ? raw.stream : detected.stream;
+    const client = (detected.client === 'Artefact' && !colorId && !colorTag && raw.client) ? raw.client : detected.client;
+    const isTraining = detected.isTraining;
     const series = raw.series || EventModel.extractSeriesId(id, summary);
     const tags = Array.isArray(raw.tags) ? [...raw.tags] : EventModel.extractTags(`${summary} ${desc}`);
     if (colorTag) {
@@ -120,7 +123,8 @@ export class EventModel {
       source,
       colorId,
       colorTag,
-      projectId: raw.projectId || raw.missionId || undefined
+      projectId: raw.projectId || raw.missionId || undefined,
+      isFolded: Boolean(raw.isFolded || raw.folded)
     };
   }
 

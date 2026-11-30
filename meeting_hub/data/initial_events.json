@@ -1,350 +1,5 @@
 [
   {
-    "id": "4uhk513656ms3l9aodr7ok8f20",
-    "source": "💼 Artefact (Work)",
-    "summary": "Peer selection & Self review ",
-    "start": "2026-11-09T00:00:00+01:00",
-    "end": "2026-11-10T00:00:00+01:00",
-    "location": "",
-    "description": "",
-    "video_link": "",
-    "html_link": "https://www.google.com/calendar/event?eid=NHVoazUxMzY1Nm1zM2w5YW9kcjdvazhmMjAgYXlydG9uLmFuZHJlQGFydGVmYWN0LmNvbQ",
-    "attendees": [
-      {
-        "name": "Ayrton Andre",
-        "email": "ayrton.andre@artefact.com",
-        "status": "needsAction",
-        "self": true,
-        "is_resource": false,
-        "optional": false
-      }
-    ],
-    "organizer": {
-      "name": "Rahma Benabdelkader",
-      "email": "rahma.benabdelkader@artefact.com",
-      "self": false
-    },
-    "status": "confirmed",
-    "is_all_day": true,
-    "colorId": "",
-    "colorTag": ""
-  },
-  {
-    "id": "43sbis5oq67o1nb1ue8cjsr7da",
-    "source": "💼 Artefact (Work)",
-    "summary": "Benjamin OOO",
-    "start": "2026-11-12T00:00:00+01:00",
-    "end": "2026-11-13T00:00:00+01:00",
-    "location": "",
-    "description": "",
-    "video_link": "",
-    "html_link": "https://www.google.com/calendar/event?eid=NDNzYmlzNW9xNjdvMW5iMXVlOGNqc3I3ZGEgYXlydG9uLmFuZHJlQGFydGVmYWN0LmNvbQ",
-    "attendees": [
-      {
-        "name": "Thomas Kundolf",
-        "email": "thomas.kundolf@artefact.com",
-        "status": "needsAction",
-        "self": false,
-        "is_resource": false,
-        "optional": false
-      },
-      {
-        "name": "Edward Toulemonde",
-        "email": "edward.toulemonde@artefact.com",
-        "status": "needsAction",
-        "self": false,
-        "is_resource": false,
-        "optional": false
-      },
-      {
-        "name": "Ayrton Andre",
-        "email": "ayrton.andre@artefact.com",
-        "status": "needsAction",
-        "self": true,
-        "is_resource": false,
-        "optional": false
-      },
-      {
-        "name": "Benjamin De-Girolamo",
-        "email": "benjamin.de-girolamo@artefact.com",
-        "status": "accepted",
-        "self": false,
-        "is_resource": false,
-        "optional": false
-      },
-      {
-        "name": "Thomas Filaire",
-        "email": "thomas.filaire@artefact.com",
-        "status": "accepted",
-        "self": false,
-        "is_resource": false,
-        "optional": false
-      }
-    ],
-    "organizer": {
-      "name": "Benjamin De-Girolamo",
-      "email": "benjamin.de-girolamo@artefact.com",
-      "self": false
-    },
-    "status": "confirmed",
-    "is_all_day": true,
-    "colorId": "",
-    "colorTag": ""
-  },
-  {
-    "id": "683vv0s83kii145o1df7b66r34_20261113",
-    "source": "💼 Artefact (Work)",
-    "summary": "Office",
-    "start": "2026-11-13T00:00:00+01:00",
-    "end": "2026-11-14T00:00:00+01:00",
-    "location": "",
-    "description": "",
-    "video_link": "",
-    "html_link": "https://www.google.com/calendar/event?eid=NjgzdnYwczgza2lpMTQ1bzFkZjdiNjZyMzRfMjAyNjExMTMgYXlydG9uLmFuZHJlQGFydGVmYWN0LmNvbQ",
-    "attendees": [],
-    "organizer": {
-      "name": "Ayrton Andre",
-      "email": "ayrton.andre@artefact.com",
-      "self": true
-    },
-    "status": "confirmed",
-    "is_all_day": true,
-    "colorId": "",
-    "colorTag": ""
-  },
-  {
-    "id": "ckksnl5fm9hqemfgrnhhgn3jas_20261113T053000Z",
-    "source": "ATHX (Training)",
-    "summary": "⚡ ATHX 2027: CrossFit WOD (High-Volume Engine / Benchmark)",
-    "start": "2026-11-13T06:30:00+01:00",
-    "end": "2026-11-13T07:30:00+01:00",
-    "location": "CrossFit Box",
-    "description": "🎯 ATHX 2027: CrossFit Morning Session\nTime: 06:30 – 07:30\n\n⚡ Focus & Athletic Intent:\n• Box capstone WOD (Classic benchmark, chipper, or team/partner conditioning)\n• High metabolic output before the weekend\n• Pacing strategy and mental resilience",
-    "video_link": "",
-    "html_link": "https://www.google.com/calendar/event?eid=Y2trc25sNWZtOWhxZW1mZ3JuaGhnbjNqYXNfMjAyNjExMTNUMDUzMDAwWiBheXJ0b24uYW5kcmVAYXJ0ZWZhY3QuY29t",
-    "attendees": [],
-    "organizer": {
-      "name": "Ayrton Andre",
-      "email": "ayrton.andre@artefact.com",
-      "self": true
-    },
-    "status": "confirmed",
-    "is_all_day": false,
-    "colorId": "8",
-    "colorTag": "Me-time"
-  },
-  {
-    "id": "j6lh4t981fep2bjigh0vhaqb98",
-    "source": "PrideFact (Artefact)",
-    "summary": "[CLARIANE] - Faire GIF Planning",
-    "start": "2026-11-13T09:00:00+01:00",
-    "end": "2026-11-13T10:00:00+01:00",
-    "location": "",
-    "description": "",
-    "video_link": "https://meet.google.com/oax-hfer-jtt",
-    "html_link": "https://www.google.com/calendar/event?eid=ajZsaDR0OTgxZmVwMmJqaWdoMHZoYXFiOTggYXlydG9uLmFuZHJlQGFydGVmYWN0LmNvbQ",
-    "attendees": [
-      {
-        "name": "Edward Toulemonde",
-        "email": "edward.toulemonde@artefact.com",
-        "status": "needsAction",
-        "self": false,
-        "is_resource": false,
-        "optional": false
-      },
-      {
-        "name": "Ayrton Andre",
-        "email": "ayrton.andre@artefact.com",
-        "status": "accepted",
-        "self": true,
-        "is_resource": false,
-        "optional": false
-      }
-    ],
-    "organizer": {
-      "name": "Ayrton Andre",
-      "email": "ayrton.andre@artefact.com",
-      "self": true
-    },
-    "status": "confirmed",
-    "is_all_day": false,
-    "colorId": "11",
-    "colorTag": "[PRIDEFACT]"
-  },
-  {
-    "id": "4et8pvdqna1l04u85j0ca399a7",
-    "source": "GE Enterprise (Artefact)",
-    "summary": "GE Connecteurs Ayrton x Brieuc",
-    "start": "2026-11-13T11:00:00+01:00",
-    "end": "2026-11-13T11:30:00+01:00",
-    "location": "",
-    "description": "",
-    "video_link": "https://meet.google.com/dwo-wdxx-eaw",
-    "html_link": "https://www.google.com/calendar/event?eid=NGV0OHB2ZHFuYTFsMDR1ODVqMGNhMzk5YTcgYXlydG9uLmFuZHJlQGFydGVmYWN0LmNvbQ",
-    "attendees": [
-      {
-        "name": "Ayrton Andre",
-        "email": "ayrton.andre@artefact.com",
-        "status": "accepted",
-        "self": true,
-        "is_resource": false,
-        "optional": false
-      },
-      {
-        "name": "Brieuc Bourguignat",
-        "email": "brieuc.bourguignat@artefact.com",
-        "status": "accepted",
-        "self": false,
-        "is_resource": false,
-        "optional": false
-      }
-    ],
-    "organizer": {
-      "name": "Brieuc Bourguignat",
-      "email": "brieuc.bourguignat@artefact.com",
-      "self": false
-    },
-    "status": "confirmed",
-    "is_all_day": false,
-    "colorId": "6",
-    "colorTag": "Team Work"
-  },
-  {
-    "id": "61qa13uh639h6uc585fiimmrg0",
-    "source": "💼 Artefact (Work)",
-    "summary": "Wellbeing: Unlock your potential by lightening your mental load",
-    "start": "2026-11-13T17:00:00+01:00",
-    "end": "2026-11-13T18:00:00+01:00",
-    "location": "Remote only",
-    "description": "<b>Training Day</b><br><b><br></b><br>This one hour session helps you understand the mechanisms of mental load, decode warning signals and adopt appropriate organizationak methods to sustainably reconcile weel-being and performance.",
-    "video_link": "https://meet.google.com/ouq-zjpb-msi",
-    "html_link": "https://www.google.com/calendar/event?eid=NjFxYTEzdWg2MzloNnVjNTg1ZmlpbW1yZzAgYXlydG9uLmFuZHJlQGFydGVmYWN0LmNvbQ",
-    "attendees": [
-      {
-        "name": "Ayrton Andre",
-        "email": "ayrton.andre@artefact.com",
-        "status": "needsAction",
-        "self": true,
-        "is_resource": false,
-        "optional": false
-      }
-    ],
-    "organizer": {
-      "name": "Learning",
-      "email": "learning@artefact.com",
-      "self": false
-    },
-    "status": "confirmed",
-    "is_all_day": false,
-    "colorId": "",
-    "colorTag": ""
-  },
-  {
-    "id": "iaucvgq8s656cn8jho9qk41hs8_20261113T173000Z",
-    "source": "ATHX (Training)",
-    "summary": "🏃 ATHX Run 2: 5km Qualifying Threshold Intervals",
-    "start": "2026-11-13T18:30:00+01:00",
-    "end": "2026-11-13T19:20:00+01:00",
-    "location": "Track / Flat Course",
-    "description": "Warm-up: 1.0 km easy jog\nMain Work: 4–5 × 1,000m @ 4:25–4:35/km (90s rest)\nCool-down: 1.0 km jog (~6.5 km total)\nPurpose: Bridge 37s/km gap to 4:30/km standard.",
-    "video_link": "",
-    "html_link": "https://www.google.com/calendar/event?eid=aWF1Y3ZncThzNjU2Y244amhvOXFrNDFoczhfMjAyNjExMTNUMTczMDAwWiBheXJ0b24uYW5kcmVAYXJ0ZWZhY3QuY29t",
-    "attendees": [],
-    "organizer": {
-      "name": "Ayrton Andre",
-      "email": "ayrton.andre@artefact.com",
-      "self": true
-    },
-    "status": "confirmed",
-    "is_all_day": false,
-    "colorId": "8",
-    "colorTag": "Me-time"
-  },
-  {
-    "id": "_8p1kcga58d1k2b9h852jib9k74r4ab9p8l130b9k6cpjgd9k64rj6chn8o",
-    "source": "Artefact (Work)",
-    "summary": "Hackathon : Adopt AI for Health",
-    "start": "2026-11-14T08:45:00+01:00",
-    "end": "2026-11-14T16:15:00+01:00",
-    "location": "5 Rue la Boétie\n75008 Paris, France",
-    "description": "",
-    "video_link": "",
-    "html_link": "https://www.google.com/calendar/event?eid=XzhwMWtjZ2E1OGQxazJiOWg4NTJqaWI5azc0cjRhYjlwOGwxMzBiOWs2Y3BqZ2Q5azY0cmo2Y2huOG8gYXlydG9uLmFuZHJlQGFydGVmYWN0LmNvbQ",
-    "attendees": [],
-    "organizer": {
-      "name": "Ayrton Andre",
-      "email": "ayrton.andre@artefact.com",
-      "self": true
-    },
-    "status": "confirmed",
-    "is_all_day": false,
-    "colorId": "3",
-    "colorTag": "[ARTEFACT INTERNAL]"
-  },
-  {
-    "id": "_84ok4g9g8os3cb9n8l0kcb9k8op44b9o84s3eb9o6h14ae9p711j8chh88",
-    "source": "🍏 Personal (Ma vie)",
-    "summary": "Votre commande pour la Fondation Cartier pour l'art contemporain",
-    "start": "2026-11-14T14:00:00+01:00",
-    "end": "2026-11-14T15:00:00+01:00",
-    "location": "Fondation Cartier\n2 Place du Palais Royal, 75001 Paris, France",
-    "description": "",
-    "video_link": "",
-    "html_link": "https://www.google.com/calendar/event?eid=Xzg0b2s0ZzlnOG9zM2NiOW44bDBrY2I5azhvcDQ0YjlvODRzM2ViOW82aDE0YWU5cDcxMWo4Y2hoODggMXA2NHZ0a3JuYnZjYzhiNjE3aGx0amU5aDc0OGQ2c2VAaQ",
-    "attendees": [],
-    "organizer": {
-      "name": "Ma vie",
-      "email": "1p64vtkrnbvcc8b617hltje9h748d6se@import.calendar.google.com",
-      "self": true
-    },
-    "status": "confirmed",
-    "is_all_day": false,
-    "colorId": "",
-    "colorTag": ""
-  },
-  {
-    "id": "r5eh4321u0cliesjctmk4q80hk_20261114T151500Z",
-    "source": "ATHX (Training)",
-    "summary": "🏋️ ATHX 2027: CrossFit Big WOD",
-    "start": "2026-11-14T16:15:00+01:00",
-    "end": "2026-11-14T17:45:00+01:00",
-    "location": "CrossFit Box",
-    "description": "",
-    "video_link": "",
-    "html_link": "https://www.google.com/calendar/event?eid=cjVlaDQzMjF1MGNsaWVzamN0bWs0cTgwaGtfMjAyNjExMTRUMTUxNTAwWiBheXJ0b24uYW5kcmVAYXJ0ZWZhY3QuY29t",
-    "attendees": [],
-    "organizer": {
-      "name": "Ayrton Andre",
-      "email": "ayrton.andre@artefact.com",
-      "self": true
-    },
-    "status": "confirmed",
-    "is_all_day": false,
-    "colorId": "8",
-    "colorTag": "Me-time"
-  },
-  {
-    "id": "tqd3a0td1dv5vi13vck5rsepkk_20261115T083000Z",
-    "source": "ATHX (Training)",
-    "summary": "🏃 ATHX Run 3: Lighter Zone 2 5K (Active Recovery)",
-    "start": "2026-11-15T09:30:00+01:00",
-    "end": "2026-11-15T10:15:00+01:00",
-    "location": "Park / Easy Trail",
-    "description": "Distance: Exactly 5.0 km easy continuous run @ 5:50–6:20/km\n• Heart Rate: Strictly Zone 2 (<140 bpm, conversational)\n• Purpose: Active recovery flush, bringing weekly mileage to ~17 km\n• Follow with 20 min hip/ankle mobility.",
-    "video_link": "",
-    "html_link": "https://www.google.com/calendar/event?eid=dHFkM2EwdGQxZHY1dmkxM3ZjazVyc2Vwa2tfMjAyNjExMTVUMDgzMDAwWiBheXJ0b24uYW5kcmVAYXJ0ZWZhY3QuY29t",
-    "attendees": [],
-    "organizer": {
-      "name": "Ayrton Andre",
-      "email": "ayrton.andre@artefact.com",
-      "self": true
-    },
-    "status": "confirmed",
-    "is_all_day": false,
-    "colorId": "8",
-    "colorTag": "Me-time"
-  },
-  {
     "id": "3fupfg0cmcf4b7n44t8vikbi81",
     "source": "💼 Artefact (Work)",
     "summary": "Self review & Peer review ",
@@ -3206,8 +2861,8 @@
     "id": "_64ojgh1i8cp34b9l64s4cb9k6so3ab9p74s4ab9p70pjcd256kq42e1m88",
     "source": "🍏 Personal (Ma vie)",
     "summary": "Diner Famille : Boissaux & Briend",
-    "start": "2026-11-27T21:00:00+01:00",
-    "end": "2026-11-27T22:00:00+01:00",
+    "start": "2026-11-27T20:30:00+01:00",
+    "end": "2026-11-27T21:30:00+01:00",
     "location": "11 Boulevard Davout\n75020 Paris, France",
     "description": "",
     "video_link": "",
@@ -3378,16 +3033,24 @@
     "colorTag": "[MAIN MISSION]"
   },
   {
-    "id": "0aksbgvd2h8rf67h6qqk8n525a_20261130T100000Z",
-    "source": "Counseling & HR (Artefact)",
-    "summary": "[Counselling] - Ayrton → Roland",
-    "start": "2026-11-30T11:00:00+01:00",
-    "end": "2026-11-30T11:30:00+01:00",
+    "id": "3o10u4eo6rqokbdj9928jl78e4",
+    "source": "[ENGIE] - DIP MDM ASSET (Client)",
+    "summary": "[DIP] - Weekly Asset - Review Deck",
+    "start": "2026-11-30T14:00:00+01:00",
+    "end": "2026-11-30T14:30:00+01:00",
     "location": "",
     "description": "",
-    "video_link": "https://meet.google.com/nzw-pktr-ekg",
-    "html_link": "https://www.google.com/calendar/event?eid=MGFrc2JndmQyaDhyZjY3aDZxcWs4bjUyNWFfMjAyNjExMzBUMTAwMDAwWiBheXJ0b24uYW5kcmVAYXJ0ZWZhY3QuY29t",
+    "video_link": "https://meet.google.com/kcr-tifj-rdv",
+    "html_link": "https://www.google.com/calendar/event?eid=M28xMHU0ZW82cnFva2Jkajk5MjhqbDc4ZTQgYXlydG9uLmFuZHJlQGFydGVmYWN0LmNvbQ",
     "attendees": [
+      {
+        "name": "Gregoire Bassaler",
+        "email": "gregoire.bassaler@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
       {
         "name": "Ayrton Andre",
         "email": "ayrton.andre@artefact.com",
@@ -3397,8 +3060,16 @@
         "optional": false
       },
       {
-        "name": "Roland Juilhard",
-        "email": "roland.juilhard@artefact.com",
+        "name": "Charles Steimberg",
+        "email": "charles.steimberg@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Omar Fekih-Hassen",
+        "email": "omar.fekih-hassen@artefact.com",
         "status": "accepted",
         "self": false,
         "is_resource": false,
@@ -3412,8 +3083,8 @@
     },
     "status": "confirmed",
     "is_all_day": false,
-    "colorId": "2",
-    "colorTag": "[COUNSELING/HR]"
+    "colorId": "7",
+    "colorTag": "[MAIN MISSION]"
   },
   {
     "id": "hci7qsamgsh2c2332a4k83uqlg",
@@ -3454,24 +3125,16 @@
     "colorTag": "[ARTEFACT INTERNAL]"
   },
   {
-    "id": "7a6revf0o0e9nju2vug90frh7q_20261126T150000Z",
-    "source": "GE Enterprise (Artefact)",
-    "summary": "Weekly Syncro UC Wizard",
-    "start": "2026-11-30T16:00:00+01:00",
-    "end": "2026-11-30T16:30:00+01:00",
-    "location": "FR-Paris-Richer-Floor 1-Building 2-WOPR-6p (6) [TV Screen, Visio Conference]",
+    "id": "0aksbgvd2h8rf67h6qqk8n525a_20261130T100000Z",
+    "source": "Counseling & HR (Artefact)",
+    "summary": "[Counselling] - Ayrton → Roland",
+    "start": "2026-11-30T16:30:00+01:00",
+    "end": "2026-11-30T17:00:00+01:00",
+    "location": "",
     "description": "",
-    "video_link": "https://meet.google.com/kbs-iiqw-tda",
-    "html_link": "https://www.google.com/calendar/event?eid=N2E2cmV2ZjBvMGU5bmp1MnZ1ZzkwZnJoN3FfMjAyNjExMjZUMTUwMDAwWiBheXJ0b24uYW5kcmVAYXJ0ZWZhY3QuY29t",
+    "video_link": "https://meet.google.com/nzw-pktr-ekg",
+    "html_link": "https://www.google.com/calendar/event?eid=MGFrc2JndmQyaDhyZjY3aDZxcWs4bjUyNWFfMjAyNjExMzBUMTAwMDAwWiBheXJ0b24uYW5kcmVAYXJ0ZWZhY3QuY29t",
     "attendees": [
-      {
-        "name": "Camille Kugler",
-        "email": "camille.kugler@artefact.com",
-        "status": "accepted",
-        "self": false,
-        "is_resource": false,
-        "optional": false
-      },
       {
         "name": "Ayrton Andre",
         "email": "ayrton.andre@artefact.com",
@@ -3481,55 +3144,61 @@
         "optional": false
       },
       {
-        "name": "Clemence Dhemery",
-        "email": "clemence.dhemery@artefact.com",
-        "status": "needsAction",
-        "self": false,
-        "is_resource": false,
-        "optional": false
-      },
-      {
-        "name": "Jiahui Zhu",
-        "email": "jiahui.zhu@artefact.com",
-        "status": "needsAction",
-        "self": false,
-        "is_resource": false,
-        "optional": false
-      },
-      {
-        "name": "Jiahui Zhu Part",
-        "email": "jiahui.zhu.part@servier.com",
-        "status": "needsAction",
-        "self": false,
-        "is_resource": false,
-        "optional": false
-      },
-      {
-        "name": "Antoine De-Pommereau",
-        "email": "antoine.de-pommereau@artefact.com",
+        "name": "Roland Juilhard",
+        "email": "roland.juilhard@artefact.com",
         "status": "accepted",
         "self": false,
         "is_resource": false,
-        "optional": false
-      },
-      {
-        "name": "FR-Paris-Richer-Floor 1-Building 2-WOPR-6p (6) [TV Screen, Visio Conference]",
-        "email": "artefact.com_3638313439333439343832@resource.calendar.google.com",
-        "status": "accepted",
-        "self": false,
-        "is_resource": true,
         "optional": false
       }
     ],
     "organizer": {
-      "name": "Jiahui Zhu",
-      "email": "jiahui.zhu@artefact.com",
+      "name": "Ayrton Andre",
+      "email": "ayrton.andre@artefact.com",
+      "self": true
+    },
+    "status": "confirmed",
+    "is_all_day": false,
+    "colorId": "2",
+    "colorTag": "[COUNSELING/HR]"
+  },
+  {
+    "id": "66k4ihgivbov9gile0e387k1aa",
+    "source": "[ENGIE] - DIP MDM ASSET (Client)",
+    "summary": "master data tabsters salle B1-N7-014",
+    "start": "2026-11-30T17:00:00+01:00",
+    "end": "2026-11-30T17:30:00+01:00",
+    "location": "",
+    "description": "",
+    "video_link": "https://meet.google.com/zrz-hhyt-bcy",
+    "html_link": "https://www.google.com/calendar/event?eid=NjZrNGloZ2l2Ym92OWdpbGUwZTM4N2sxYWEgYXlydG9uLmFuZHJlQGFydGVmYWN0LmNvbQ",
+    "attendees": [
+      {
+        "name": "Ayrton Andre",
+        "email": "ayrton.andre@artefact.com",
+        "status": "accepted",
+        "self": true,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Gaetan Fenouil",
+        "email": "gaetan.fenouil@artefact.com",
+        "status": "accepted",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      }
+    ],
+    "organizer": {
+      "name": "Gaetan Fenouil",
+      "email": "gaetan.fenouil@artefact.com",
       "self": false
     },
     "status": "confirmed",
     "is_all_day": false,
-    "colorId": "6",
-    "colorTag": "Team Work"
+    "colorId": "7",
+    "colorTag": "[MAIN MISSION]"
   },
   {
     "id": "dcmudnn8h1uok6eohpq8e5916g_20261201",
@@ -3572,66 +3241,6 @@
     "is_all_day": false,
     "colorId": "8",
     "colorTag": "Me-time"
-  },
-  {
-    "id": "6kgs5md34r0tdogsdk0ikaa7en",
-    "source": "💼 Artefact (Work)",
-    "summary": "[INVITATION] IA et finance : de l’expérimentation aux impacts réels",
-    "start": "2026-12-01T19:00:00+01:00",
-    "end": "2026-12-01T21:30:00+01:00",
-    "location": "",
-    "description": "<p>Hello à tous 👋</p><p>Le Club EDHEC d'Artefact et le Club Data &amp; IA d'EDHEC Alumni ont le plaisir de vous convier à une table ronde autour d'un sujet clé : </p><p><b>« IA et finance : de l’expérimentation aux impacts réels ».</b></p><p><br></p><p><b>📍Où &amp; quand :</b><strong> </strong>Mardi 1er décembre 19h00 dans l'amphi d'Artefact. </p><p><b>📋 </b><strong>Au programme : </strong>de l'IA, de la finance, et (on l'espère !) de l'IA concrète dans les secteurs et les fonctions finance. Nous accueillerons :</p><ul><li><strong>Nadia Filali</strong> (speaker) - Chief Innovation &amp; Development Officer de la Caisse des Dépôts</li><li><strong>Mickaël Mina</strong> (speaker) - Head of AI chez Sage, un éditeur de logiciels de gestion financière et comptable</li><li><strong>Emilie Pierre-Desmonde</strong> (animatrice) - Directrice du salon Big Data &amp; AI</li></ul><br><br>🕒 <b>Déroulement de la soirée :</b><br>19h00 : Accueil des participants<br>19h30 : Introduction et table ronde<br>20h30 : Q&amp;A puis Networking et cocktail<p><br></p><p>L'évènement étant co-organisé avec EDHEC Alumni, ce sera également l'occasion idéale d'échanger avec des diplômés de l'école autour d'un verre :) </p><p dir=\"ltr\">👉 <b>Merci de valider l'invitation pour confirmer votre présence !</b></p><p dir=\"ltr\"></p><p>A bientôt,</p><p>Anya Rahmoune</p>",
-    "video_link": "https://meet.google.com/icf-jidk-jpj",
-    "html_link": "https://www.google.com/calendar/event?eid=NmtnczVtZDM0cjB0ZG9nc2RrMGlrYWE3ZW4gYXlydG9uLmFuZHJlQGFydGVmYWN0LmNvbQ",
-    "attendees": [
-      {
-        "name": "Ayrton Andre",
-        "email": "ayrton.andre@artefact.com",
-        "status": "needsAction",
-        "self": true,
-        "is_resource": false,
-        "optional": false
-      }
-    ],
-    "organizer": {
-      "name": "Anya Rahmoune",
-      "email": "anya.rahmoune@artefact.com",
-      "self": false
-    },
-    "status": "confirmed",
-    "is_all_day": false,
-    "colorId": "",
-    "colorTag": ""
-  },
-  {
-    "id": "6ujchitnjsoloflpljkpuqrc2t",
-    "source": "Artefact (Work)",
-    "summary": "🪩 Soirée Tech 🪩",
-    "start": "2026-12-01T19:00:00+01:00",
-    "end": "2026-12-02T00:00:00+01:00",
-    "location": "tbc",
-    "description": "",
-    "video_link": "",
-    "html_link": "https://www.google.com/calendar/event?eid=NnVqY2hpdG5qc29sb2ZscGxqa3B1cXJjMnQgYXlydG9uLmFuZHJlQGFydGVmYWN0LmNvbQ",
-    "attendees": [
-      {
-        "name": "Ayrton Andre",
-        "email": "ayrton.andre@artefact.com",
-        "status": "accepted",
-        "self": true,
-        "is_resource": false,
-        "optional": false
-      }
-    ],
-    "organizer": {
-      "name": "Alexandre Benhaim",
-      "email": "alexandre.benhaim@artefact.com",
-      "self": false
-    },
-    "status": "confirmed",
-    "is_all_day": false,
-    "colorId": "3",
-    "colorTag": "[ARTEFACT INTERNAL]"
   },
   {
     "id": "nn17sih4h6cgni071eit7verj0_20261202",
@@ -3908,6 +3517,84 @@
     "is_all_day": false,
     "colorId": "2",
     "colorTag": "[COUNSELING/HR]"
+  },
+  {
+    "id": "7a6revf0o0e9nju2vug90frh7q_20261126T150000Z",
+    "source": "GE Enterprise (Artefact)",
+    "summary": "Weekly Syncro UC Wizard",
+    "start": "2026-12-02T16:30:00+01:00",
+    "end": "2026-12-02T17:00:00+01:00",
+    "location": "",
+    "description": "",
+    "video_link": "https://meet.google.com/kbs-iiqw-tda",
+    "html_link": "https://www.google.com/calendar/event?eid=N2E2cmV2ZjBvMGU5bmp1MnZ1ZzkwZnJoN3FfMjAyNjExMjZUMTUwMDAwWiBheXJ0b24uYW5kcmVAYXJ0ZWZhY3QuY29t",
+    "attendees": [
+      {
+        "name": "Camille Kugler",
+        "email": "camille.kugler@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Ayrton Andre",
+        "email": "ayrton.andre@artefact.com",
+        "status": "accepted",
+        "self": true,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Clemence Dhemery",
+        "email": "clemence.dhemery@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Jiahui Zhu",
+        "email": "jiahui.zhu@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Jiahui Zhu Part",
+        "email": "jiahui.zhu.part@servier.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Antoine De-Pommereau",
+        "email": "antoine.de-pommereau@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "FR-Paris-Richer-Floor 1-Building 2-WOPR-6p (6) [TV Screen, Visio Conference]",
+        "email": "artefact.com_3638313439333439343832@resource.calendar.google.com",
+        "status": "declined",
+        "self": false,
+        "is_resource": true,
+        "optional": false
+      }
+    ],
+    "organizer": {
+      "name": "Jiahui Zhu",
+      "email": "jiahui.zhu@artefact.com",
+      "self": false
+    },
+    "status": "confirmed",
+    "is_all_day": false,
+    "colorId": "6",
+    "colorTag": "Team Work"
   },
   {
     "id": "2kpmtqu06o2qqo30grgg56os1g_20261202T173000Z",
@@ -4630,7 +4317,7 @@
   },
   {
     "id": "5ctct3qeugl62c2dv4lqvdn00o_20261207T083000Z",
-    "source": "💼 Artefact (Work)",
+    "source": "[ENGIE] - DIP MDM ASSET (Client)",
     "summary": "DIP - MDM - Asset focus",
     "start": "2026-12-07T09:30:00+01:00",
     "end": "2026-12-07T10:00:00+01:00",
@@ -4695,12 +4382,12 @@
     },
     "status": "confirmed",
     "is_all_day": false,
-    "colorId": "",
-    "colorTag": ""
+    "colorId": "7",
+    "colorTag": "[MAIN MISSION]"
   },
   {
     "id": "3ghselt9avavcoju8k3htnbp6c",
-    "source": "Clariane (Client)",
+    "source": "Artefact (Work)",
     "summary": "[Clariane] Team Event Pink Mamma",
     "start": "2026-12-07T20:00:00+01:00",
     "end": "2026-12-07T21:45:00+01:00",
@@ -4749,8 +4436,8 @@
     },
     "status": "confirmed",
     "is_all_day": false,
-    "colorId": "",
-    "colorTag": ""
+    "colorId": "3",
+    "colorTag": "[ARTEFACT INTERNAL]"
   },
   {
     "id": "dcmudnn8h1uok6eohpq8e5916g_20261208",
@@ -4800,7 +4487,7 @@
     "summary": "[HOLD] Healthcare Christmas Dinner 🎅",
     "start": "2026-12-08T19:45:00+01:00",
     "end": "2026-12-08T22:15:00+01:00",
-    "location": "",
+    "location": "Adela, 20 Rue du Faubourg Poissonnière, 75010 Paris, France",
     "description": "À force d'être coincé dans la cheminée, le Père Noël s'est complètement bloqué le dos. Heureusement, nos elfes ont passé l'année à créer des outils IA : au lieu d'un Doliprane, il a maintenant un agent conversationnel qui lui explique gentiment pourquoi il a mal.\n\nUn grand merci à tous pour votre engagement, votre bonne humeur et votre bienveillance cette année ! Pour fêter ça ensemble, on aimerait organiser un moment de partage. 🧝\n\nMerci d'accepter ou pas l'invit pour sizer le nb de participants.\n\nMore info to come soon...",
     "video_link": "https://meet.google.com/ryx-nhkh-nxn",
     "html_link": "https://www.google.com/calendar/event?eid=MmpmaWs1MzRnN2N0MmNxc2prb29zbmVxOGkgYXlydG9uLmFuZHJlQGFydGVmYWN0LmNvbQ",
@@ -5306,7 +4993,7 @@
   },
   {
     "id": "5ctct3qeugl62c2dv4lqvdn00o_20261209T083000Z",
-    "source": "💼 Artefact (Work)",
+    "source": "[ENGIE] - DIP MDM ASSET (Client)",
     "summary": "DIP - MDM - Asset focus",
     "start": "2026-12-09T09:30:00+01:00",
     "end": "2026-12-09T10:00:00+01:00",
@@ -5371,8 +5058,8 @@
     },
     "status": "confirmed",
     "is_all_day": false,
-    "colorId": "",
-    "colorTag": ""
+    "colorId": "7",
+    "colorTag": "[MAIN MISSION]"
   },
   {
     "id": "2kpmtqu06o2qqo30grgg56os1g_20261209T173000Z",
@@ -5926,6 +5613,36 @@
     "colorTag": "Me-time"
   },
   {
+    "id": "2anckunbumv0uta1njqm9mher9",
+    "source": "💼 Artefact (Work)",
+    "summary": "📝 Save the Date : Training Day",
+    "start": "2026-12-11T09:30:00+01:00",
+    "end": "2026-12-11T18:00:00+01:00",
+    "location": "",
+    "description": "",
+    "video_link": "https://meet.google.com/jwf-wtqx-gmy",
+    "html_link": "https://www.google.com/calendar/event?eid=MmFuY2t1bmJ1bXYwdXRhMW5qcW05bWhlcjkgYXlydG9uLmFuZHJlQGFydGVmYWN0LmNvbQ",
+    "attendees": [
+      {
+        "name": "Ayrton Andre",
+        "email": "ayrton.andre@artefact.com",
+        "status": "needsAction",
+        "self": true,
+        "is_resource": false,
+        "optional": false
+      }
+    ],
+    "organizer": {
+      "name": "Learning",
+      "email": "learning@artefact.com",
+      "self": false
+    },
+    "status": "confirmed",
+    "is_all_day": false,
+    "colorId": "",
+    "colorTag": ""
+  },
+  {
     "id": "7roo3jaou41j2jkpmrtie2lf0k",
     "source": "💼 Artefact (Work)",
     "summary": "Special Session: Neo4j intervention",
@@ -6403,7 +6120,7 @@
       {
         "name": "Anna Mulbert",
         "email": "anna.mulbert@artefact.com",
-        "status": "needsAction",
+        "status": "declined",
         "self": false,
         "is_resource": false,
         "optional": false
@@ -6929,6 +6646,180 @@
     "is_all_day": false,
     "colorId": "8",
     "colorTag": "Me-time"
+  },
+  {
+    "id": "77cen92ffbmps9b0t7l3qk3c0k",
+    "source": "💼 Artefact (Work)",
+    "summary": "[ Mandat RSE ] - Petit - déjeuner de fin d'année ",
+    "start": "2026-12-16T09:00:00+01:00",
+    "end": "2026-12-16T10:00:00+01:00",
+    "location": "FR-Paris-Richer-Floor 2-Building 2-ELIZA-14p (14) [TV Screen, Visio Conference]",
+    "description": "Hello à toutes et à tous ! <br><br>Pour clôturer cette année ensemble, nous vous proposons de nous retrouver autour d'un petit-déjeuner avec toutes celles et ceux qui contribuent au mandat RSE <b>le mercredi 16 décembre de 9h à 10h, salle ELIZA</b>. <br><br>Ce sera l'occasion de se retrouver tous ensemble, de prendre un petit moment pour revenir sur l'année écoulée, partager les temps forts, mais aussi échanger sur nos envies, nos idées et les projets que nous aimerions voir émerger pour l'année prochaine. <br><br>On espère vous voir nombreux pour partager ce moment 😊. <br><br>À très vite !",
+    "video_link": "https://meet.google.com/whc-nxti-wqw",
+    "html_link": "https://www.google.com/calendar/event?eid=NzdjZW45MmZmYm1wczliMHQ3bDNxazNjMGsgYXlydG9uLmFuZHJlQGFydGVmYWN0LmNvbQ",
+    "attendees": [
+      {
+        "name": "FR-Paris-Richer-Floor 2-Building 2-ELIZA-14p (14) [TV Screen, Visio Conference]",
+        "email": "artefact.com_34353638363238383335@resource.calendar.google.com",
+        "status": "accepted",
+        "self": false,
+        "is_resource": true,
+        "optional": false
+      },
+      {
+        "name": "Valisoa Ravelojaona",
+        "email": "valisoa.ravelojaona@artefact.com",
+        "status": "accepted",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Amandine GUILBAULT",
+        "email": "amandine.guilbault@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Angelika Baj",
+        "email": "angelika.baj@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Antoine Gallier",
+        "email": "antoine.gallier@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Ayrton Andre",
+        "email": "ayrton.andre@artefact.com",
+        "status": "needsAction",
+        "self": true,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Baptiste Pasquier",
+        "email": "baptiste.pasquier@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Felicien Bacle",
+        "email": "felicien.bacle@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Kenza Guennouni",
+        "email": "kenza.guennouni@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Louis Liard",
+        "email": "louis.liard@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Louise Filleux-Pommerol",
+        "email": "louise.filleux-pommerol@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Lucie Filiol-De-Raimond",
+        "email": "lucie.filiol-de-raimond@artefact.com",
+        "status": "accepted",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Manon Petitprez",
+        "email": "manon.petitprez@artefact.com",
+        "status": "accepted",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Mathilde Fageolles",
+        "email": "mathilde.fageolles@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Nicolas Boinay",
+        "email": "nicolas.boinay@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Nicolas Pubellier",
+        "email": "nicolas.pubellier@artefact.com",
+        "status": "accepted",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Oualid Mokhantar",
+        "email": "oualid.mokhantar@artefact.com",
+        "status": "accepted",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Roberta-Maria Rinaudo",
+        "email": "roberta-maria.rinaudo@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Valentin Dillies",
+        "email": "valentin.dillies@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      }
+    ],
+    "organizer": {
+      "name": "Valisoa Ravelojaona",
+      "email": "valisoa.ravelojaona@artefact.com",
+      "self": false
+    },
+    "status": "confirmed",
+    "is_all_day": false,
+    "colorId": "",
+    "colorTag": ""
   },
   {
     "id": "2kr7lv63poukdc3c5qhqqkiubs_20261216T113000Z",
@@ -8196,7 +8087,7 @@
       {
         "name": "Jiahui Zhu",
         "email": "jiahui.zhu@artefact.com",
-        "status": "needsAction",
+        "status": "declined",
         "self": false,
         "is_resource": false,
         "optional": false
@@ -8354,7 +8245,7 @@
       {
         "name": "Jiahui Zhu",
         "email": "jiahui.zhu@artefact.com",
-        "status": "accepted",
+        "status": "declined",
         "self": false,
         "is_resource": false,
         "optional": false
@@ -8448,5 +8339,368 @@
     "is_all_day": false,
     "colorId": "8",
     "colorTag": "Me-time"
+  },
+  {
+    "id": "r5eh4321u0cliesjctmk4q80hk_20261226T151500Z",
+    "source": "ATHX (Training)",
+    "summary": "🏋️ ATHX 2027: CrossFit Big WOD",
+    "start": "2026-12-26T16:15:00+01:00",
+    "end": "2026-12-26T17:45:00+01:00",
+    "location": "CrossFit Box",
+    "description": "",
+    "video_link": "",
+    "html_link": "https://www.google.com/calendar/event?eid=cjVlaDQzMjF1MGNsaWVzamN0bWs0cTgwaGtfMjAyNjEyMjZUMTUxNTAwWiBheXJ0b24uYW5kcmVAYXJ0ZWZhY3QuY29t",
+    "attendees": [],
+    "organizer": {
+      "name": "Ayrton Andre",
+      "email": "ayrton.andre@artefact.com",
+      "self": true
+    },
+    "status": "confirmed",
+    "is_all_day": false,
+    "colorId": "8",
+    "colorTag": "Me-time"
+  },
+  {
+    "id": "tqd3a0td1dv5vi13vck5rsepkk_20261227T083000Z",
+    "source": "ATHX (Training)",
+    "summary": "🏃 ATHX Run 3: Lighter Zone 2 5K (Active Recovery)",
+    "start": "2026-12-27T09:30:00+01:00",
+    "end": "2026-12-27T10:15:00+01:00",
+    "location": "Park / Easy Trail",
+    "description": "Distance: Exactly 5.0 km easy continuous run @ 5:50–6:20/km\n• Heart Rate: Strictly Zone 2 (<140 bpm, conversational)\n• Purpose: Active recovery flush, bringing weekly mileage to ~17 km\n• Follow with 20 min hip/ankle mobility.",
+    "video_link": "",
+    "html_link": "https://www.google.com/calendar/event?eid=dHFkM2EwdGQxZHY1dmkxM3ZjazVyc2Vwa2tfMjAyNjEyMjdUMDgzMDAwWiBheXJ0b24uYW5kcmVAYXJ0ZWZhY3QuY29t",
+    "attendees": [],
+    "organizer": {
+      "name": "Ayrton Andre",
+      "email": "ayrton.andre@artefact.com",
+      "self": true
+    },
+    "status": "confirmed",
+    "is_all_day": false,
+    "colorId": "8",
+    "colorTag": "Me-time"
+  },
+  {
+    "id": "c65jvfilisr5pk41ug4j8td30k_20261228",
+    "source": "Clariane (Client)",
+    "summary": "Clariane (Office)",
+    "start": "2026-12-28T00:00:00+01:00",
+    "end": "2026-12-29T00:00:00+01:00",
+    "location": "",
+    "description": "",
+    "video_link": "",
+    "html_link": "https://www.google.com/calendar/event?eid=YzY1anZmaWxpc3I1cGs0MXVnNGo4dGQzMGtfMjAyNjEyMjggYXlydG9uLmFuZHJlQGFydGVmYWN0LmNvbQ",
+    "attendees": [],
+    "organizer": {
+      "name": "Ayrton Andre",
+      "email": "ayrton.andre@artefact.com",
+      "self": true
+    },
+    "status": "confirmed",
+    "is_all_day": true,
+    "colorId": "",
+    "colorTag": ""
+  },
+  {
+    "id": "gb45nqs5e8f0neicr37ftimff8_20261228T053000Z",
+    "source": "ATHX (Training)",
+    "summary": "⚡ ATHX 2027: CrossFit WOD (Conditioning & Barbell Cycling)",
+    "start": "2026-12-28T06:30:00+01:00",
+    "end": "2026-12-28T07:30:00+01:00",
+    "location": "CrossFit Box",
+    "description": "🎯 ATHX 2027: CrossFit Morning Session\nTime: 06:30 – 07:30\n\n⚡ Focus & Athletic Intent:\n• High-output anaerobic threshold & lactic acid buffering\n• Barbell cycling efficiency under fatigue (Cleans, Snatches, Thrusters)\n• Movement economy & pacing strategy",
+    "video_link": "",
+    "html_link": "https://www.google.com/calendar/event?eid=Z2I0NW5xczVlOGYwbmVpY3IzN2Z0aW1mZjhfMjAyNjEyMjhUMDUzMDAwWiBheXJ0b24uYW5kcmVAYXJ0ZWZhY3QuY29t",
+    "attendees": [],
+    "organizer": {
+      "name": "Ayrton Andre",
+      "email": "ayrton.andre@artefact.com",
+      "self": true
+    },
+    "status": "confirmed",
+    "is_all_day": false,
+    "colorId": "8",
+    "colorTag": "Me-time"
+  },
+  {
+    "id": "0aksbgvd2h8rf67h6qqk8n525a_20261228T100000Z",
+    "source": "Counseling & HR (Artefact)",
+    "summary": "[Counselling] - Ayrton → Roland",
+    "start": "2026-12-28T11:00:00+01:00",
+    "end": "2026-12-28T11:30:00+01:00",
+    "location": "",
+    "description": "",
+    "video_link": "https://meet.google.com/nzw-pktr-ekg",
+    "html_link": "https://www.google.com/calendar/event?eid=MGFrc2JndmQyaDhyZjY3aDZxcWs4bjUyNWFfMjAyNjEyMjhUMTAwMDAwWiBheXJ0b24uYW5kcmVAYXJ0ZWZhY3QuY29t",
+    "attendees": [
+      {
+        "name": "Ayrton Andre",
+        "email": "ayrton.andre@artefact.com",
+        "status": "accepted",
+        "self": true,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Roland Juilhard",
+        "email": "roland.juilhard@artefact.com",
+        "status": "accepted",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      }
+    ],
+    "organizer": {
+      "name": "Ayrton Andre",
+      "email": "ayrton.andre@artefact.com",
+      "self": true
+    },
+    "status": "confirmed",
+    "is_all_day": false,
+    "colorId": "2",
+    "colorTag": "[COUNSELING/HR]"
+  },
+  {
+    "id": "granola_47a99509-8b4d-45ad-8d84-bf91adbede38",
+    "summary": "DIP - MDM - Modele R&F",
+    "title": "DIP - MDM - Modele R&F",
+    "start": "2026-11-03T17:07:00+01:00",
+    "end": "2026-11-03T18:07:00+01:00",
+    "date": "2026-11-03",
+    "durationMin": 60,
+    "stream": "work",
+    "client": "ENGIE",
+    "missionId": "engie-dip-mdm-asset",
+    "projectId": "engie-dip-mdm-asset",
+    "googleDocUrl": "https://notes.granola.ai/d/47a99509-8b4d-45ad-8d84-bf91adbede38",
+    "source": "granola_manual",
+    "status": "confirmed",
+    "attendees": [
+      "Grégoire Bassaler",
+      "Charles Steimberg",
+      "Yannick",
+      "Horacio"
+    ],
+    "isFolded": true
+  },
+  {
+    "id": "granola_43db68c2-d34c-4bbd-9e87-1a9bcc999da3",
+    "summary": "DIP - MDM - Workshops assets LEI",
+    "title": "DIP - MDM - Workshops assets LEI",
+    "start": "2026-11-12T16:01:00+01:00",
+    "end": "2026-11-12T17:01:00+01:00",
+    "date": "2026-11-12",
+    "durationMin": 60,
+    "stream": "work",
+    "client": "ENGIE",
+    "missionId": "engie-dip-mdm-asset",
+    "projectId": "engie-dip-mdm-asset",
+    "googleDocUrl": "https://notes.granola.ai/t/43db68c2-d34c-4bbd-9e87-1a9bcc999da3-008umkv4",
+    "source": "granola_manual",
+    "status": "confirmed",
+    "attendees": [
+      "Grégoire Bassaler",
+      "Julien Stalla-Bourdillon",
+      "Charles Steimberg",
+      "Sara Es-Sbai",
+      "Romain Toffoli",
+      "François-Xavier"
+    ],
+    "isFolded": true
+  },
+  {
+    "id": "granola_2c0fe921-8311-48ef-8476-6407963ee2eb",
+    "summary": "MDM - Asset Echange Assurance",
+    "title": "MDM - Asset Echange Assurance",
+    "start": "2026-11-13T08:01:00+01:00",
+    "end": "2026-11-13T09:01:00+01:00",
+    "date": "2026-11-13",
+    "durationMin": 60,
+    "stream": "work",
+    "client": "ENGIE",
+    "missionId": "engie-dip-mdm-asset",
+    "projectId": "engie-dip-mdm-asset",
+    "googleDocUrl": "https://notes.granola.ai/t/2c0fe921-8311-48ef-8476-6407963ee2eb-009c2hma",
+    "source": "granola_manual",
+    "status": "confirmed",
+    "attendees": [
+      "Grégoire Bassaler",
+      "Orlando"
+    ],
+    "isFolded": true
+  },
+  {
+    "id": "granola_519d59d2-6a89-40cf-af1e-e3b592374b61",
+    "summary": "DIP - MDM - Asset - Focus 24/7 (Group Core Model convergence)",
+    "title": "DIP - MDM - Asset - Focus 24/7 (Group Core Model convergence)",
+    "start": "2026-11-17T14:02:00+01:00",
+    "end": "2026-11-17T15:02:00+01:00",
+    "date": "2026-11-17",
+    "durationMin": 60,
+    "stream": "work",
+    "client": "ENGIE",
+    "missionId": "engie-dip-mdm-asset",
+    "projectId": "engie-dip-mdm-asset",
+    "googleDocUrl": "https://notes.granola.ai/d/519d59d2-6a89-40cf-af1e-e3b592374b61",
+    "source": "granola_manual",
+    "status": "confirmed",
+    "attendees": [
+      "Grégoire Bassaler",
+      "Charles Steimberg",
+      "Chloé Cayet",
+      "Damien Terrie",
+      "Yannick",
+      "Sara Es-Sbai",
+      "Romain Toffoli"
+    ],
+    "isFolded": true
+  },
+  {
+    "id": "granola_3cd806f1-a894-46b6-b7ff-429189580fc8",
+    "summary": "DIP - MDM - Asset - Group Core Model convergence workshops (R&F)",
+    "title": "DIP - MDM - Asset - Group Core Model convergence workshops (R&F)",
+    "start": "2026-11-19T14:06:00+01:00",
+    "end": "2026-11-19T15:06:00+01:00",
+    "date": "2026-11-19",
+    "durationMin": 60,
+    "stream": "work",
+    "client": "ENGIE",
+    "missionId": "engie-dip-mdm-asset",
+    "projectId": "engie-dip-mdm-asset",
+    "googleDocUrl": "https://notes.granola.ai/t/e28858b2-da56-4539-824b-b65f71e41d08",
+    "source": "granola_manual",
+    "status": "confirmed",
+    "attendees": [
+      "Grégoire Bassaler",
+      "Charles Steimberg",
+      "Yannick",
+      "Louis Plancke",
+      "Frédéric Delajusta",
+      "Damien Carduner"
+    ],
+    "isFolded": true
+  },
+  {
+    "id": "granola_500d4647-39ec-4412-b213-8cf25ccd299b",
+    "summary": "DIP - MDM - Asset - Point global convergence workshops (24 Nov)",
+    "title": "DIP - MDM - Asset - Point global convergence workshops (24 Nov)",
+    "start": "2026-11-24T14:00:00+01:00",
+    "end": "2026-11-24T15:00:00+01:00",
+    "date": "2026-11-24",
+    "durationMin": 60,
+    "stream": "work",
+    "client": "ENGIE",
+    "missionId": "engie-dip-mdm-asset",
+    "projectId": "engie-dip-mdm-asset",
+    "googleDocUrl": "https://notes.granola.ai/t/500d4647-39ec-4412-b213-8cf25ccd299b-008umkv4",
+    "source": "granola_manual",
+    "status": "confirmed",
+    "attendees": [
+      "Grégoire Bassaler",
+      "Charles Steimberg",
+      "Omar Fekih-Hassen",
+      "Damien Terrie",
+      "Léa Rother",
+      "Louis Plancke",
+      "Sara Es-Sbai",
+      "Yannick"
+    ],
+    "isFolded": true
+  },
+  {
+    "id": "granola_d8b78f4e-5a85-4d2b-af0c-70ed49fdb10c",
+    "summary": "DIP - MDM - Asset - Point S&EM",
+    "title": "DIP - MDM - Asset - Point S&EM",
+    "start": "2026-11-26T14:00:00+01:00",
+    "end": "2026-11-26T15:00:00+01:00",
+    "date": "2026-11-26",
+    "durationMin": 60,
+    "stream": "work",
+    "client": "ENGIE",
+    "missionId": "engie-dip-mdm-asset",
+    "projectId": "engie-dip-mdm-asset",
+    "googleDocUrl": "https://notes.granola.ai/t/d8b78f4e-5a85-4d2b-af0c-70ed49fdb10c-008umkv4",
+    "source": "granola_manual",
+    "status": "confirmed",
+    "attendees": [
+      "Grégoire Bassaler",
+      "Charles Steimberg",
+      "Omar Fekih-Hassen",
+      "Louis Plancke",
+      "Dimitri"
+    ],
+    "isFolded": true
+  },
+  {
+    "id": "granola_aed7a40a-8253-4e13-bae5-5a1fc9176202",
+    "summary": "Point LEI heavy asset",
+    "title": "Point LEI heavy asset",
+    "start": "2026-11-26T15:03:00+01:00",
+    "end": "2026-11-26T16:03:00+01:00",
+    "date": "2026-11-26",
+    "durationMin": 60,
+    "stream": "work",
+    "client": "ENGIE",
+    "missionId": "engie-dip-mdm-asset",
+    "projectId": "engie-dip-mdm-asset",
+    "googleDocUrl": "https://notes.granola.ai/t/aed7a40a-8253-4e13-bae5-5a1fc9176202-00b881l8",
+    "source": "granola_manual",
+    "status": "confirmed",
+    "attendees": [
+      "Omar Fekih-Hassen",
+      "Charles Steimberg",
+      "Lucas Cézard"
+    ],
+    "isFolded": true
+  },
+  {
+    "id": "granola_90678d87-7ad3-432a-bccb-653f5c3055f8",
+    "summary": "Network call (Power Networks LatAm)",
+    "title": "Network call (Power Networks LatAm)",
+    "start": "2026-11-27T16:03:00+01:00",
+    "end": "2026-11-27T17:03:00+01:00",
+    "date": "2026-11-27",
+    "durationMin": 60,
+    "stream": "work",
+    "client": "ENGIE",
+    "missionId": "engie-dip-mdm-asset",
+    "projectId": "engie-dip-mdm-asset",
+    "googleDocUrl": "https://notes.granola.ai/t/90678d87-7ad3-432a-bccb-653f5c3055f8-00b881l8",
+    "source": "granola_manual",
+    "status": "confirmed",
+    "attendees": [
+      "Omar Fekih-Hassen",
+      "Grégoire Bassaler",
+      "Nicolas",
+      "Oriane",
+      "Jonathan",
+      "Isabella",
+      "Carlos",
+      "David"
+    ],
+    "isFolded": true
+  },
+  {
+    "id": "granola_2e88c614-93fa-422b-8554-e8e9ca4417fa",
+    "summary": "Core model architecture et use cases avec Omar",
+    "title": "Core model architecture et use cases avec Omar",
+    "start": "2026-11-30T11:30:00+01:00",
+    "end": "2026-11-30T12:30:00+01:00",
+    "date": "2026-11-30",
+    "durationMin": 60,
+    "stream": "work",
+    "client": "ENGIE",
+    "missionId": "engie-dip-mdm-asset",
+    "projectId": "engie-dip-mdm-asset",
+    "googleDocUrl": "https://notes.granola.ai/t/2e88c614-93fa-422b-8554-e8e9ca4417fa-00demib2",
+    "source": "granola_manual",
+    "status": "confirmed",
+    "attendees": [
+      "Ayrton Andre",
+      "Omar Fekih-Hassen"
+    ],
+    "isFolded": true
   }
 ]
