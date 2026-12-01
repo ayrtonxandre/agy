@@ -30,161 +30,6 @@
     "colorTag": ""
   },
   {
-    "id": "c65jvfilisr5pk41ug4j8td30k_20261116",
-    "source": "Clariane (Client)",
-    "summary": "Clariane (Office)",
-    "start": "2026-11-16T00:00:00+01:00",
-    "end": "2026-11-17T00:00:00+01:00",
-    "location": "",
-    "description": "",
-    "video_link": "",
-    "html_link": "https://www.google.com/calendar/event?eid=YzY1anZmaWxpc3I1cGs0MXVnNGo4dGQzMGtfMjAyNjExMTYgYXlydG9uLmFuZHJlQGFydGVmYWN0LmNvbQ",
-    "attendees": [],
-    "organizer": {
-      "name": "Ayrton Andre",
-      "email": "ayrton.andre@artefact.com",
-      "self": true
-    },
-    "status": "confirmed",
-    "is_all_day": true,
-    "colorId": "",
-    "colorTag": ""
-  },
-  {
-    "id": "gb45nqs5e8f0neicr37ftimff8_20261116T053000Z",
-    "source": "ATHX (Training)",
-    "summary": "⚡ ATHX 2027: CrossFit WOD (Conditioning & Barbell Cycling)",
-    "start": "2026-11-16T06:30:00+01:00",
-    "end": "2026-11-16T07:30:00+01:00",
-    "location": "CrossFit Box",
-    "description": "🎯 ATHX 2027: CrossFit Morning Session\nTime: 06:30 – 07:30\n\n⚡ Focus & Athletic Intent:\n• High-output anaerobic threshold & lactic acid buffering\n• Barbell cycling efficiency under fatigue (Cleans, Snatches, Thrusters)\n• Movement economy & pacing strategy",
-    "video_link": "",
-    "html_link": "https://www.google.com/calendar/event?eid=Z2I0NW5xczVlOGYwbmVpY3IzN2Z0aW1mZjhfMjAyNjExMTZUMDUzMDAwWiBheXJ0b24uYW5kcmVAYXJ0ZWZhY3QuY29t",
-    "attendees": [],
-    "organizer": {
-      "name": "Ayrton Andre",
-      "email": "ayrton.andre@artefact.com",
-      "self": true
-    },
-    "status": "confirmed",
-    "is_all_day": false,
-    "colorId": "8",
-    "colorTag": "Me-time"
-  },
-  {
-    "id": "0aksbgvd2h8rf67h6qqk8n525a_20261116T100000Z",
-    "source": "Counseling & HR (Artefact)",
-    "summary": "[Counselling] - Ayrton → Roland",
-    "start": "2026-11-16T11:30:00+01:00",
-    "end": "2026-11-16T12:00:00+01:00",
-    "location": "FR-Paris-Richer-Floor 5-Building 1-MARVIN-7p (7) [TV Screen, Visio Conference]",
-    "description": "",
-    "video_link": "https://meet.google.com/nzw-pktr-ekg",
-    "html_link": "https://www.google.com/calendar/event?eid=MGFrc2JndmQyaDhyZjY3aDZxcWs4bjUyNWFfMjAyNjExMTZUMTAwMDAwWiBheXJ0b24uYW5kcmVAYXJ0ZWZhY3QuY29t",
-    "attendees": [
-      {
-        "name": "Ayrton Andre",
-        "email": "ayrton.andre@artefact.com",
-        "status": "accepted",
-        "self": true,
-        "is_resource": false,
-        "optional": false
-      },
-      {
-        "name": "Roland Juilhard",
-        "email": "roland.juilhard@artefact.com",
-        "status": "accepted",
-        "self": false,
-        "is_resource": false,
-        "optional": false
-      },
-      {
-        "name": "FR-Paris-Richer-Floor 5-Building 1-MARVIN-7p (7) [TV Screen, Visio Conference]",
-        "email": "c_188f7as8dujbcis1ga8j2ocni13oa@resource.calendar.google.com",
-        "status": "accepted",
-        "self": false,
-        "is_resource": true,
-        "optional": false
-      }
-    ],
-    "organizer": {
-      "name": "Ayrton Andre",
-      "email": "ayrton.andre@artefact.com",
-      "self": true
-    },
-    "status": "confirmed",
-    "is_all_day": false,
-    "colorId": "2",
-    "colorTag": "[COUNSELING/HR]"
-  },
-  {
-    "id": "_6so34d1l6op32b9m8orj0b9k8orjab9o8gpk6ba288sjee9g70sj2gi474",
-    "source": "🍏 Personal (Ma vie)",
-    "summary": "Rendez-vous chez Dr Pierre RUBINSTEIN",
-    "start": "2026-11-16T14:00:00+01:00",
-    "end": "2026-11-16T14:15:00+01:00",
-    "location": "5 Rue d'Aumale, 75009 Paris-9E-Arrondissement",
-    "description": "Informations pratiques :\n* Au Rez-de-chaussée\n* Sans ascenseur\n* Interphone: Cabinet Médical\n* Code : 2368A\n\nAutres informations :\n* Première porte à gauche en entrant dans l'immeuble.\n\nPour annuler ou déplacer votre RDV, cliquez sur le lien ci-dessous :\nhttps://www.doctolib.fr/guest_access/jZfnWHz2?anonymous_origin=ics_attachment\n\nVia Doctolib",
-    "video_link": "",
-    "html_link": "https://www.google.com/calendar/event?eid=XzZzbzM0ZDFsNm9wMzJiOW04b3JqMGI5azhvcmphYjlvOGdwazZiYTI4OHNqZWU5Zzcwc2oyZ2k0NzQgMXA2NHZ0a3JuYnZjYzhiNjE3aGx0amU5aDc0OGQ2c2VAaQ",
-    "attendees": [],
-    "organizer": {
-      "name": "Ma vie",
-      "email": "1p64vtkrnbvcc8b617hltje9h748d6se@import.calendar.google.com",
-      "self": true
-    },
-    "status": "confirmed",
-    "is_all_day": false,
-    "colorId": "",
-    "colorTag": ""
-  },
-  {
-    "id": "3vth71tjtul49bmcni72oq3l55",
-    "source": "GE Enterprise (Artefact)",
-    "summary": "[GE] - EOM - Camille / Ayrton",
-    "start": "2026-11-16T15:30:00+01:00",
-    "end": "2026-11-16T16:00:00+01:00",
-    "location": "FR-Paris-Richer-Floor 5-Building 1-JOE-6p (6) [TV Screen, Visio Conference]",
-    "description": "",
-    "video_link": "https://meet.google.com/hyj-bicf-nqa",
-    "html_link": "https://www.google.com/calendar/event?eid=M3Z0aDcxdGp0dWw0OWJtY25pNzJvcTNsNTUgYXlydG9uLmFuZHJlQGFydGVmYWN0LmNvbQ",
-    "attendees": [
-      {
-        "name": "Camille Kugler",
-        "email": "camille.kugler@artefact.com",
-        "status": "accepted",
-        "self": false,
-        "is_resource": false,
-        "optional": false
-      },
-      {
-        "name": "Ayrton Andre",
-        "email": "ayrton.andre@artefact.com",
-        "status": "accepted",
-        "self": true,
-        "is_resource": false,
-        "optional": false
-      },
-      {
-        "name": "FR-Paris-Richer-Floor 5-Building 1-JOE-6p (6) [TV Screen, Visio Conference]",
-        "email": "artefact.com_3933353437383138343731@resource.calendar.google.com",
-        "status": "accepted",
-        "self": false,
-        "is_resource": true,
-        "optional": false
-      }
-    ],
-    "organizer": {
-      "name": "Ayrton Andre",
-      "email": "ayrton.andre@artefact.com",
-      "self": true
-    },
-    "status": "confirmed",
-    "is_all_day": false,
-    "colorId": "6",
-    "colorTag": "Team Work"
-  },
-  {
     "id": "dcmudnn8h1uok6eohpq8e5916g_20261117",
     "source": "💼 Artefact (Work)",
     "summary": "Office",
@@ -2355,6 +2200,172 @@
     "colorTag": "[COUNSELING/HR]"
   },
   {
+    "id": "_60q30c1g60o30e1i60o4ac1g60rj8gpl88rj2c1h84s34h9g60s30c1g60o30c1g60rj4e1k60rjggq16p248h1g64o30c1g60o30c1g60o30c1g60o32c1g60o30c1g6osjgc9n8p142gi384r38cpk6osjih2660q38e1m6923ad9m8p20_20261126T140000Z",
+    "source": "[ENGIE] - DIP MDM ASSET (Client)",
+    "summary": "TR : DIP - MDM - Asset - Group Core Model convergence workshops",
+    "start": "2026-11-26T15:00:00+01:00",
+    "end": "2026-11-26T16:00:00+01:00",
+    "location": "Réunion Microsoft Teams",
+    "description": "\n________________________________\nDe : BASSALER Grégoire (ENGIE SA) <gregoire.bassaler@external.engie.com>\nEnvoyé : vendredi 6 novembre 2026 09:40:27 (UTC+01:00) Brussels, Copenhagen, Madrid, Paris\nÀ : TOMANOS Dimitri (ENGIE Belgium) <dimitri.tomanos@engie.com>; TERRIÉ Damien (ENGIE CC) <damien.terrie@engie.com>; ROTHER Lea (ENGIE SA) <Lea.ROTHER@engie.com>; STEIMBERG Charles (ENGIE SA) <charles.steimberg@external.engie.com>; ES-SBAI Sara (ENGIE Local Energy Infrastructures) <sara.es-sbai@external.engie.com>; TOFFOLI Romain (ENGIE Local Energy Infrastructures) <romain.toffoli@external.engie.com>\nCc : STALLA-BOURDILLON Julien (ENGIE SA) <julien.stalla-bourdillon@external.engie.com>; Julien Stalla-Bourdillon <julien.stalla-bourdillon@artefact.com>; charles.steimberg <charles.steimberg@artefact.com>; REGNAULT Celine (ENGIE SA) <celine.regnault@engie.com>; gregoire.bassaler <gregoire.bassaler@artefact.com>; BENEZIT Florence (ENGIE SA) <florence.benezit@external.engie.com>; florence.benezit <florence.benezit@artefact.com>; ERIN Sintia (ENGIE SA) <sintia.erin@engie.com>; CARDUNER Damien (ENGIE Local Energy Infrastructures) <damien.carduner@engie.com>; WEILER Yannick (ENGIE SA) <yannick.weiler@external.engie.com>; PLANCKE Louis (ENGIE Global Markets SAS) <louis.plancke@engie.com>\nSujet : DIP - MDM - Asset - Group Core Model convergence workshops\nQuand : Se produit chaque mardi et jeudi de 15:00 à 16:00 à compter du 17/11/2026 jusqu'au 04/12/2026.\nOù : Réunion Microsoft Teams\n\nBonjour à tous,\n\nComme évoqué lors de notre échange de mardi, j'organise cet échange pour revoir avec vous :\n\n  *\nLa proposition de Group Core model et les définitions associées\n  *\nExemplifier et éprouver le Group Core Model avec des exemples concrets\n\nComme évoqué mardi, n'hésitez pas à nous envoyer les éléments en amont des différents ateliers.\n\nJe reste à votre disposition pour tout complément d'information si besoin,\n\nCordialement,\n\nGrégoire\n\n\n________________________________________________________________________________\nRéunion Microsoft Teams\nRejoindre : https://teams.microsoft.com/meet/3396281311421673?p=Aw51H44dre57P9EmEn\nNuméro de réunion : 339 628 131 142 167 3\nCode secret : cc9WM2WR\n________________________________\nBesoin d'aide ?<https://aka.ms/JoinTeamsMeeting?omkt=fr-FR> | Référence système<https://teams.microsoft.com/l/meetup-join/19%3ameeting_MWRlNzJlMDEtOWRmYy00ZTc4LThmYzUtMTgyM2ViMmQ5Y2I5%40thread.v2/0?context=%7b%22Tid%22%3a%2224139d14-c62c-4c47-8bdd-ce71ea1d50cf%22%2c%22Oid%22%3a%2267b112e4-84bb-4062-b71f-61b4e5445130%22%7d>\nParticiper par téléphone\n+33 1 85 65 30 62,,256893342#<tel:+33185653062,,256893342#> France, All locations\nTrouver un numéro local<https://dialin.teams.cloud.microsoft/634288f3-e916-43c4-b541-eab53ec20c59?id=256893342>\nNuméro de conférence téléphonique : 256 893 342#\nPour les organisateurs : Options de réunion<https://teams.microsoft.com/meetingOptions/?organizerId=67b112e4-84bb-4062-b71f-61b4e5445130&tenantId=24139d14-c62c-4c47-8bdd-ce71ea1d50cf&threadId=19_meeting_MWRlNzJlMDEtOWRmYy00ZTc4LThmYzUtMTgyM2ViMmQ5Y2I5@thread.v2&messageId=0&language=fr-FR> | Réinitialiser le code PIN d'appel<https://dialin.teams.cloud.microsoft/usp/pstnconferencing>\n________________________________________________________________________________\n",
+    "video_link": "https://teams.microsoft.com/meet/3396281311421673?p=Aw51H44dre57P9EmEn",
+    "html_link": "https://www.google.com/calendar/event?eid=XzYwcTMwYzFnNjBvMzBlMWk2MG80YWMxZzYwcmo4Z3BsODhyajJjMWg4NHMzNGg5ZzYwczMwYzFnNjBvMzBjMWc2MHJqNGUxazYwcmpnZ3ExNnAyNDhoMWc2NG8zMGMxZzYwbzMwYzFnNjBvMzBjMWc2MG8zMmMxZzYwbzMwYzFnNm9zamdjOW44cDE0MmdpMzg0cjM4Y3BrNm9zamloMjY2MHEzOGUxbTY5MjNhZDltOHAyMF8yMDI2MTEyNlQxNDAwMDBaIGF5cnRvbi5hbmRyZUBhcnRlZmFjdC5jb20",
+    "attendees": [
+      {
+        "name": "Charles Steimberg",
+        "email": "charles.steimberg@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      },
+      {
+        "name": "Florence Benezit",
+        "email": "florence.benezit@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      },
+      {
+        "name": "Ayrton Andre",
+        "email": "ayrton.andre@artefact.com",
+        "status": "accepted",
+        "self": true,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Julien Stalla-Bourdillon",
+        "email": "julien.stalla-bourdillon@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      },
+      {
+        "name": "Celine Regnault",
+        "email": "celine.regnault@engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      },
+      {
+        "name": "Gregoire Bassaler",
+        "email": "gregoire.bassaler@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      },
+      {
+        "name": "Lea Rother",
+        "email": "lea.rother@engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Charles Steimberg",
+        "email": "charles.steimberg@external.engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Damien Carduner",
+        "email": "damien.carduner@engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      },
+      {
+        "name": "Damien Terrie",
+        "email": "damien.terrie@engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Dimitri Tomanos",
+        "email": "dimitri.tomanos@engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Florence Benezit",
+        "email": "florence.benezit@external.engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      },
+      {
+        "name": "Julien Stalla-Bourdillon",
+        "email": "julien.stalla-bourdillon@external.engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      },
+      {
+        "name": "Louis Plancke",
+        "email": "louis.plancke@engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      },
+      {
+        "name": "Romain Toffoli",
+        "email": "romain.toffoli@external.engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Sara Es-Sbai",
+        "email": "sara.es-sbai@external.engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Sintia Erin",
+        "email": "sintia.erin@engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      },
+      {
+        "name": "Yannick Weiler",
+        "email": "yannick.weiler@external.engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      }
+    ],
+    "organizer": {
+      "name": "Gregoire Bassaler",
+      "email": "gregoire.bassaler@external.engie.com",
+      "self": false
+    },
+    "status": "confirmed",
+    "is_all_day": false,
+    "colorId": "7",
+    "colorTag": "[MAIN MISSION]"
+  },
+  {
     "id": "34vo8rmf93cld64ukqjcuj8nsr",
     "source": "Artefact (Work)",
     "summary": "Omar / Ayrton - Intro Engie",
@@ -3106,6 +3117,14 @@
         "optional": false
       },
       {
+        "name": "Cecile Vignau",
+        "email": "cecile.vignau@artefact.com",
+        "status": "accepted",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
         "name": "Schedule",
         "email": "schedule@ivy.greenhouse.io",
         "status": "needsAction",
@@ -3241,6 +3260,314 @@
     "is_all_day": false,
     "colorId": "8",
     "colorTag": "Me-time"
+  },
+  {
+    "id": "_60q30c1g60o30e1i60o4ac1g60rj8gpl88rj2c1h84s34h9g60s30c1g60o30c1g88r3ih1h65144h1j6kq48h1g64o30c1g60o30c1g60o30c1g60o32c1g60o30c1g68q3gci28kqk2ci16524ah1k6csjah1l6soj8da38gr3gcpg8osg_20261201T123000Z",
+    "source": "[ENGIE] - DIP MDM ASSET (Client)",
+    "summary": "TR : DIP - MDM - Weekly",
+    "start": "2026-12-01T10:00:00+01:00",
+    "end": "2026-12-01T11:00:00+01:00",
+    "location": "ROOM-FR-LGC-CAMPUS-B1-N7-071 - Skyroom (6) (ENGIE SA)",
+    "description": "\n________________________________\nDe : BASSALER Grégoire (ENGIE SA) <gregoire.bassaler@external.engie.com>\nEnvoyé : lundi 5 octobre 2026 16:13:45 (UTC+01:00) Brussels, Copenhagen, Madrid, Paris\nÀ : THONG Aline (ENGIE IT) <aline.thong@engie.com>; STEIMBERG Charles (ENGIE SA) <charles.steimberg@external.engie.com>; Julien Stalla-Bourdillon <julien.stalla-bourdillon@artefact.com>; STALLA-BOURDILLON Julien (ENGIE SA) <julien.stalla-bourdillon@external.engie.com>; BENEZIT Florence (ENGIE SA) <florence.benezit@external.engie.com>; BASSALER Grégoire (ENGIE SA) <gregoire.bassaler@external.engie.com>; AUBRY Mihaela Daniela (ENGIE SA) <mihaela.aubry@engie.com>; Florence BENEZIT <florence.benezit@artefact.com>; DELAVA Alain (ENGIE CC) <alain.delava@engie.com>; REGNAULT Celine (ENGIE SA) <celine.regnault@engie.com>\nCc : Grégoire BASSALER <gregoire.bassaler@artefact.com>; BOUAYAD Nouha (ENGIE SA) <nouha.bouayad@engie.com>; LE ROQUAIS Christophe (ENGIE SA) <christophe.leroquais@external.engie.com>; PETETIN Elisabeth (ENGIE Consulting) <elisabeth.petetin@engie.com>\nSujet : DIP - MDM - Weekly\n\nBonjour à tous,\n\nJe vous propose ce point d'échange afin de faire un état des lieux sur le sujet MDM : avancement des travaux, prochaines étapes et éventuels points de blocage à discuter ensemble.\n\nN'hésitez pas à me signaler en amont tout sujet que vous souhaiteriez aborder.\n\nCordialement,\n\nGrégoire\n\n________________________________________________________________________________\nRéunion Microsoft Teams\nRejoindre : https://teams.microsoft.com/meet/34867122963910?p=JgfrqRlNI6xfgZZoP9\nNuméro de réunion : 348 671 229 639 10\nCode secret : Df6sD34o\n________________________________\nBesoin d'aide ?<https://aka.ms/JoinTeamsMeeting?omkt=fr-FR> | Référence système<https://teams.microsoft.com/l/meetup-join/19%3ameeting_NWJkNGE2ZTItNGJjNS00NDU0LWE3OTktN2UyY2RiMTc1NTA5%40thread.v2/0?context=%7b%22Tid%22%3a%2224139d14-c62c-4c47-8bdd-ce71ea1d50cf%22%2c%22Oid%22%3a%2267b112e4-84bb-4062-b71f-61b4e5445130%22%7d>\nParticiper par téléphone\n+33 1 85 65 30 62,,586593500#<tel:+33185653062,,586593500#> France, All locations\nTrouver un numéro local<https://dialin.teams.cloud.microsoft/634288f3-e916-43c4-b541-eab53ec20c59?id=586593500>\nNuméro de conférence téléphonique : 586 593 500#\nPour les organisateurs : Options de réunion<https://teams.microsoft.com/meetingOptions/?organizerId=67b112e4-84bb-4062-b71f-61b4e5445130&tenantId=24139d14-c62c-4c47-8bdd-ce71ea1d50cf&threadId=19_meeting_NWJkNGE2ZTItNGJjNS00NDU0LWE3OTktN2UyY2RiMTc1NTA5@thread.v2&messageId=0&language=fr-FR> | Réinitialiser le code PIN d'appel<https://dialin.teams.cloud.microsoft/usp/pstnconferencing>\n________________________________________________________________________________\n",
+    "video_link": "https://teams.microsoft.com/meet/34867122963910?p=JgfrqRlNI6xfgZZoP9",
+    "html_link": "https://www.google.com/calendar/event?eid=XzYwcTMwYzFnNjBvMzBlMWk2MG80YWMxZzYwcmo4Z3BsODhyajJjMWg4NHMzNGg5ZzYwczMwYzFnNjBvMzBjMWc4OHIzaWgxaDY1MTQ0aDFqNmtxNDhoMWc2NG8zMGMxZzYwbzMwYzFnNjBvMzBjMWc2MG8zMmMxZzYwbzMwYzFnNjhxM2djaTI4a3FrMmNpMTY1MjRhaDFrNmNzamFoMWw2c29qOGRhMzhncjNnY3BnOG9zZ18yMDI2MTIwMVQxMjMwMDBaIGF5cnRvbi5hbmRyZUBhcnRlZmFjdC5jb20",
+    "attendees": [
+      {
+        "name": "Florence Benezit",
+        "email": "florence.benezit@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Ayrton Andre",
+        "email": "ayrton.andre@artefact.com",
+        "status": "accepted",
+        "self": true,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Julien Stalla-Bourdillon",
+        "email": "julien.stalla-bourdillon@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Celine Regnault",
+        "email": "celine.regnault@engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Gregoire Bassaler",
+        "email": "gregoire.bassaler@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      },
+      {
+        "name": "Alain Delava",
+        "email": "alain.delava@engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Aline Thong",
+        "email": "aline.thong@engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Charles Steimberg",
+        "email": "charles.steimberg@external.engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Christophe Leroquais",
+        "email": "christophe.leroquais@external.engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      },
+      {
+        "name": "Elisabeth Petetin",
+        "email": "elisabeth.petetin@engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      },
+      {
+        "name": "Florence Benezit",
+        "email": "florence.benezit@external.engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Julien Stalla-Bourdillon",
+        "email": "julien.stalla-bourdillon@external.engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Mihaela Aubry",
+        "email": "mihaela.aubry@engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Nouha Bouayad",
+        "email": "nouha.bouayad@engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      }
+    ],
+    "organizer": {
+      "name": "Gregoire Bassaler",
+      "email": "gregoire.bassaler@external.engie.com",
+      "self": false
+    },
+    "status": "confirmed",
+    "is_all_day": false,
+    "colorId": "7",
+    "colorTag": "[MAIN MISSION]"
+  },
+  {
+    "id": "_60q30c1g60o30e1i60o4ac1g60rj8gpl88rj2c1h84s34h9g60s30c1g60o30c1g60rj4e1k60rjggq16p248h1g64o30c1g60o30c1g60o30c1g60o32c1g60o30c1g6osjgc9n8p142gi384r38cpk6osjih2660q38e1m6923ad9m8p20_20261201T140000Z",
+    "source": "[ENGIE] - DIP MDM ASSET (Client)",
+    "summary": "DIP - MDM - Asset - Group Core Model convergence workshops",
+    "start": "2026-12-01T15:00:00+01:00",
+    "end": "2026-12-01T16:00:00+01:00",
+    "location": "Réunion Microsoft Teams; ROOM-FR-LGC-CAMPUS-B1-N7-223 - Skyroom (6) (ENGIE SA), lxyz72@resource.engie.com",
+    "description": "Bonjour à tous,\n\nComme évoqué lors de notre échange de mardi, j'organise cet échange pour revoir avec vous :\n\n  *\nLa proposition de Group Core model et les définitions associées\n  *\nExemplifier et éprouver le Group Core Model avec des exemples concrets\n\nComme évoqué mardi, n'hésitez pas à nous envoyer les éléments en amont des différents ateliers.\n\nJe reste à votre disposition pour tout complément d'information si besoin,\n\nCordialement,\n\nGrégoire\n\n\n________________________________________________________________________________\nRéunion Microsoft Teams\nRejoindre : https://teams.microsoft.com/meet/3396281311421673?p=Aw51H44dre57P9EmEn\nNuméro de réunion : 339 628 131 142 167 3\nCode secret : cc9WM2WR\n________________________________\nBesoin d'aide ?<https://aka.ms/JoinTeamsMeeting?omkt=fr-FR> | Référence système<https://teams.microsoft.com/l/meetup-join/19%3ameeting_MWRlNzJlMDEtOWRmYy00ZTc4LThmYzUtMTgyM2ViMmQ5Y2I5%40thread.v2/0?context=%7b%22Tid%22%3a%2224139d14-c62c-4c47-8bdd-ce71ea1d50cf%22%2c%22Oid%22%3a%2267b112e4-84bb-4062-b71f-61b4e5445130%22%7d>\nParticiper par téléphone\n+33 1 85 65 30 62,,256893342#<tel:+33185653062,,256893342#> France, All locations\nTrouver un numéro local<https://dialin.teams.cloud.microsoft/634288f3-e916-43c4-b541-eab53ec20c59?id=256893342>\nNuméro de conférence téléphonique : 256 893 342#\nPour les organisateurs : Options de réunion<https://teams.microsoft.com/meetingOptions/?organizerId=67b112e4-84bb-4062-b71f-61b4e5445130&tenantId=24139d14-c62c-4c47-8bdd-ce71ea1d50cf&threadId=19_meeting_MWRlNzJlMDEtOWRmYy00ZTc4LThmYzUtMTgyM2ViMmQ5Y2I5@thread.v2&messageId=0&language=fr-FR> | Réinitialiser le code PIN d'appel<https://dialin.teams.cloud.microsoft/usp/pstnconferencing>\n________________________________________________________________________________\n",
+    "video_link": "https://teams.microsoft.com/meet/3396281311421673?p=Aw51H44dre57P9EmEn",
+    "html_link": "https://www.google.com/calendar/event?eid=XzYwcTMwYzFnNjBvMzBlMWk2MG80YWMxZzYwcmo4Z3BsODhyajJjMWg4NHMzNGg5ZzYwczMwYzFnNjBvMzBjMWc2MHJqNGUxazYwcmpnZ3ExNnAyNDhoMWc2NG8zMGMxZzYwbzMwYzFnNjBvMzBjMWc2MG8zMmMxZzYwbzMwYzFnNm9zamdjOW44cDE0MmdpMzg0cjM4Y3BrNm9zamloMjY2MHEzOGUxbTY5MjNhZDltOHAyMF8yMDI2MTIwMVQxNDAwMDBaIGF5cnRvbi5hbmRyZUBhcnRlZmFjdC5jb20",
+    "attendees": [
+      {
+        "name": "Charles Steimberg",
+        "email": "charles.steimberg@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      },
+      {
+        "name": "Florence Benezit",
+        "email": "florence.benezit@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      },
+      {
+        "name": "Ayrton Andre",
+        "email": "ayrton.andre@artefact.com",
+        "status": "accepted",
+        "self": true,
+        "is_resource": false,
+        "optional": true
+      },
+      {
+        "name": "Julien Stalla-Bourdillon",
+        "email": "julien.stalla-bourdillon@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      },
+      {
+        "name": "Celine Regnault",
+        "email": "celine.regnault@engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      },
+      {
+        "name": "Gregoire Bassaler",
+        "email": "gregoire.bassaler@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      },
+      {
+        "name": "Lea Rother",
+        "email": "lea.rother@engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Charles Steimberg",
+        "email": "charles.steimberg@external.engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      },
+      {
+        "name": "Damien Carduner",
+        "email": "damien.carduner@engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      },
+      {
+        "name": "Damien Terrie",
+        "email": "damien.terrie@engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Dimitri Tomanos",
+        "email": "dimitri.tomanos@engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Florence Benezit",
+        "email": "florence.benezit@external.engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      },
+      {
+        "name": "Julien Stalla-Bourdillon",
+        "email": "julien.stalla-bourdillon@external.engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      },
+      {
+        "name": "Louis Plancke",
+        "email": "louis.plancke@engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      },
+      {
+        "name": "Romain Toffoli",
+        "email": "romain.toffoli@external.engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Sara Es-Sbai",
+        "email": "sara.es-sbai@external.engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Sintia Erin",
+        "email": "sintia.erin@engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      },
+      {
+        "name": "Yannick Weiler",
+        "email": "yannick.weiler@external.engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      },
+      {
+        "name": "Lxyz72",
+        "email": "lxyz72@resource.engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": true,
+        "optional": false
+      }
+    ],
+    "organizer": {
+      "name": "Gregoire Bassaler",
+      "email": "gregoire.bassaler@external.engie.com",
+      "self": false
+    },
+    "status": "confirmed",
+    "is_all_day": false,
+    "colorId": "7",
+    "colorTag": "[MAIN MISSION]"
   },
   {
     "id": "nn17sih4h6cgni071eit7verj0_20261202",
@@ -3398,7 +3725,7 @@
     "summary": "Monthly Mandat RSE",
     "start": "2026-12-02T15:00:00+01:00",
     "end": "2026-12-02T15:30:00+01:00",
-    "location": "",
+    "location": "FR-Paris-Richer-Floor 5-Building 1-CORTANA-7p (7) [TV Screen, Visio Conference]",
     "description": "",
     "video_link": "https://meet.google.com/jiy-jcns-kft",
     "html_link": "https://www.google.com/calendar/event?eid=Y2VwZ2xzZGJvc3MyajJ2ZGpqYm0wNzQ3MGFfMjAyNjExMjRUMTAwMDAwWiBheXJ0b24uYW5kcmVAYXJ0ZWZhY3QuY29t",
@@ -3406,7 +3733,7 @@
       {
         "name": "FR-Paris-Richer-Floor 5-Building 1-CORTANA-7p (7) [TV Screen, Visio Conference]",
         "email": "c_1885sc5bkanfsgblheeee9489g99u@resource.calendar.google.com",
-        "status": "declined",
+        "status": "accepted",
         "self": false,
         "is_resource": true,
         "optional": false
@@ -3532,7 +3859,7 @@
       {
         "name": "Camille Kugler",
         "email": "camille.kugler@artefact.com",
-        "status": "needsAction",
+        "status": "accepted",
         "self": false,
         "is_resource": false,
         "optional": false
@@ -3548,7 +3875,7 @@
       {
         "name": "Clemence Dhemery",
         "email": "clemence.dhemery@artefact.com",
-        "status": "needsAction",
+        "status": "accepted",
         "self": false,
         "is_resource": false,
         "optional": false
@@ -3572,7 +3899,7 @@
       {
         "name": "Antoine De-Pommereau",
         "email": "antoine.de-pommereau@artefact.com",
-        "status": "needsAction",
+        "status": "accepted",
         "self": false,
         "is_resource": false,
         "optional": false
@@ -3950,6 +4277,172 @@
     "is_all_day": false,
     "colorId": "2",
     "colorTag": "[COUNSELING/HR]"
+  },
+  {
+    "id": "_60q30c1g60o30e1i60o4ac1g60rj8gpl88rj2c1h84s34h9g60s30c1g60o30c1g60rj4e1k60rjggq16p248h1g64o30c1g60o30c1g60o30c1g60o32c1g60o30c1g6osjgc9n8p142gi384r38cpk6osjih2660q38e1m6923ad9m8p20_20261203T140000Z",
+    "source": "[ENGIE] - DIP MDM ASSET (Client)",
+    "summary": "TR : DIP - MDM - Asset - Group Core Model convergence workshops",
+    "start": "2026-12-03T15:00:00+01:00",
+    "end": "2026-12-03T16:00:00+01:00",
+    "location": "Réunion Microsoft Teams",
+    "description": "\n________________________________\nDe : BASSALER Grégoire (ENGIE SA) <gregoire.bassaler@external.engie.com>\nEnvoyé : vendredi 6 novembre 2026 09:40:27 (UTC+01:00) Brussels, Copenhagen, Madrid, Paris\nÀ : TOMANOS Dimitri (ENGIE Belgium) <dimitri.tomanos@engie.com>; TERRIÉ Damien (ENGIE CC) <damien.terrie@engie.com>; ROTHER Lea (ENGIE SA) <Lea.ROTHER@engie.com>; STEIMBERG Charles (ENGIE SA) <charles.steimberg@external.engie.com>; ES-SBAI Sara (ENGIE Local Energy Infrastructures) <sara.es-sbai@external.engie.com>; TOFFOLI Romain (ENGIE Local Energy Infrastructures) <romain.toffoli@external.engie.com>\nCc : STALLA-BOURDILLON Julien (ENGIE SA) <julien.stalla-bourdillon@external.engie.com>; Julien Stalla-Bourdillon <julien.stalla-bourdillon@artefact.com>; charles.steimberg <charles.steimberg@artefact.com>; REGNAULT Celine (ENGIE SA) <celine.regnault@engie.com>; gregoire.bassaler <gregoire.bassaler@artefact.com>; BENEZIT Florence (ENGIE SA) <florence.benezit@external.engie.com>; florence.benezit <florence.benezit@artefact.com>; ERIN Sintia (ENGIE SA) <sintia.erin@engie.com>; CARDUNER Damien (ENGIE Local Energy Infrastructures) <damien.carduner@engie.com>; WEILER Yannick (ENGIE SA) <yannick.weiler@external.engie.com>; PLANCKE Louis (ENGIE Global Markets SAS) <louis.plancke@engie.com>\nSujet : DIP - MDM - Asset - Group Core Model convergence workshops\nQuand : Se produit chaque mardi et jeudi de 15:00 à 16:00 à compter du 17/11/2026 jusqu'au 04/12/2026.\nOù : Réunion Microsoft Teams\n\nBonjour à tous,\n\nComme évoqué lors de notre échange de mardi, j'organise cet échange pour revoir avec vous :\n\n  *\nLa proposition de Group Core model et les définitions associées\n  *\nExemplifier et éprouver le Group Core Model avec des exemples concrets\n\nComme évoqué mardi, n'hésitez pas à nous envoyer les éléments en amont des différents ateliers.\n\nJe reste à votre disposition pour tout complément d'information si besoin,\n\nCordialement,\n\nGrégoire\n\n\n________________________________________________________________________________\nRéunion Microsoft Teams\nRejoindre : https://teams.microsoft.com/meet/3396281311421673?p=Aw51H44dre57P9EmEn\nNuméro de réunion : 339 628 131 142 167 3\nCode secret : cc9WM2WR\n________________________________\nBesoin d'aide ?<https://aka.ms/JoinTeamsMeeting?omkt=fr-FR> | Référence système<https://teams.microsoft.com/l/meetup-join/19%3ameeting_MWRlNzJlMDEtOWRmYy00ZTc4LThmYzUtMTgyM2ViMmQ5Y2I5%40thread.v2/0?context=%7b%22Tid%22%3a%2224139d14-c62c-4c47-8bdd-ce71ea1d50cf%22%2c%22Oid%22%3a%2267b112e4-84bb-4062-b71f-61b4e5445130%22%7d>\nParticiper par téléphone\n+33 1 85 65 30 62,,256893342#<tel:+33185653062,,256893342#> France, All locations\nTrouver un numéro local<https://dialin.teams.cloud.microsoft/634288f3-e916-43c4-b541-eab53ec20c59?id=256893342>\nNuméro de conférence téléphonique : 256 893 342#\nPour les organisateurs : Options de réunion<https://teams.microsoft.com/meetingOptions/?organizerId=67b112e4-84bb-4062-b71f-61b4e5445130&tenantId=24139d14-c62c-4c47-8bdd-ce71ea1d50cf&threadId=19_meeting_MWRlNzJlMDEtOWRmYy00ZTc4LThmYzUtMTgyM2ViMmQ5Y2I5@thread.v2&messageId=0&language=fr-FR> | Réinitialiser le code PIN d'appel<https://dialin.teams.cloud.microsoft/usp/pstnconferencing>\n________________________________________________________________________________\n",
+    "video_link": "https://teams.microsoft.com/meet/3396281311421673?p=Aw51H44dre57P9EmEn",
+    "html_link": "https://www.google.com/calendar/event?eid=XzYwcTMwYzFnNjBvMzBlMWk2MG80YWMxZzYwcmo4Z3BsODhyajJjMWg4NHMzNGg5ZzYwczMwYzFnNjBvMzBjMWc2MHJqNGUxazYwcmpnZ3ExNnAyNDhoMWc2NG8zMGMxZzYwbzMwYzFnNjBvMzBjMWc2MG8zMmMxZzYwbzMwYzFnNm9zamdjOW44cDE0MmdpMzg0cjM4Y3BrNm9zamloMjY2MHEzOGUxbTY5MjNhZDltOHAyMF8yMDI2MTIwM1QxNDAwMDBaIGF5cnRvbi5hbmRyZUBhcnRlZmFjdC5jb20",
+    "attendees": [
+      {
+        "name": "Charles Steimberg",
+        "email": "charles.steimberg@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      },
+      {
+        "name": "Florence Benezit",
+        "email": "florence.benezit@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      },
+      {
+        "name": "Ayrton Andre",
+        "email": "ayrton.andre@artefact.com",
+        "status": "accepted",
+        "self": true,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Julien Stalla-Bourdillon",
+        "email": "julien.stalla-bourdillon@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      },
+      {
+        "name": "Celine Regnault",
+        "email": "celine.regnault@engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      },
+      {
+        "name": "Gregoire Bassaler",
+        "email": "gregoire.bassaler@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      },
+      {
+        "name": "Lea Rother",
+        "email": "lea.rother@engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Charles Steimberg",
+        "email": "charles.steimberg@external.engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Damien Carduner",
+        "email": "damien.carduner@engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      },
+      {
+        "name": "Damien Terrie",
+        "email": "damien.terrie@engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Dimitri Tomanos",
+        "email": "dimitri.tomanos@engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Florence Benezit",
+        "email": "florence.benezit@external.engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      },
+      {
+        "name": "Julien Stalla-Bourdillon",
+        "email": "julien.stalla-bourdillon@external.engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      },
+      {
+        "name": "Louis Plancke",
+        "email": "louis.plancke@engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      },
+      {
+        "name": "Romain Toffoli",
+        "email": "romain.toffoli@external.engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Sara Es-Sbai",
+        "email": "sara.es-sbai@external.engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Sintia Erin",
+        "email": "sintia.erin@engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      },
+      {
+        "name": "Yannick Weiler",
+        "email": "yannick.weiler@external.engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      }
+    ],
+    "organizer": {
+      "name": "Gregoire Bassaler",
+      "email": "gregoire.bassaler@external.engie.com",
+      "self": false
+    },
+    "status": "confirmed",
+    "is_all_day": false,
+    "colorId": "7",
+    "colorTag": "[MAIN MISSION]"
   },
   {
     "id": "7a6revf0o0e9nju2vug90frh7q_20261203T150000Z",
@@ -4480,6 +4973,226 @@
     "is_all_day": false,
     "colorId": "8",
     "colorTag": "Me-time"
+  },
+  {
+    "id": "_60q30c1g60o30e1i60o4ac1g60rj8gpl88rj2c1h84s34h9g60s30c1g60o30c1g8gqjic9l84pkahhh70o48h1g64o30c1g60o30c1g60o30c1g60o32c1g60o30c1g6cojah1g8d2k4c9n6cs48h1k8d144c258gsj6cph64rk4e1j8510",
+    "source": "[ENGIE] - DIP MDM ASSET (Client)",
+    "summary": "DIP - MDM - Sites - HR needs focus",
+    "start": "2026-12-08T10:30:00+01:00",
+    "end": "2026-12-08T11:00:00+01:00",
+    "location": "ROOM-FR-LGC-CAMPUS-B1-N4-126 - Skyroom (6) (ENGIE SA) (La Garenne-Colombes, FR), brvw12@resource.engie.com",
+    "description": "Bonjour Caroline,\n\nDans le cadre du master data Asset / Sites, nous aimerions échanger avec toi pour bien comprendre ton besoin sur la partie Sites.\n\nBien à toi,\n\nGrégoire\n\n________________________________________________________________________________\nRéunion Microsoft Teams\nRejoindre : https://teams.microsoft.com/meet/3186135700421242?p=Dv4P6pXvDh45W0baAy\nNuméro de réunion : 318 613 570 042 124 2\nCode secret : rx7qm23j\n________________________________\nBesoin d'aide ?<https://aka.ms/JoinTeamsMeeting?omkt=fr-FR> | Référence système<https://teams.microsoft.com/l/meetup-join/19%3ameeting_N2UzNzNhMzYtOTg0OS00ZGY2LThhYmItZDEwYzU5YjYxNjBm%40thread.v2/0?context=%7b%22Tid%22%3a%2224139d14-c62c-4c47-8bdd-ce71ea1d50cf%22%2c%22Oid%22%3a%2267b112e4-84bb-4062-b71f-61b4e5445130%22%7d>\nParticiper par téléphone\n+33 1 85 65 30 62,,232848970#<tel:+33185653062,,232848970#> France, All locations\nTrouver un numéro local<https://dialin.teams.cloud.microsoft/634288f3-e916-43c4-b541-eab53ec20c59?id=232848970>\nNuméro de conférence téléphonique : 232 848 970#\nPour les organisateurs : Options de réunion<https://teams.microsoft.com/meetingOptions/?organizerId=67b112e4-84bb-4062-b71f-61b4e5445130&tenantId=24139d14-c62c-4c47-8bdd-ce71ea1d50cf&threadId=19_meeting_N2UzNzNhMzYtOTg0OS00ZGY2LThhYmItZDEwYzU5YjYxNjBm@thread.v2&messageId=0&language=fr-FR> | Réinitialiser le code PIN d'appel<https://dialin.teams.cloud.microsoft/usp/pstnconferencing>\n________________________________________________________________________________\n",
+    "video_link": "https://teams.microsoft.com/meet/3186135700421242?p=Dv4P6pXvDh45W0baAy",
+    "html_link": "https://www.google.com/calendar/event?eid=XzYwcTMwYzFnNjBvMzBlMWk2MG80YWMxZzYwcmo4Z3BsODhyajJjMWg4NHMzNGg5ZzYwczMwYzFnNjBvMzBjMWc4Z3FqaWM5bDg0cGthaGhoNzBvNDhoMWc2NG8zMGMxZzYwbzMwYzFnNjBvMzBjMWc2MG8zMmMxZzYwbzMwYzFnNmNvamFoMWc4ZDJrNGM5bjZjczQ4aDFrOGQxNDRjMjU4Z3NqNmNwaDY0cms0ZTFqODUxMCBheXJ0b24uYW5kcmVAYXJ0ZWZhY3QuY29t",
+    "attendees": [
+      {
+        "name": "Charles Steimberg",
+        "email": "charles.steimberg@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      },
+      {
+        "name": "Ayrton Andre",
+        "email": "ayrton.andre@artefact.com",
+        "status": "accepted",
+        "self": true,
+        "is_resource": false,
+        "optional": true
+      },
+      {
+        "name": "Celine Regnault",
+        "email": "celine.regnault@engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      },
+      {
+        "name": "Gregoire Bassaler",
+        "email": "gregoire.bassaler@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      },
+      {
+        "name": "Brvw12",
+        "email": "brvw12@resource.engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": true,
+        "optional": false
+      },
+      {
+        "name": "Caroline Rousie",
+        "email": "caroline.rousie@engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Charles Steimberg",
+        "email": "charles.steimberg@external.engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Julien Stalla-Bourdillon",
+        "email": "julien.stalla-bourdillon@external.engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      }
+    ],
+    "organizer": {
+      "name": "Gregoire Bassaler",
+      "email": "gregoire.bassaler@external.engie.com",
+      "self": false
+    },
+    "status": "confirmed",
+    "is_all_day": false,
+    "colorId": "7",
+    "colorTag": "[MAIN MISSION]"
+  },
+  {
+    "id": "_60q30c1g60o30e1i60o4ac1g60rj8gpl88rj2c1h84s34h9g60s30c1g60o30c1g88r3ih1h65144h1j6kq48h1g64o30c1g60o30c1g60o30c1g60o32c1g60o30c1g68q3gci28kqk2ci16524ah1k6csjah1l6soj8da38gr3gcpg8osg_20261208T123000Z",
+    "source": "[ENGIE] - DIP MDM ASSET (Client)",
+    "summary": "TR : DIP - MDM - Weekly",
+    "start": "2026-12-08T13:30:00+01:00",
+    "end": "2026-12-08T14:30:00+01:00",
+    "location": "ROOM-FR-LGC-CAMPUS-B1-N7-206 - Skyroom (6) (ENGIE SA)",
+    "description": "\n________________________________\nDe : BASSALER Grégoire (ENGIE SA) <gregoire.bassaler@external.engie.com>\nEnvoyé : lundi 5 octobre 2026 16:13:45 (UTC+01:00) Brussels, Copenhagen, Madrid, Paris\nÀ : REGNAULT Celine (ENGIE SA) <celine.regnault@engie.com>; DELAVA Alain (ENGIE CC) <alain.delava@engie.com>; THONG Aline (ENGIE IT) <aline.thong@engie.com>; STEIMBERG Charles (ENGIE SA) <charles.steimberg@external.engie.com>; Julien Stalla-Bourdillon <julien.stalla-bourdillon@artefact.com>; STALLA-BOURDILLON Julien (ENGIE SA) <julien.stalla-bourdillon@external.engie.com>; BENEZIT Florence (ENGIE SA) <florence.benezit@external.engie.com>; BASSALER Grégoire (ENGIE SA) <gregoire.bassaler@external.engie.com>; AUBRY Mihaela Daniela (ENGIE SA) <mihaela.aubry@engie.com>; Florence BENEZIT <florence.benezit@artefact.com>\nCc : Grégoire BASSALER <gregoire.bassaler@artefact.com>; BOUAYAD Nouha (ENGIE SA) <nouha.bouayad@engie.com>; LE ROQUAIS Christophe (ENGIE SA) <christophe.leroquais@external.engie.com>; PETETIN Elisabeth (ENGIE Consulting) <elisabeth.petetin@engie.com>\nSujet : DIP - MDM - Weekly\nQuand : Se produit chaque mardi de 13:30 à 14:30 à compter du 06/10/2026 jusqu'au 29/12/2026.\nOù : ROOM-FR-LGC-CAMPUS-B1-N7-206 - Skyroom (6) (ENGIE SA)\n\nBonjour à tous,\n\nJe vous propose ce point d'échange afin de faire un état des lieux sur le sujet MDM : avancement des travaux, prochaines étapes et éventuels points de blocage à discuter ensemble.\n\nN'hésitez pas à me signaler en amont tout sujet que vous souhaiteriez aborder.\n\nCordialement,\n\nGrégoire\n\n________________________________________________________________________________\nRéunion Microsoft Teams\nRejoindre : https://teams.microsoft.com/meet/34867122963910?p=JgfrqRlNI6xfgZZoP9\nNuméro de réunion : 348 671 229 639 10\nCode secret : Df6sD34o\n________________________________\nBesoin d'aide ?<https://aka.ms/JoinTeamsMeeting?omkt=fr-FR> | Référence système<https://teams.microsoft.com/l/meetup-join/19%3ameeting_NWJkNGE2ZTItNGJjNS00NDU0LWE3OTktN2UyY2RiMTc1NTA5%40thread.v2/0?context=%7b%22Tid%22%3a%2224139d14-c62c-4c47-8bdd-ce71ea1d50cf%22%2c%22Oid%22%3a%2267b112e4-84bb-4062-b71f-61b4e5445130%22%7d>\nParticiper par téléphone\n+33 1 85 65 30 62,,586593500#<tel:+33185653062,,586593500#> France, All locations\nTrouver un numéro local<https://dialin.teams.cloud.microsoft/634288f3-e916-43c4-b541-eab53ec20c59?id=586593500>\nNuméro de conférence téléphonique : 586 593 500#\nPour les organisateurs : Options de réunion<https://teams.microsoft.com/meetingOptions/?organizerId=67b112e4-84bb-4062-b71f-61b4e5445130&tenantId=24139d14-c62c-4c47-8bdd-ce71ea1d50cf&threadId=19_meeting_NWJkNGE2ZTItNGJjNS00NDU0LWE3OTktN2UyY2RiMTc1NTA5@thread.v2&messageId=0&language=fr-FR> | Réinitialiser le code PIN d'appel<https://dialin.teams.cloud.microsoft/usp/pstnconferencing>\n________________________________________________________________________________\n",
+    "video_link": "https://teams.microsoft.com/meet/34867122963910?p=JgfrqRlNI6xfgZZoP9",
+    "html_link": "https://www.google.com/calendar/event?eid=XzYwcTMwYzFnNjBvMzBlMWk2MG80YWMxZzYwcmo4Z3BsODhyajJjMWg4NHMzNGg5ZzYwczMwYzFnNjBvMzBjMWc4OHIzaWgxaDY1MTQ0aDFqNmtxNDhoMWc2NG8zMGMxZzYwbzMwYzFnNjBvMzBjMWc2MG8zMmMxZzYwbzMwYzFnNjhxM2djaTI4a3FrMmNpMTY1MjRhaDFrNmNzamFoMWw2c29qOGRhMzhncjNnY3BnOG9zZ18yMDI2MTIwOFQxMjMwMDBaIGF5cnRvbi5hbmRyZUBhcnRlZmFjdC5jb20",
+    "attendees": [
+      {
+        "name": "Florence Benezit",
+        "email": "florence.benezit@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Ayrton Andre",
+        "email": "ayrton.andre@artefact.com",
+        "status": "accepted",
+        "self": true,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Julien Stalla-Bourdillon",
+        "email": "julien.stalla-bourdillon@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Celine Regnault",
+        "email": "celine.regnault@engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Gregoire Bassaler",
+        "email": "gregoire.bassaler@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      },
+      {
+        "name": "Alain Delava",
+        "email": "alain.delava@engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Aline Thong",
+        "email": "aline.thong@engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Charles Steimberg",
+        "email": "charles.steimberg@external.engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Christophe Leroquais",
+        "email": "christophe.leroquais@external.engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      },
+      {
+        "name": "Elisabeth Petetin",
+        "email": "elisabeth.petetin@engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      },
+      {
+        "name": "Florence Benezit",
+        "email": "florence.benezit@external.engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Julien Stalla-Bourdillon",
+        "email": "julien.stalla-bourdillon@external.engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Mihaela Aubry",
+        "email": "mihaela.aubry@engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Nouha Bouayad",
+        "email": "nouha.bouayad@engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      }
+    ],
+    "organizer": {
+      "name": "Gregoire Bassaler",
+      "email": "gregoire.bassaler@external.engie.com",
+      "self": false
+    },
+    "status": "confirmed",
+    "is_all_day": false,
+    "colorId": "7",
+    "colorTag": "[MAIN MISSION]"
   },
   {
     "id": "2jfik534g7ct2cqsjkoosneq8i",
@@ -5225,6 +5938,84 @@
     "colorTag": "[COUNSELING/HR]"
   },
   {
+    "id": "_60q30c1g60o30e1i60o4ac1g60rj8gpl88rj2c1h84s34h9g60s30c1g60o30c1g88p46chl6kqj6hhi70o48h1g64o30c1g60o30c1g60o30c1g60o32c1g60o30c1g68o36d1g6oq48da2750jihhk8ks32ha574qj4chn69334ga5751g",
+    "source": "[ENGIE] - DIP MDM ASSET (Client)",
+    "summary": "DIP - MDM - Assets and sites",
+    "start": "2026-12-10T11:30:00+01:00",
+    "end": "2026-12-10T12:00:00+01:00",
+    "location": "ROOM-FR-LGC-CAMPUS-B1-N7-072 - Skyroom (8) (ENGIE SA) (La Garenne-Colombes, FR), yzlx74@resource.engie.com",
+    "description": "Bonjour,\n\nDans le cadre du programme DIP, nous travaillons actuellement sur la modélisation d'un group Core Model pour les assets et les sites. A ce titre, nous aimerions échanger avec vous sur vos besoins pour la partie Real Estate.\n\nJe suis à votre disposition pour échanger avec vous en amont du point si nécessaire.\n\nBien cordialement,\n\nGrégoire BASSALER\n\n\n\n________________________________________________________________________________\nRéunion Microsoft Teams\nRejoindre : https://teams.microsoft.com/meet/3569248316801940?p=lQx2KBODYYTQdwOsKe\nNuméro de réunion : 356 924 831 680 194 0\nCode secret : yN28Hb6z\n________________________________\nBesoin d'aide ?<https://aka.ms/JoinTeamsMeeting?omkt=fr-FR> | Référence système<https://teams.microsoft.com/l/meetup-join/19%3ameeting_MzgzZmVlYTUtNDU2YS00ZWZkLWJiMjAtNGIwNWI0NDExZjBl%40thread.v2/0?context=%7b%22Tid%22%3a%2224139d14-c62c-4c47-8bdd-ce71ea1d50cf%22%2c%22Oid%22%3a%2267b112e4-84bb-4062-b71f-61b4e5445130%22%7d>\nParticiper par téléphone\n+33 1 85 65 30 62,,145208997#<tel:+33185653062,,145208997#> France, All locations\nTrouver un numéro local<https://dialin.teams.cloud.microsoft/634288f3-e916-43c4-b541-eab53ec20c59?id=145208997>\nNuméro de conférence téléphonique : 145 208 997#\nPour les organisateurs : Options de réunion<https://teams.microsoft.com/meetingOptions/?organizerId=67b112e4-84bb-4062-b71f-61b4e5445130&tenantId=24139d14-c62c-4c47-8bdd-ce71ea1d50cf&threadId=19_meeting_MzgzZmVlYTUtNDU2YS00ZWZkLWJiMjAtNGIwNWI0NDExZjBl@thread.v2&messageId=0&language=fr-FR> | Réinitialiser le code PIN d'appel<https://dialin.teams.cloud.microsoft/usp/pstnconferencing>\n________________________________________________________________________________\n",
+    "video_link": "https://teams.microsoft.com/meet/3569248316801940?p=lQx2KBODYYTQdwOsKe",
+    "html_link": "https://www.google.com/calendar/event?eid=XzYwcTMwYzFnNjBvMzBlMWk2MG80YWMxZzYwcmo4Z3BsODhyajJjMWg4NHMzNGg5ZzYwczMwYzFnNjBvMzBjMWc4OHA0NmNobDZrcWo2aGhpNzBvNDhoMWc2NG8zMGMxZzYwbzMwYzFnNjBvMzBjMWc2MG8zMmMxZzYwbzMwYzFnNjhvMzZkMWc2b3E0OGRhMjc1MGppaGhrOGtzMzJoYTU3NHFqNGNobjY5MzM0Z2E1NzUxZyBheXJ0b24uYW5kcmVAYXJ0ZWZhY3QuY29t",
+    "attendees": [
+      {
+        "name": "Charles Steimberg",
+        "email": "charles.steimberg@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      },
+      {
+        "name": "Ayrton Andre",
+        "email": "ayrton.andre@artefact.com",
+        "status": "accepted",
+        "self": true,
+        "is_resource": false,
+        "optional": true
+      },
+      {
+        "name": "Celine Regnault",
+        "email": "celine.regnault@engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      },
+      {
+        "name": "Gregoire Bassaler",
+        "email": "gregoire.bassaler@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      },
+      {
+        "name": "Charles Steimberg",
+        "email": "charles.steimberg@external.engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Yann Philipp",
+        "email": "yann.philipp@engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Yzlx74",
+        "email": "yzlx74@resource.engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": true,
+        "optional": false
+      }
+    ],
+    "organizer": {
+      "name": "Gregoire Bassaler",
+      "email": "gregoire.bassaler@external.engie.com",
+      "self": false
+    },
+    "status": "confirmed",
+    "is_all_day": false,
+    "colorId": "7",
+    "colorTag": "[MAIN MISSION]"
+  },
+  {
     "id": "7v3t9rvsumepv7othhsft4no99_20261210T104500Z",
     "source": "Counseling & HR (Artefact)",
     "summary": "Office (half) hours - Badges DA",
@@ -5752,7 +6543,7 @@
       {
         "name": "Paul De-Balincourt",
         "email": "paul.de-balincourt@artefact.com",
-        "status": "needsAction",
+        "status": "accepted",
         "self": false,
         "is_resource": false,
         "optional": false
@@ -6328,7 +7119,7 @@
       {
         "name": "Laurent Tande",
         "email": "laurent.tande@neo4j.com",
-        "status": "accepted",
+        "status": "tentative",
         "self": false,
         "is_resource": false,
         "optional": false
@@ -6345,6 +7136,236 @@
     "organizer": {
       "name": "Eugenie Kotelnikova",
       "email": "eugenie.kotelnikova@artefact.com",
+      "self": false
+    },
+    "status": "confirmed",
+    "is_all_day": false,
+    "colorId": "",
+    "colorTag": ""
+  },
+  {
+    "id": "c17v8mk650p0f4tuc62gmj69s1_20261211T140000Z",
+    "source": "💼 Artefact (Work)",
+    "summary": "[DIP] Internal Weekly",
+    "start": "2026-12-11T15:00:00+01:00",
+    "end": "2026-12-11T16:00:00+01:00",
+    "location": "FR-Paris-Richer-Floor 1-Building 2-WOPR-6p (6) [TV Screen, Visio Conference]",
+    "description": "Hello everyone,\n\nThis the weekly meeting for ENGIE DIP.",
+    "video_link": "https://meet.google.com/kco-ofwb-pro",
+    "html_link": "https://www.google.com/calendar/event?eid=YzE3djhtazY1MHAwZjR0dWM2MmdtajY5czFfMjAyNjEyMTFUMTQwMDAwWiBheXJ0b24uYW5kcmVAYXJ0ZWZhY3QuY29t",
+    "attendees": [
+      {
+        "name": "Aurelien Gustan",
+        "email": "aurelien.gustan@artefact.com",
+        "status": "declined",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Alexandre Thion-De-La-Chaume",
+        "email": "alexandre.thion-de-la-chaume@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Rania Louafi",
+        "email": "rania.louafi@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Gaetan Fenouil",
+        "email": "gaetan.fenouil@artefact.com",
+        "status": "accepted",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Charles Steimberg",
+        "email": "charles.steimberg@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Julien Stalla-Bourdillon",
+        "email": "julien.stalla-bourdillon@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Camille Beilvert",
+        "email": "camille.beilvert@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Charles Vest",
+        "email": "charles.vest@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Mathis Bertho",
+        "email": "mathis.bertho@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Zoe Klein",
+        "email": "zoe.klein@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Fatima-Zahra Mjerreb",
+        "email": "fatima-zahra.mjerreb@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Jean-Baptiste Charruey",
+        "email": "jean-baptiste.charruey@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Gildas Aledji",
+        "email": "gildas.aledji@artefact.com",
+        "status": "accepted",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Gregoire Bassaler",
+        "email": "gregoire.bassaler@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Jean-Baptiste Dupin",
+        "email": "jean-baptiste.dupin@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Laurine Rech",
+        "email": "laurine.rech@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Dillon Justus",
+        "email": "dillon.justus@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Joel Saunders",
+        "email": "joel.saunders@artefact.com",
+        "status": "accepted",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Stephanus Duplessis",
+        "email": "stephanus.duplessis@artefact.com",
+        "status": "accepted",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Brune Rouquayrol-D'Arc",
+        "email": "brune.rouquayrol-d'arc@artefact.com",
+        "status": "declined",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "FR-Paris-Richer-Floor 1-Building 2-WOPR-6p (6) [TV Screen, Visio Conference]",
+        "email": "artefact.com_3638313439333439343832@resource.calendar.google.com",
+        "status": "accepted",
+        "self": false,
+        "is_resource": true,
+        "optional": false
+      },
+      {
+        "name": "Ayrton Andre",
+        "email": "ayrton.andre@artefact.com",
+        "status": "accepted",
+        "self": true,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Charles Vest",
+        "email": "charles.vest@external.engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Brune Rouquayroldarc",
+        "email": "brune.rouquayroldarc@external.engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Gregoire Bassaler",
+        "email": "gregoire.bassaler@external.engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Bassaler Gregoire",
+        "email": "bassaler.gregoire@external.engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      }
+    ],
+    "organizer": {
+      "name": "Gaetan Fenouil",
+      "email": "gaetan.fenouil@artefact.com",
       "self": false
     },
     "status": "confirmed",
@@ -6606,6 +7627,140 @@
     "colorTag": "[COUNSELING/HR]"
   },
   {
+    "id": "_60q30c1g60o30e1i60o4ac1g60rj8gpl88rj2c1h84s34h9g60s30c1g60o30c1g88r3ih1h65144h1j6kq48h1g64o30c1g60o30c1g60o30c1g60o32c1g60o30c1g68q3gci28kqk2ci16524ah1k6csjah1l6soj8da38gr3gcpg8osg_20261215T123000Z",
+    "source": "[ENGIE] - DIP MDM ASSET (Client)",
+    "summary": "TR : DIP - MDM - Weekly",
+    "start": "2026-12-15T10:00:00+01:00",
+    "end": "2026-12-15T11:00:00+01:00",
+    "location": "ROOM-FR-LGC-CAMPUS-B1-N7-206 - Skyroom (6) (ENGIE SA)",
+    "description": "\n________________________________\nDe : BASSALER Grégoire (ENGIE SA) <gregoire.bassaler@external.engie.com>\nEnvoyé : lundi 5 octobre 2026 16:13:45 (UTC+01:00) Brussels, Copenhagen, Madrid, Paris\nÀ : DELAVA Alain (ENGIE CC) <alain.delava@engie.com>; THONG Aline (ENGIE IT) <aline.thong@engie.com>; STEIMBERG Charles (ENGIE SA) <charles.steimberg@external.engie.com>; Julien Stalla-Bourdillon <julien.stalla-bourdillon@artefact.com>; STALLA-BOURDILLON Julien (ENGIE SA) <julien.stalla-bourdillon@external.engie.com>; BENEZIT Florence (ENGIE SA) <florence.benezit@external.engie.com>; BASSALER Grégoire (ENGIE SA) <gregoire.bassaler@external.engie.com>; AUBRY Mihaela Daniela (ENGIE SA) <mihaela.aubry@engie.com>; Florence BENEZIT <florence.benezit@artefact.com>; REGNAULT Celine (ENGIE SA) <celine.regnault@engie.com>\nCc : Grégoire BASSALER <gregoire.bassaler@artefact.com>; BOUAYAD Nouha (ENGIE SA) <nouha.bouayad@engie.com>; LE ROQUAIS Christophe (ENGIE SA) <christophe.leroquais@external.engie.com>; PETETIN Elisabeth (ENGIE Consulting) <elisabeth.petetin@engie.com>\nSujet : DIP - MDM - Weekly\n\nBonjour à tous,\n\nJe vous propose ce point d'échange afin de faire un état des lieux sur le sujet MDM : avancement des travaux, prochaines étapes et éventuels points de blocage à discuter ensemble.\n\nN'hésitez pas à me signaler en amont tout sujet que vous souhaiteriez aborder.\n\nCordialement,\n\nGrégoire\n\n________________________________________________________________________________\nRéunion Microsoft Teams\nRejoindre : https://teams.microsoft.com/meet/34867122963910?p=JgfrqRlNI6xfgZZoP9\nNuméro de réunion : 348 671 229 639 10\nCode secret : Df6sD34o\n________________________________\nBesoin d'aide ?<https://aka.ms/JoinTeamsMeeting?omkt=fr-FR> | Référence système<https://teams.microsoft.com/l/meetup-join/19%3ameeting_NWJkNGE2ZTItNGJjNS00NDU0LWE3OTktN2UyY2RiMTc1NTA5%40thread.v2/0?context=%7b%22Tid%22%3a%2224139d14-c62c-4c47-8bdd-ce71ea1d50cf%22%2c%22Oid%22%3a%2267b112e4-84bb-4062-b71f-61b4e5445130%22%7d>\nParticiper par téléphone\n+33 1 85 65 30 62,,586593500#<tel:+33185653062,,586593500#> France, All locations\nTrouver un numéro local<https://dialin.teams.cloud.microsoft/634288f3-e916-43c4-b541-eab53ec20c59?id=586593500>\nNuméro de conférence téléphonique : 586 593 500#\nPour les organisateurs : Options de réunion<https://teams.microsoft.com/meetingOptions/?organizerId=67b112e4-84bb-4062-b71f-61b4e5445130&tenantId=24139d14-c62c-4c47-8bdd-ce71ea1d50cf&threadId=19_meeting_NWJkNGE2ZTItNGJjNS00NDU0LWE3OTktN2UyY2RiMTc1NTA5@thread.v2&messageId=0&language=fr-FR> | Réinitialiser le code PIN d'appel<https://dialin.teams.cloud.microsoft/usp/pstnconferencing>\n________________________________________________________________________________\n",
+    "video_link": "https://teams.microsoft.com/meet/34867122963910?p=JgfrqRlNI6xfgZZoP9",
+    "html_link": "https://www.google.com/calendar/event?eid=XzYwcTMwYzFnNjBvMzBlMWk2MG80YWMxZzYwcmo4Z3BsODhyajJjMWg4NHMzNGg5ZzYwczMwYzFnNjBvMzBjMWc4OHIzaWgxaDY1MTQ0aDFqNmtxNDhoMWc2NG8zMGMxZzYwbzMwYzFnNjBvMzBjMWc2MG8zMmMxZzYwbzMwYzFnNjhxM2djaTI4a3FrMmNpMTY1MjRhaDFrNmNzamFoMWw2c29qOGRhMzhncjNnY3BnOG9zZ18yMDI2MTIxNVQxMjMwMDBaIGF5cnRvbi5hbmRyZUBhcnRlZmFjdC5jb20",
+    "attendees": [
+      {
+        "name": "Florence Benezit",
+        "email": "florence.benezit@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Ayrton Andre",
+        "email": "ayrton.andre@artefact.com",
+        "status": "accepted",
+        "self": true,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Julien Stalla-Bourdillon",
+        "email": "julien.stalla-bourdillon@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Celine Regnault",
+        "email": "celine.regnault@engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Gregoire Bassaler",
+        "email": "gregoire.bassaler@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      },
+      {
+        "name": "Alain Delava",
+        "email": "alain.delava@engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Aline Thong",
+        "email": "aline.thong@engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Charles Steimberg",
+        "email": "charles.steimberg@external.engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Christophe Leroquais",
+        "email": "christophe.leroquais@external.engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      },
+      {
+        "name": "Elisabeth Petetin",
+        "email": "elisabeth.petetin@engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      },
+      {
+        "name": "Florence Benezit",
+        "email": "florence.benezit@external.engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Julien Stalla-Bourdillon",
+        "email": "julien.stalla-bourdillon@external.engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Mihaela Aubry",
+        "email": "mihaela.aubry@engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Nouha Bouayad",
+        "email": "nouha.bouayad@engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      }
+    ],
+    "organizer": {
+      "name": "Gregoire Bassaler",
+      "email": "gregoire.bassaler@external.engie.com",
+      "self": false
+    },
+    "status": "confirmed",
+    "is_all_day": false,
+    "colorId": "7",
+    "colorTag": "[MAIN MISSION]"
+  },
+  {
     "id": "nn17sih4h6cgni071eit7verj0_20261216",
     "source": "Clariane (Client)",
     "summary": "Clariane (Office)",
@@ -6765,7 +7920,7 @@
       {
         "name": "Mathilde Fageolles",
         "email": "mathilde.fageolles@artefact.com",
-        "status": "needsAction",
+        "status": "accepted",
         "self": false,
         "is_resource": false,
         "optional": false
@@ -6805,7 +7960,7 @@
       {
         "name": "Valentin Dillies",
         "email": "valentin.dillies@artefact.com",
-        "status": "needsAction",
+        "status": "accepted",
         "self": false,
         "is_resource": false,
         "optional": false
@@ -7454,6 +8609,236 @@
     "colorTag": "Me-time"
   },
   {
+    "id": "c17v8mk650p0f4tuc62gmj69s1_20261218T140000Z",
+    "source": "💼 Artefact (Work)",
+    "summary": "[DIP] Internal Weekly",
+    "start": "2026-12-18T15:00:00+01:00",
+    "end": "2026-12-18T16:00:00+01:00",
+    "location": "FR-Paris-Richer-Floor 5-Building 1-MARVIN-7p (7) [TV Screen, Visio Conference]",
+    "description": "Hello everyone,\n\nThis the weekly meeting for ENGIE DIP.",
+    "video_link": "https://meet.google.com/kco-ofwb-pro",
+    "html_link": "https://www.google.com/calendar/event?eid=YzE3djhtazY1MHAwZjR0dWM2MmdtajY5czFfMjAyNjEyMThUMTQwMDAwWiBheXJ0b24uYW5kcmVAYXJ0ZWZhY3QuY29t",
+    "attendees": [
+      {
+        "name": "FR-Paris-Richer-Floor 5-Building 1-MARVIN-7p (7) [TV Screen, Visio Conference]",
+        "email": "c_188f7as8dujbcis1ga8j2ocni13oa@resource.calendar.google.com",
+        "status": "accepted",
+        "self": false,
+        "is_resource": true,
+        "optional": false
+      },
+      {
+        "name": "Aurelien Gustan",
+        "email": "aurelien.gustan@artefact.com",
+        "status": "declined",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Alexandre Thion-De-La-Chaume",
+        "email": "alexandre.thion-de-la-chaume@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Rania Louafi",
+        "email": "rania.louafi@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Gaetan Fenouil",
+        "email": "gaetan.fenouil@artefact.com",
+        "status": "declined",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Charles Steimberg",
+        "email": "charles.steimberg@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Julien Stalla-Bourdillon",
+        "email": "julien.stalla-bourdillon@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Camille Beilvert",
+        "email": "camille.beilvert@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Charles Vest",
+        "email": "charles.vest@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Mathis Bertho",
+        "email": "mathis.bertho@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Zoe Klein",
+        "email": "zoe.klein@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Fatima-Zahra Mjerreb",
+        "email": "fatima-zahra.mjerreb@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Jean-Baptiste Charruey",
+        "email": "jean-baptiste.charruey@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Gildas Aledji",
+        "email": "gildas.aledji@artefact.com",
+        "status": "accepted",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Gregoire Bassaler",
+        "email": "gregoire.bassaler@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Jean-Baptiste Dupin",
+        "email": "jean-baptiste.dupin@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Laurine Rech",
+        "email": "laurine.rech@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Dillon Justus",
+        "email": "dillon.justus@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Joel Saunders",
+        "email": "joel.saunders@artefact.com",
+        "status": "accepted",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Stephanus Duplessis",
+        "email": "stephanus.duplessis@artefact.com",
+        "status": "accepted",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Brune Rouquayrol-D'Arc",
+        "email": "brune.rouquayrol-d'arc@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Ayrton Andre",
+        "email": "ayrton.andre@artefact.com",
+        "status": "accepted",
+        "self": true,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Charles Vest",
+        "email": "charles.vest@external.engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Brune Rouquayroldarc",
+        "email": "brune.rouquayroldarc@external.engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Gregoire Bassaler",
+        "email": "gregoire.bassaler@external.engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Bassaler Gregoire",
+        "email": "bassaler.gregoire@external.engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      }
+    ],
+    "organizer": {
+      "name": "Gaetan Fenouil",
+      "email": "gaetan.fenouil@artefact.com",
+      "self": false
+    },
+    "status": "confirmed",
+    "is_all_day": false,
+    "colorId": "",
+    "colorTag": ""
+  },
+  {
     "id": "iaucvgq8s656cn8jho9qk41hs8_20261218T173000Z",
     "source": "ATHX (Training)",
     "summary": "🏃 ATHX Run 2: 5km Qualifying Threshold Intervals",
@@ -7702,7 +9087,7 @@
       {
         "name": "Felicien Bacle",
         "email": "felicien.bacle@artefact.com",
-        "status": "accepted",
+        "status": "declined",
         "self": false,
         "is_resource": false,
         "optional": false
@@ -7725,6 +9110,140 @@
     "is_all_day": false,
     "colorId": "2",
     "colorTag": "[COUNSELING/HR]"
+  },
+  {
+    "id": "_60q30c1g60o30e1i60o4ac1g60rj8gpl88rj2c1h84s34h9g60s30c1g60o30c1g88r3ih1h65144h1j6kq48h1g64o30c1g60o30c1g60o30c1g60o32c1g60o30c1g68q3gci28kqk2ci16524ah1k6csjah1l6soj8da38gr3gcpg8osg_20261222T123000Z",
+    "source": "[ENGIE] - DIP MDM ASSET (Client)",
+    "summary": "TR : DIP - MDM - Weekly",
+    "start": "2026-12-22T13:30:00+01:00",
+    "end": "2026-12-22T14:30:00+01:00",
+    "location": "ROOM-FR-LGC-CAMPUS-B1-N7-206 - Skyroom (6) (ENGIE SA)",
+    "description": "\n________________________________\nDe : BASSALER Grégoire (ENGIE SA) <gregoire.bassaler@external.engie.com>\nEnvoyé : lundi 5 octobre 2026 16:13:45 (UTC+01:00) Brussels, Copenhagen, Madrid, Paris\nÀ : REGNAULT Celine (ENGIE SA) <celine.regnault@engie.com>; DELAVA Alain (ENGIE CC) <alain.delava@engie.com>; THONG Aline (ENGIE IT) <aline.thong@engie.com>; STEIMBERG Charles (ENGIE SA) <charles.steimberg@external.engie.com>; Julien Stalla-Bourdillon <julien.stalla-bourdillon@artefact.com>; STALLA-BOURDILLON Julien (ENGIE SA) <julien.stalla-bourdillon@external.engie.com>; BENEZIT Florence (ENGIE SA) <florence.benezit@external.engie.com>; BASSALER Grégoire (ENGIE SA) <gregoire.bassaler@external.engie.com>; AUBRY Mihaela Daniela (ENGIE SA) <mihaela.aubry@engie.com>; Florence BENEZIT <florence.benezit@artefact.com>\nCc : Grégoire BASSALER <gregoire.bassaler@artefact.com>; BOUAYAD Nouha (ENGIE SA) <nouha.bouayad@engie.com>; LE ROQUAIS Christophe (ENGIE SA) <christophe.leroquais@external.engie.com>; PETETIN Elisabeth (ENGIE Consulting) <elisabeth.petetin@engie.com>\nSujet : DIP - MDM - Weekly\nQuand : Se produit chaque mardi de 13:30 à 14:30 à compter du 06/10/2026 jusqu'au 29/12/2026.\nOù : ROOM-FR-LGC-CAMPUS-B1-N7-206 - Skyroom (6) (ENGIE SA)\n\nBonjour à tous,\n\nJe vous propose ce point d'échange afin de faire un état des lieux sur le sujet MDM : avancement des travaux, prochaines étapes et éventuels points de blocage à discuter ensemble.\n\nN'hésitez pas à me signaler en amont tout sujet que vous souhaiteriez aborder.\n\nCordialement,\n\nGrégoire\n\n________________________________________________________________________________\nRéunion Microsoft Teams\nRejoindre : https://teams.microsoft.com/meet/34867122963910?p=JgfrqRlNI6xfgZZoP9\nNuméro de réunion : 348 671 229 639 10\nCode secret : Df6sD34o\n________________________________\nBesoin d'aide ?<https://aka.ms/JoinTeamsMeeting?omkt=fr-FR> | Référence système<https://teams.microsoft.com/l/meetup-join/19%3ameeting_NWJkNGE2ZTItNGJjNS00NDU0LWE3OTktN2UyY2RiMTc1NTA5%40thread.v2/0?context=%7b%22Tid%22%3a%2224139d14-c62c-4c47-8bdd-ce71ea1d50cf%22%2c%22Oid%22%3a%2267b112e4-84bb-4062-b71f-61b4e5445130%22%7d>\nParticiper par téléphone\n+33 1 85 65 30 62,,586593500#<tel:+33185653062,,586593500#> France, All locations\nTrouver un numéro local<https://dialin.teams.cloud.microsoft/634288f3-e916-43c4-b541-eab53ec20c59?id=586593500>\nNuméro de conférence téléphonique : 586 593 500#\nPour les organisateurs : Options de réunion<https://teams.microsoft.com/meetingOptions/?organizerId=67b112e4-84bb-4062-b71f-61b4e5445130&tenantId=24139d14-c62c-4c47-8bdd-ce71ea1d50cf&threadId=19_meeting_NWJkNGE2ZTItNGJjNS00NDU0LWE3OTktN2UyY2RiMTc1NTA5@thread.v2&messageId=0&language=fr-FR> | Réinitialiser le code PIN d'appel<https://dialin.teams.cloud.microsoft/usp/pstnconferencing>\n________________________________________________________________________________\n",
+    "video_link": "https://teams.microsoft.com/meet/34867122963910?p=JgfrqRlNI6xfgZZoP9",
+    "html_link": "https://www.google.com/calendar/event?eid=XzYwcTMwYzFnNjBvMzBlMWk2MG80YWMxZzYwcmo4Z3BsODhyajJjMWg4NHMzNGg5ZzYwczMwYzFnNjBvMzBjMWc4OHIzaWgxaDY1MTQ0aDFqNmtxNDhoMWc2NG8zMGMxZzYwbzMwYzFnNjBvMzBjMWc2MG8zMmMxZzYwbzMwYzFnNjhxM2djaTI4a3FrMmNpMTY1MjRhaDFrNmNzamFoMWw2c29qOGRhMzhncjNnY3BnOG9zZ18yMDI2MTIyMlQxMjMwMDBaIGF5cnRvbi5hbmRyZUBhcnRlZmFjdC5jb20",
+    "attendees": [
+      {
+        "name": "Florence Benezit",
+        "email": "florence.benezit@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Ayrton Andre",
+        "email": "ayrton.andre@artefact.com",
+        "status": "accepted",
+        "self": true,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Julien Stalla-Bourdillon",
+        "email": "julien.stalla-bourdillon@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Celine Regnault",
+        "email": "celine.regnault@engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Gregoire Bassaler",
+        "email": "gregoire.bassaler@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      },
+      {
+        "name": "Alain Delava",
+        "email": "alain.delava@engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Aline Thong",
+        "email": "aline.thong@engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Charles Steimberg",
+        "email": "charles.steimberg@external.engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Christophe Leroquais",
+        "email": "christophe.leroquais@external.engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      },
+      {
+        "name": "Elisabeth Petetin",
+        "email": "elisabeth.petetin@engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      },
+      {
+        "name": "Florence Benezit",
+        "email": "florence.benezit@external.engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Julien Stalla-Bourdillon",
+        "email": "julien.stalla-bourdillon@external.engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Mihaela Aubry",
+        "email": "mihaela.aubry@engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Nouha Bouayad",
+        "email": "nouha.bouayad@engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      }
+    ],
+    "organizer": {
+      "name": "Gregoire Bassaler",
+      "email": "gregoire.bassaler@external.engie.com",
+      "self": false
+    },
+    "status": "confirmed",
+    "is_all_day": false,
+    "colorId": "7",
+    "colorTag": "[MAIN MISSION]"
   },
   {
     "id": "nn17sih4h6cgni071eit7verj0_20261223",
@@ -8463,244 +9982,217 @@
     "colorTag": "[COUNSELING/HR]"
   },
   {
-    "id": "granola_47a99509-8b4d-45ad-8d84-bf91adbede38",
-    "summary": "DIP - MDM - Modele R&F",
-    "title": "DIP - MDM - Modele R&F",
-    "start": "2026-11-03T17:07:00+01:00",
-    "end": "2026-11-03T18:07:00+01:00",
-    "date": "2026-11-03",
-    "durationMin": 60,
-    "stream": "work",
-    "client": "ENGIE",
-    "missionId": "engie-dip-mdm-asset",
-    "projectId": "engie-dip-mdm-asset",
-    "googleDocUrl": "https://notes.granola.ai/d/47a99509-8b4d-45ad-8d84-bf91adbede38",
-    "source": "granola_manual",
+    "id": "dcmudnn8h1uok6eohpq8e5916g_20261229",
+    "source": "💼 Artefact (Work)",
+    "summary": "Office",
+    "start": "2026-12-29T00:00:00+01:00",
+    "end": "2026-12-30T00:00:00+01:00",
+    "location": "",
+    "description": "",
+    "video_link": "",
+    "html_link": "https://www.google.com/calendar/event?eid=ZGNtdWRubjhoMXVvazZlb2hwcThlNTkxNmdfMjAyNjEyMjkgYXlydG9uLmFuZHJlQGFydGVmYWN0LmNvbQ",
+    "attendees": [],
+    "organizer": {
+      "name": "Ayrton Andre",
+      "email": "ayrton.andre@artefact.com",
+      "self": true
+    },
     "status": "confirmed",
-    "attendees": [
-      "Grégoire Bassaler",
-      "Charles Steimberg",
-      "Yannick",
-      "Horacio"
-    ],
-    "isFolded": true
+    "is_all_day": true,
+    "colorId": "",
+    "colorTag": ""
   },
   {
-    "id": "granola_43db68c2-d34c-4bbd-9e87-1a9bcc999da3",
-    "summary": "DIP - MDM - Workshops assets LEI",
-    "title": "DIP - MDM - Workshops assets LEI",
-    "start": "2026-11-12T16:01:00+01:00",
-    "end": "2026-11-12T17:01:00+01:00",
-    "date": "2026-11-12",
-    "durationMin": 60,
-    "stream": "work",
-    "client": "ENGIE",
-    "missionId": "engie-dip-mdm-asset",
-    "projectId": "engie-dip-mdm-asset",
-    "googleDocUrl": "https://notes.granola.ai/t/43db68c2-d34c-4bbd-9e87-1a9bcc999da3-008umkv4",
-    "source": "granola_manual",
+    "id": "62qd0ee1tmr4q1j7mtv6brn0bk_20261229T053000Z",
+    "source": "ATHX (Training)",
+    "summary": "🏋️ ATHX 2027: Gym Session A (Squats & S2O Overhead Power)",
+    "start": "2026-12-29T06:30:00+01:00",
+    "end": "2026-12-29T07:30:00+01:00",
+    "location": "Gym",
+    "description": "🎯 ATHX 2027: Gym Session A (Squats & S2O Overhead Power)\nRationale: Quads at 4.5 sets/wk vs MEV 8.0. Target +1.25 kg/wk progression to eliminate the -38.7 kg squat deficit.\n\n⚡ Warm-up (5–8 min):\n• Dynamic hip mobility, ankle dorsiflexion, and bodyweight squats\n\n🏋️ Working Sets & Target Weights:\n1. Barbell Back Squat: 4 × 6 @ 77.5–82.5 kg (75–80% e1RM)\n2. Bulgarian Split Squat: 3 × 8 / leg @ 2 × 18–22 kg DBs\n3. Shoulder-to-Overhead (Push Press): 4 × 5 @ 45–50 kg (dip-drive & explosive lockout)\n4. Leg Extension: 3 × 12–15 @ RPE 8.5–9 (strict quad hypertrophy)\n5. Hanging Leg Raises / Ab Wheel: 3 × 12–15\n\n⏱️ Rest: 2–3 min on Back Squat & Push Press; 60–90s on accessories.",
+    "video_link": "",
+    "html_link": "https://www.google.com/calendar/event?eid=NjJxZDBlZTF0bXI0cTFqN210djZicm4wYmtfMjAyNjEyMjlUMDUzMDAwWiBheXJ0b24uYW5kcmVAYXJ0ZWZhY3QuY29t",
+    "attendees": [],
+    "organizer": {
+      "name": "Ayrton Andre",
+      "email": "ayrton.andre@artefact.com",
+      "self": true
+    },
     "status": "confirmed",
-    "attendees": [
-      "Grégoire Bassaler",
-      "Julien Stalla-Bourdillon",
-      "Charles Steimberg",
-      "Sara Es-Sbai",
-      "Romain Toffoli",
-      "François-Xavier"
-    ],
-    "isFolded": true
+    "is_all_day": false,
+    "colorId": "8",
+    "colorTag": "Me-time"
   },
   {
-    "id": "granola_2c0fe921-8311-48ef-8476-6407963ee2eb",
-    "summary": "MDM - Asset Echange Assurance",
-    "title": "MDM - Asset Echange Assurance",
-    "start": "2026-11-13T08:01:00+01:00",
-    "end": "2026-11-13T09:01:00+01:00",
-    "date": "2026-11-13",
-    "durationMin": 60,
-    "stream": "work",
-    "client": "ENGIE",
-    "missionId": "engie-dip-mdm-asset",
-    "projectId": "engie-dip-mdm-asset",
-    "googleDocUrl": "https://notes.granola.ai/t/2c0fe921-8311-48ef-8476-6407963ee2eb-009c2hma",
-    "source": "granola_manual",
-    "status": "confirmed",
+    "id": "2skf6uafvj0shld827g33rjpks_20261229T090000Z",
+    "source": "Counseling & HR (Artefact)",
+    "summary": "[Counselling] - Jamila → Ayrton",
+    "start": "2026-12-29T10:00:00+01:00",
+    "end": "2026-12-29T10:30:00+01:00",
+    "location": "",
+    "description": "",
+    "video_link": "https://meet.google.com/kes-ntzr-qve",
+    "html_link": "https://www.google.com/calendar/event?eid=MnNrZjZ1YWZ2ajBzaGxkODI3ZzMzcmpwa3NfMjAyNjEyMjlUMDkwMDAwWiBheXJ0b24uYW5kcmVAYXJ0ZWZhY3QuY29t",
     "attendees": [
-      "Grégoire Bassaler",
-      "Orlando"
+      {
+        "name": "Ayrton Andre",
+        "email": "ayrton.andre@artefact.com",
+        "status": "accepted",
+        "self": true,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Jamila Nasri",
+        "email": "jamila.nasri@artefact.com",
+        "status": "declined",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      }
     ],
-    "isFolded": true
+    "organizer": {
+      "name": "Ayrton Andre",
+      "email": "ayrton.andre@artefact.com",
+      "self": true
+    },
+    "status": "confirmed",
+    "is_all_day": false,
+    "colorId": "2",
+    "colorTag": "[COUNSELING/HR]"
   },
   {
-    "id": "granola_519d59d2-6a89-40cf-af1e-e3b592374b61",
-    "summary": "DIP - MDM - Asset - Focus 24/7 (Group Core Model convergence)",
-    "title": "DIP - MDM - Asset - Focus 24/7 (Group Core Model convergence)",
-    "start": "2026-11-17T14:02:00+01:00",
-    "end": "2026-11-17T15:02:00+01:00",
-    "date": "2026-11-17",
-    "durationMin": 60,
-    "stream": "work",
-    "client": "ENGIE",
-    "missionId": "engie-dip-mdm-asset",
-    "projectId": "engie-dip-mdm-asset",
-    "googleDocUrl": "https://notes.granola.ai/d/519d59d2-6a89-40cf-af1e-e3b592374b61",
-    "source": "granola_manual",
-    "status": "confirmed",
+    "id": "_60q30c1g60o30e1i60o4ac1g60rj8gpl88rj2c1h84s34h9g60s30c1g60o30c1g88r3ih1h65144h1j6kq48h1g64o30c1g60o30c1g60o30c1g60o32c1g60o30c1g68q3gci28kqk2ci16524ah1k6csjah1l6soj8da38gr3gcpg8osg_20261229T123000Z",
+    "source": "[ENGIE] - DIP MDM ASSET (Client)",
+    "summary": "TR : DIP - MDM - Weekly",
+    "start": "2026-12-29T13:30:00+01:00",
+    "end": "2026-12-29T14:30:00+01:00",
+    "location": "ROOM-FR-LGC-CAMPUS-B1-N7-206 - Skyroom (6) (ENGIE SA)",
+    "description": "\n________________________________\nDe : BASSALER Grégoire (ENGIE SA) <gregoire.bassaler@external.engie.com>\nEnvoyé : lundi 5 octobre 2026 16:13:45 (UTC+01:00) Brussels, Copenhagen, Madrid, Paris\nÀ : REGNAULT Celine (ENGIE SA) <celine.regnault@engie.com>; DELAVA Alain (ENGIE CC) <alain.delava@engie.com>; THONG Aline (ENGIE IT) <aline.thong@engie.com>; STEIMBERG Charles (ENGIE SA) <charles.steimberg@external.engie.com>; Julien Stalla-Bourdillon <julien.stalla-bourdillon@artefact.com>; STALLA-BOURDILLON Julien (ENGIE SA) <julien.stalla-bourdillon@external.engie.com>; BENEZIT Florence (ENGIE SA) <florence.benezit@external.engie.com>; BASSALER Grégoire (ENGIE SA) <gregoire.bassaler@external.engie.com>; AUBRY Mihaela Daniela (ENGIE SA) <mihaela.aubry@engie.com>; Florence BENEZIT <florence.benezit@artefact.com>\nCc : Grégoire BASSALER <gregoire.bassaler@artefact.com>; BOUAYAD Nouha (ENGIE SA) <nouha.bouayad@engie.com>; LE ROQUAIS Christophe (ENGIE SA) <christophe.leroquais@external.engie.com>; PETETIN Elisabeth (ENGIE Consulting) <elisabeth.petetin@engie.com>\nSujet : DIP - MDM - Weekly\nQuand : Se produit chaque mardi de 13:30 à 14:30 à compter du 06/10/2026 jusqu'au 29/12/2026.\nOù : ROOM-FR-LGC-CAMPUS-B1-N7-206 - Skyroom (6) (ENGIE SA)\n\nBonjour à tous,\n\nJe vous propose ce point d'échange afin de faire un état des lieux sur le sujet MDM : avancement des travaux, prochaines étapes et éventuels points de blocage à discuter ensemble.\n\nN'hésitez pas à me signaler en amont tout sujet que vous souhaiteriez aborder.\n\nCordialement,\n\nGrégoire\n\n________________________________________________________________________________\nRéunion Microsoft Teams\nRejoindre : https://teams.microsoft.com/meet/34867122963910?p=JgfrqRlNI6xfgZZoP9\nNuméro de réunion : 348 671 229 639 10\nCode secret : Df6sD34o\n________________________________\nBesoin d'aide ?<https://aka.ms/JoinTeamsMeeting?omkt=fr-FR> | Référence système<https://teams.microsoft.com/l/meetup-join/19%3ameeting_NWJkNGE2ZTItNGJjNS00NDU0LWE3OTktN2UyY2RiMTc1NTA5%40thread.v2/0?context=%7b%22Tid%22%3a%2224139d14-c62c-4c47-8bdd-ce71ea1d50cf%22%2c%22Oid%22%3a%2267b112e4-84bb-4062-b71f-61b4e5445130%22%7d>\nParticiper par téléphone\n+33 1 85 65 30 62,,586593500#<tel:+33185653062,,586593500#> France, All locations\nTrouver un numéro local<https://dialin.teams.cloud.microsoft/634288f3-e916-43c4-b541-eab53ec20c59?id=586593500>\nNuméro de conférence téléphonique : 586 593 500#\nPour les organisateurs : Options de réunion<https://teams.microsoft.com/meetingOptions/?organizerId=67b112e4-84bb-4062-b71f-61b4e5445130&tenantId=24139d14-c62c-4c47-8bdd-ce71ea1d50cf&threadId=19_meeting_NWJkNGE2ZTItNGJjNS00NDU0LWE3OTktN2UyY2RiMTc1NTA5@thread.v2&messageId=0&language=fr-FR> | Réinitialiser le code PIN d'appel<https://dialin.teams.cloud.microsoft/usp/pstnconferencing>\n________________________________________________________________________________\n",
+    "video_link": "https://teams.microsoft.com/meet/34867122963910?p=JgfrqRlNI6xfgZZoP9",
+    "html_link": "https://www.google.com/calendar/event?eid=XzYwcTMwYzFnNjBvMzBlMWk2MG80YWMxZzYwcmo4Z3BsODhyajJjMWg4NHMzNGg5ZzYwczMwYzFnNjBvMzBjMWc4OHIzaWgxaDY1MTQ0aDFqNmtxNDhoMWc2NG8zMGMxZzYwbzMwYzFnNjBvMzBjMWc2MG8zMmMxZzYwbzMwYzFnNjhxM2djaTI4a3FrMmNpMTY1MjRhaDFrNmNzamFoMWw2c29qOGRhMzhncjNnY3BnOG9zZ18yMDI2MTIyOVQxMjMwMDBaIGF5cnRvbi5hbmRyZUBhcnRlZmFjdC5jb20",
     "attendees": [
-      "Grégoire Bassaler",
-      "Charles Steimberg",
-      "Chloé Cayet",
-      "Damien Terrie",
-      "Yannick",
-      "Sara Es-Sbai",
-      "Romain Toffoli"
+      {
+        "name": "Florence Benezit",
+        "email": "florence.benezit@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Ayrton Andre",
+        "email": "ayrton.andre@artefact.com",
+        "status": "accepted",
+        "self": true,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Julien Stalla-Bourdillon",
+        "email": "julien.stalla-bourdillon@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Celine Regnault",
+        "email": "celine.regnault@engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Gregoire Bassaler",
+        "email": "gregoire.bassaler@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      },
+      {
+        "name": "Alain Delava",
+        "email": "alain.delava@engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Aline Thong",
+        "email": "aline.thong@engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Charles Steimberg",
+        "email": "charles.steimberg@external.engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Christophe Leroquais",
+        "email": "christophe.leroquais@external.engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      },
+      {
+        "name": "Elisabeth Petetin",
+        "email": "elisabeth.petetin@engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      },
+      {
+        "name": "Florence Benezit",
+        "email": "florence.benezit@external.engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Julien Stalla-Bourdillon",
+        "email": "julien.stalla-bourdillon@external.engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Mihaela Aubry",
+        "email": "mihaela.aubry@engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Nouha Bouayad",
+        "email": "nouha.bouayad@engie.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": true
+      }
     ],
-    "isFolded": true
-  },
-  {
-    "id": "granola_3cd806f1-a894-46b6-b7ff-429189580fc8",
-    "summary": "DIP - MDM - Asset - Group Core Model convergence workshops (R&F)",
-    "title": "DIP - MDM - Asset - Group Core Model convergence workshops (R&F)",
-    "start": "2026-11-19T14:06:00+01:00",
-    "end": "2026-11-19T15:06:00+01:00",
-    "date": "2026-11-19",
-    "durationMin": 60,
-    "stream": "work",
-    "client": "ENGIE",
-    "missionId": "engie-dip-mdm-asset",
-    "projectId": "engie-dip-mdm-asset",
-    "googleDocUrl": "https://notes.granola.ai/t/e28858b2-da56-4539-824b-b65f71e41d08",
-    "source": "granola_manual",
+    "organizer": {
+      "name": "Gregoire Bassaler",
+      "email": "gregoire.bassaler@external.engie.com",
+      "self": false
+    },
     "status": "confirmed",
-    "attendees": [
-      "Grégoire Bassaler",
-      "Charles Steimberg",
-      "Yannick",
-      "Louis Plancke",
-      "Frédéric Delajusta",
-      "Damien Carduner"
-    ],
-    "isFolded": true
-  },
-  {
-    "id": "granola_500d4647-39ec-4412-b213-8cf25ccd299b",
-    "summary": "DIP - MDM - Asset - Point global convergence workshops (24 Nov)",
-    "title": "DIP - MDM - Asset - Point global convergence workshops (24 Nov)",
-    "start": "2026-11-24T14:00:00+01:00",
-    "end": "2026-11-24T15:00:00+01:00",
-    "date": "2026-11-24",
-    "durationMin": 60,
-    "stream": "work",
-    "client": "ENGIE",
-    "missionId": "engie-dip-mdm-asset",
-    "projectId": "engie-dip-mdm-asset",
-    "googleDocUrl": "https://notes.granola.ai/t/500d4647-39ec-4412-b213-8cf25ccd299b-008umkv4",
-    "source": "granola_manual",
-    "status": "confirmed",
-    "attendees": [
-      "Grégoire Bassaler",
-      "Charles Steimberg",
-      "Omar Fekih-Hassen",
-      "Damien Terrie",
-      "Léa Rother",
-      "Louis Plancke",
-      "Sara Es-Sbai",
-      "Yannick"
-    ],
-    "isFolded": true
-  },
-  {
-    "id": "granola_d8b78f4e-5a85-4d2b-af0c-70ed49fdb10c",
-    "summary": "DIP - MDM - Asset - Point S&EM",
-    "title": "DIP - MDM - Asset - Point S&EM",
-    "start": "2026-11-26T14:00:00+01:00",
-    "end": "2026-11-26T15:00:00+01:00",
-    "date": "2026-11-26",
-    "durationMin": 60,
-    "stream": "work",
-    "client": "ENGIE",
-    "missionId": "engie-dip-mdm-asset",
-    "projectId": "engie-dip-mdm-asset",
-    "googleDocUrl": "https://notes.granola.ai/t/d8b78f4e-5a85-4d2b-af0c-70ed49fdb10c-008umkv4",
-    "source": "granola_manual",
-    "status": "confirmed",
-    "attendees": [
-      "Grégoire Bassaler",
-      "Charles Steimberg",
-      "Omar Fekih-Hassen",
-      "Louis Plancke",
-      "Dimitri"
-    ],
-    "isFolded": true
-  },
-  {
-    "id": "granola_aed7a40a-8253-4e13-bae5-5a1fc9176202",
-    "summary": "Point LEI heavy asset",
-    "title": "Point LEI heavy asset",
-    "start": "2026-11-26T15:03:00+01:00",
-    "end": "2026-11-26T16:03:00+01:00",
-    "date": "2026-11-26",
-    "durationMin": 60,
-    "stream": "work",
-    "client": "ENGIE",
-    "missionId": "engie-dip-mdm-asset",
-    "projectId": "engie-dip-mdm-asset",
-    "googleDocUrl": "https://notes.granola.ai/t/aed7a40a-8253-4e13-bae5-5a1fc9176202-00b881l8",
-    "source": "granola_manual",
-    "status": "confirmed",
-    "attendees": [
-      "Omar Fekih-Hassen",
-      "Charles Steimberg",
-      "Lucas Cézard"
-    ],
-    "isFolded": true
-  },
-  {
-    "id": "granola_90678d87-7ad3-432a-bccb-653f5c3055f8",
-    "summary": "Network call (Power Networks LatAm)",
-    "title": "Network call (Power Networks LatAm)",
-    "start": "2026-11-27T16:03:00+01:00",
-    "end": "2026-11-27T17:03:00+01:00",
-    "date": "2026-11-27",
-    "durationMin": 60,
-    "stream": "work",
-    "client": "ENGIE",
-    "missionId": "engie-dip-mdm-asset",
-    "projectId": "engie-dip-mdm-asset",
-    "googleDocUrl": "https://notes.granola.ai/t/90678d87-7ad3-432a-bccb-653f5c3055f8-00b881l8",
-    "source": "granola_manual",
-    "status": "confirmed",
-    "attendees": [
-      "Omar Fekih-Hassen",
-      "Grégoire Bassaler",
-      "Nicolas",
-      "Oriane",
-      "Jonathan",
-      "Isabella",
-      "Carlos",
-      "David"
-    ],
-    "isFolded": true
-  },
-  {
-    "id": "granola_2e88c614-93fa-422b-8554-e8e9ca4417fa",
-    "summary": "Core model architecture et use cases avec Omar",
-    "title": "Core model architecture et use cases avec Omar",
-    "start": "2026-11-30T11:30:00+01:00",
-    "end": "2026-11-30T12:30:00+01:00",
-    "date": "2026-11-30",
-    "durationMin": 60,
-    "stream": "work",
-    "client": "ENGIE",
-    "missionId": "engie-dip-mdm-asset",
-    "projectId": "engie-dip-mdm-asset",
-    "googleDocUrl": "https://notes.granola.ai/t/2e88c614-93fa-422b-8554-e8e9ca4417fa-00demib2",
-    "source": "granola_manual",
-    "status": "confirmed",
-    "attendees": [
-      "Ayrton Andre",
-      "Omar Fekih-Hassen"
-    ],
-    "isFolded": true
+    "is_all_day": false,
+    "colorId": "7",
+    "colorTag": "[MAIN MISSION]"
   }
 ]
