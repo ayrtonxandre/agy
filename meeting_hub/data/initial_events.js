@@ -1874,194 +1874,6 @@ window.INITIAL_EVENTS = [
     "colorTag": "Me-time"
   },
   {
-    "id": "1cuh7l6qprp8tro5dqhpd72hhq_20261204T093000Z",
-    "source": "[ENGIE] - DIP MDM ASSET (Client)",
-    "summary": "[ENGIE] - Salle ATF - Weekly Work Session",
-    "start": "2026-12-04T10:30:00+01:00",
-    "end": "2026-12-04T11:30:00+01:00",
-    "location": "",
-    "description": "",
-    "video_link": "",
-    "html_link": "https://www.google.com/calendar/event?eid=MWN1aDdsNnFwcnA4dHJvNWRxaHBkNzJoaHFfMjAyNjEyMDRUMDkzMDAwWiBheXJ0b24uYW5kcmVAYXJ0ZWZhY3QuY29t",
-    "attendees": [
-      {
-        "name": "FR-Paris-Richer-Floor 0-Building 1-DEEP BLUE-5p (5) [TV Screen, Visio Conference]",
-        "email": "artefact.com_36373235313238383736@resource.calendar.google.com",
-        "status": "declined",
-        "self": false,
-        "is_resource": true,
-        "optional": false
-      },
-      {
-        "name": "Gregoire Bassaler",
-        "email": "gregoire.bassaler@artefact.com",
-        "status": "needsAction",
-        "self": false,
-        "is_resource": false,
-        "optional": false
-      },
-      {
-        "name": "Ayrton Andre",
-        "email": "ayrton.andre@artefact.com",
-        "status": "accepted",
-        "self": true,
-        "is_resource": false,
-        "optional": false
-      },
-      {
-        "name": "Charles Steimberg",
-        "email": "charles.steimberg@artefact.com",
-        "status": "needsAction",
-        "self": false,
-        "is_resource": false,
-        "optional": false
-      }
-    ],
-    "organizer": {
-      "name": "Ayrton Andre",
-      "email": "ayrton.andre@artefact.com",
-      "self": true
-    },
-    "status": "confirmed",
-    "is_all_day": false,
-    "colorId": "7",
-    "colorTag": "[MAIN MISSION]"
-  },
-  {
-    "id": "_60q30c1g60o30e1i60o4ac1g60rj8gpl88rj2c1h84s34h9g60s30c1g60o30c1g6so46c218913ehhl6ss48h1g64o30c1g60o30c1g60o30c1g60o32c1g60o30c1g70r46chj6oo34dhl6t0k4h1k64sjad9l6so30dq68l0j6e1k6cog_20261204T100000Z",
-    "source": "[ENGIE] - DIP MDM ASSET (Client)",
-    "summary": "TR : DIP - Work Session Master Data",
-    "start": "2026-12-04T10:30:00+01:00",
-    "end": "2026-12-04T11:30:00+01:00",
-    "location": "ROOM-FR-LGC-CAMPUS-B1-N7-022-Playground - Skyroom (14) (ENGIE SA)",
-    "description": "\n________________________________\nDe : REGNAULT Celine (ENGIE SA) <celine.regnault@engie.com>\nEnvoyé : vendredi 20 novembre 2026 13:49:26 (UTC+01:00) Brussels, Copenhagen, Madrid, Paris\nÀ : REGNAULT Celine (ENGIE SA) <celine.regnault@engie.com>; STEIMBERG Charles (ENGIE SA) <charles.steimberg@external.engie.com>; STALLA-BOURDILLON Julien (ENGIE SA) <julien.stalla-bourdillon@external.engie.com>; AUBRY Mihaela Daniela (ENGIE SA) <mihaela.aubry@engie.com>; BENEZIT Florence (ENGIE SA) <florence.benezit@external.engie.com>; MJERREB Fatima Zahra (ENGIE SA) <fatimazahra.mjerreb@external.engie.com>; DELAVA Alain (ENGIE CC) <alain.delava@engie.com>; THONG Aline (ENGIE IT) <aline.thong@engie.com>; BASSALER Grégoire (ENGIE SA) <gregoire.bassaler@external.engie.com>; PETETIN Elisabeth (ENGIE Consulting) <elisabeth.petetin@engie.com>; ROOM-FR-LGC-CAMPUS-B1-N7-071 - Skyroom (6) (ENGIE SA) <ZLXY85@resource.engie.com>\nCc : THION DE LA CHAUME Alexandre (ENGIE SA) <alexandre.thiondelachaume@external.engie.com>; BOUAYAD Nouha (ENGIE SA) <nouha.bouayad@engie.com>\nSujet : DIP - Work Session Master Data\n\nBonjour,\n\nJe reprends en mon nom ces ateliers de travail dédiés à la Master Data\n\nCéline\n________________________________________________________________________________\nRéunion Microsoft Teams\nRejoindre : https://teams.microsoft.com/meet/3821233758160578?p=ZXzqzpfn3ynJA1XQv6\nNuméro de réunion : 382 123 375 816 057 8\nCode secret : Ct6Cf2Eh\n________________________________\nBesoin d'aide ?<https://aka.ms/JoinTeamsMeeting?omkt=fr-FR> | Référence système<https://teams.microsoft.com/l/meetup-join/19%3ameeting_OTYwMTgxYWEtOTVlMS00MzhhLWJiMTEtZmQ5MWEwMjRlMTM3%40thread.v2/0?context=%7b%22Tid%22%3a%2224139d14-c62c-4c47-8bdd-ce71ea1d50cf%22%2c%22Oid%22%3a%22b3d8fc5f-a85f-4b6a-948a-6b0e5e86d1ab%22%7d>\nParticiper par téléphone\n+33 1 85 65 30 62,,685115497#<tel:+33185653062,,685115497> France, All locations\nTrouver un numéro local<https://dialin.teams.cloud.microsoft/634288f3-e916-43c4-b541-eab53ec20c59?id=685115497>\nNuméro de conférence téléphonique : 685 115 497#\nPour les organisateurs : Options de réunion<https://teams.microsoft.com/meetingOptions/?organizerId=b3d8fc5f-a85f-4b6a-948a-6b0e5e86d1ab&tenantId=24139d14-c62c-4c47-8bdd-ce71ea1d50cf&threadId=19_meeting_OTYwMTgxYWEtOTVlMS00MzhhLWJiMTEtZmQ5MWEwMjRlMTM3@thread.v2&messageId=0&language=fr-FR> | Réinitialiser le code PIN d'appel<https://dialin.teams.cloud.microsoft/usp/pstnconferencing>\n________________________________________________________________________________\n\n",
-    "video_link": "https://teams.microsoft.com/meet/3821233758160578?p=ZXzqzpfn3ynJA1XQv6",
-    "html_link": "https://www.google.com/calendar/event?eid=XzYwcTMwYzFnNjBvMzBlMWk2MG80YWMxZzYwcmo4Z3BsODhyajJjMWg4NHMzNGg5ZzYwczMwYzFnNjBvMzBjMWc2c280NmMyMTg5MTNlaGhsNnNzNDhoMWc2NG8zMGMxZzYwbzMwYzFnNjBvMzBjMWc2MG8zMmMxZzYwbzMwYzFnNzByNDZjaGo2b28zNGRobDZ0MGs0aDFrNjRzamFkOWw2c28zMGRxNjhsMGo2ZTFrNmNvZ18yMDI2MTIwNFQxMDAwMDBaIGF5cnRvbi5hbmRyZUBhcnRlZmFjdC5jb20",
-    "attendees": [
-      {
-        "name": "Ayrton Andre",
-        "email": "ayrton.andre@artefact.com",
-        "status": "accepted",
-        "self": true,
-        "is_resource": false,
-        "optional": false
-      },
-      {
-        "name": "Celine Regnault",
-        "email": "celine.regnault@engie.com",
-        "status": "accepted",
-        "self": false,
-        "is_resource": false,
-        "optional": false
-      },
-      {
-        "name": "Alain Delava",
-        "email": "alain.delava@engie.com",
-        "status": "needsAction",
-        "self": false,
-        "is_resource": false,
-        "optional": false
-      },
-      {
-        "name": "Alexandre Thiondelachaume",
-        "email": "alexandre.thiondelachaume@external.engie.com",
-        "status": "needsAction",
-        "self": false,
-        "is_resource": false,
-        "optional": true
-      },
-      {
-        "name": "Aline Thong",
-        "email": "aline.thong@engie.com",
-        "status": "needsAction",
-        "self": false,
-        "is_resource": false,
-        "optional": false
-      },
-      {
-        "name": "Charles Steimberg",
-        "email": "charles.steimberg@external.engie.com",
-        "status": "needsAction",
-        "self": false,
-        "is_resource": false,
-        "optional": false
-      },
-      {
-        "name": "Elisabeth Petetin",
-        "email": "elisabeth.petetin@engie.com",
-        "status": "needsAction",
-        "self": false,
-        "is_resource": false,
-        "optional": false
-      },
-      {
-        "name": "Fatimazahra Mjerreb",
-        "email": "fatimazahra.mjerreb@external.engie.com",
-        "status": "needsAction",
-        "self": false,
-        "is_resource": false,
-        "optional": false
-      },
-      {
-        "name": "Florence Benezit",
-        "email": "florence.benezit@external.engie.com",
-        "status": "needsAction",
-        "self": false,
-        "is_resource": false,
-        "optional": false
-      },
-      {
-        "name": "Gregoire Bassaler",
-        "email": "gregoire.bassaler@external.engie.com",
-        "status": "needsAction",
-        "self": false,
-        "is_resource": false,
-        "optional": false
-      },
-      {
-        "name": "Julien Stalla-Bourdillon",
-        "email": "julien.stalla-bourdillon@external.engie.com",
-        "status": "needsAction",
-        "self": false,
-        "is_resource": false,
-        "optional": false
-      },
-      {
-        "name": "Mihaela Aubry",
-        "email": "mihaela.aubry@engie.com",
-        "status": "needsAction",
-        "self": false,
-        "is_resource": false,
-        "optional": false
-      },
-      {
-        "name": "Nouha Bouayad",
-        "email": "nouha.bouayad@engie.com",
-        "status": "needsAction",
-        "self": false,
-        "is_resource": false,
-        "optional": true
-      },
-      {
-        "name": "Zlxy85",
-        "email": "zlxy85@resource.engie.com",
-        "status": "needsAction",
-        "self": false,
-        "is_resource": false,
-        "optional": false
-      }
-    ],
-    "organizer": {
-      "name": "Celine Regnault",
-      "email": "celine.regnault@engie.com",
-      "self": false
-    },
-    "status": "confirmed",
-    "is_all_day": false,
-    "colorId": "7",
-    "colorTag": "[MAIN MISSION]"
-  },
-  {
     "id": "iaucvgq8s656cn8jho9qk41hs8_20261204T173000Z",
     "source": "ATHX (Training)",
     "summary": "🏃 ATHX Run 2: 5km Qualifying Threshold Intervals",
@@ -5250,44 +5062,6 @@ window.INITIAL_EVENTS = [
     "colorTag": "Me-time"
   },
   {
-    "id": "0aksbgvd2h8rf67h6qqk8n525a_20261214T100000Z",
-    "source": "Counseling & HR (Artefact)",
-    "summary": "[Counselling] - Ayrton → Roland",
-    "start": "2026-12-14T11:00:00+01:00",
-    "end": "2026-12-14T11:30:00+01:00",
-    "location": "",
-    "description": "",
-    "video_link": "https://meet.google.com/nzw-pktr-ekg",
-    "html_link": "https://www.google.com/calendar/event?eid=MGFrc2JndmQyaDhyZjY3aDZxcWs4bjUyNWFfMjAyNjEyMTRUMTAwMDAwWiBheXJ0b24uYW5kcmVAYXJ0ZWZhY3QuY29t",
-    "attendees": [
-      {
-        "name": "Ayrton Andre",
-        "email": "ayrton.andre@artefact.com",
-        "status": "accepted",
-        "self": true,
-        "is_resource": false,
-        "optional": false
-      },
-      {
-        "name": "Roland Juilhard",
-        "email": "roland.juilhard@artefact.com",
-        "status": "accepted",
-        "self": false,
-        "is_resource": false,
-        "optional": false
-      }
-    ],
-    "organizer": {
-      "name": "Ayrton Andre",
-      "email": "ayrton.andre@artefact.com",
-      "self": true
-    },
-    "status": "confirmed",
-    "is_all_day": false,
-    "colorId": "2",
-    "colorTag": "[COUNSELING/HR]"
-  },
-  {
     "id": "4nnb2ehvrffq9ifc2u9mtlbcm9",
     "source": "💼 Artefact (Work)",
     "summary": "Restitution feedback PR => counselee ",
@@ -5530,6 +5304,44 @@ window.INITIAL_EVENTS = [
     "is_all_day": false,
     "colorId": "7",
     "colorTag": "[MAIN MISSION]"
+  },
+  {
+    "id": "0aksbgvd2h8rf67h6qqk8n525a_20261214T100000Z",
+    "source": "Counseling & HR (Artefact)",
+    "summary": "[Counselling] - Ayrton → Roland",
+    "start": "2026-12-15T11:00:00+01:00",
+    "end": "2026-12-15T11:30:00+01:00",
+    "location": "",
+    "description": "",
+    "video_link": "https://meet.google.com/nzw-pktr-ekg",
+    "html_link": "https://www.google.com/calendar/event?eid=MGFrc2JndmQyaDhyZjY3aDZxcWs4bjUyNWFfMjAyNjEyMTRUMTAwMDAwWiBheXJ0b24uYW5kcmVAYXJ0ZWZhY3QuY29t",
+    "attendees": [
+      {
+        "name": "Ayrton Andre",
+        "email": "ayrton.andre@artefact.com",
+        "status": "accepted",
+        "self": true,
+        "is_resource": false,
+        "optional": false
+      },
+      {
+        "name": "Roland Juilhard",
+        "email": "roland.juilhard@artefact.com",
+        "status": "needsAction",
+        "self": false,
+        "is_resource": false,
+        "optional": false
+      }
+    ],
+    "organizer": {
+      "name": "Ayrton Andre",
+      "email": "ayrton.andre@artefact.com",
+      "self": true
+    },
+    "status": "confirmed",
+    "is_all_day": false,
+    "colorId": "2",
+    "colorTag": "[COUNSELING/HR]"
   },
   {
     "id": "4re838qd22tmvr0pesqpabot9o_20261216",
